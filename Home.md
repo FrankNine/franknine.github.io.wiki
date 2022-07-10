@@ -1,1 +1,1 @@
-* [願景](forward-looking)
+* [願景](願景)
