@@ -60,8 +60,12 @@ namespace GameCode
 </linker>
 ```
 
-Assembly Fullname 會受到 [Asmdef](https://docs.unity3d.com/Manual/ScriptCompilationAssemblyDefinitionFiles.html) 影響，可以在 `.cs` 的 Unity Inspector 裡看到：  
+Assembly fullname 會受到 [Asmdef](https://docs.unity3d.com/Manual/ScriptCompilationAssemblyDefinitionFiles.html) 影響，可以在 `.cs` 的 Unity Inspector 裡看到：  
 ![](https://user-images.githubusercontent.com/1787738/180599298-856eef3e-86f2-4ad3-afc7-a8cc04259d00.png)
+
+
+泰文的 `DateTime.ToString` 可能出錯也和 Striping 有關記錄在[語系問題](
+https://github.com/FrankNine/franknine.github.io/wiki/%E8%AA%9E%E7%B3%BB%E5%95%8F%E9%A1%8C#datetimetostring-%E5%9C%A8%E6%B3%B0%E6%96%87%E5%90%83-exception)
 
 
 ## UPM
