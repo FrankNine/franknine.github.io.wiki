@@ -88,6 +88,9 @@ OBB 路徑有很多種，要確認有點麻煩，可能要記錄手上的機器�
 事件清單：  
 https://stackoverflow.com/a/8483797/1294533
 
+#### 獲取裝在機器上的 APK versionCode
+`adb shell dumpsys package <Application ID> | grep version`
+
 
 ## Bug report
 `adb bugreport`
@@ -99,3 +102,54 @@ https://stackoverflow.com/a/8483797/1294533
 `adb shell am start -n {insert bundle identifier here}/com.unity3d.player.UnityPlayerActivity -e 'unity' '-deepprofiling'`
 
 https://docs.unity3d.com/Manual/profiler-profiling-applications.html
+
+
+# Android Studio
+## APK 分析工具
+[Analyze your build with APK Analyzer](https://developer.android.com/studio/debug/apk-analyzer)
+
+`Build/Analyze APK...`  
+可以開啟 APK 讀取明文的 XML 像是 AndroidManifest，或是讀取 Java 的 Decompiled code
+
+
+# 獲取 keystore SHA-1
+Google 服務包含 Google Play Game Services 與 Firebase 都會認 APK 簽名，確認簽名的 fingerprint (SHA) 受否相等很重要
+
+## APK SHA-1
+`apksigner verify --print-certs release.apk`
+
+## Keystore SHA-1
+`keytool -list -v -keystore my.keystore`
+
+
+# AAPT (Android Asset Packaging Tool)
+[AAPT2](https://developer.android.com/studio/command-line/aapt2)
+
+Android 打包工具，也有分析包裝的功能
+
+## 印出 APK 的包裝資訊
+`aapt dump badging`
+
+## 印出 APK 的權限資訊
+`aapt dump permissions`
+
+
+# 組合使用案例
+## 定位安裝的 APK 與 OBB，拉回電腦
+參考資料：  
+http://stackoverflow.com/a/18003462
+
+列出已安裝的 APK Application ID  
+`adb shell pm list packages`
+
+假設我們從上一步得知想拉的 APK Appliceatio ID 是 `com.supercell.clashofclans`，繼續使用這個 ID 獲取 APK 完整路徑：  
+`adb shell pm path com.supercell.clashofclans`
+
+對完整路徑 adb pull：  
+`adb pull /data/app/com.supercell.clashofclans C:\clashofclans.apk`
+
+對 APK aapt 取得 versionCode  
+`aapt dump badging C:\clashofclans.apk`
+
+已 Application ID 與 versionCode （假設是 123）推測 OBB 位置拉回：  
+`adb pull /mnt/shell/emulated/obb/clashofclans/main.123.supercell.clashofclans.obb C:\main.123.supercell.clashofclans.obb`
