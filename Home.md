@@ -6,4 +6,4 @@
   * [Stripping](Stripping)
   * [語系問題](語系問題)
   * [除錯](除錯)
-    * [Android Command Line](Android-Command-Line)
+    * [Android 分析工具](Android-分析工具)
