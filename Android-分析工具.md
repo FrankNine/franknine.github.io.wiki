@@ -22,7 +22,7 @@
 * `INSTALL_FAILED_INSUFFICIENT_STORAGE`  
   空間不足
 * `INSTALL_FAILED_VERSION_DOWNGRADE`  
-  要安裝的 APK 版號（[versionCode](https://developer.android.com/studio/publish/versioning)）比已安裝的小，有時能加入 `-d` 強制執行
+  要安裝的 APK 版號（[Version code](https://developer.android.com/studio/publish/versioning#appversioning)）比已安裝的小，有時能加入 `-d` 強制執行
 * `INSTALL_PARSE_FAILED_INCONSISTENT_CERTIFICATES`  
   已安裝的 APK 使用的 Keystore 跟要安裝的不同，無法執行
 
@@ -30,7 +30,7 @@
 `adb logcat`
 
 持續印出裝置上的 Log  
-一般是不會用命令列看 logcat，會用 [Monitor](https://developer.android.com/studio/profile/monitor) 或是 Android Studio 來讀才有過濾功能，不過濾 Log 太多  
+一般是不會用命令列看 logcat，會用 [Monitor](https://developer.android.com/studio/profile/monitor) 或是 [Android Studio](https://developer.android.com/studio/debug/am-logcat) 來讀才有過濾功能，不過濾 Log 太多  
 
 `adb logcat -d`
 
@@ -45,7 +45,7 @@
 最常用在推 OBB 檔案到手機上，安裝有 OBB 的 APK 命令範例：  
 ```
 adb install -r <APK 路徑>
-adb push <OBB 路徑> /mnt/shell/emulated/obb/<Application ID 例如：com.supercell.clashofclans>/main.<versionCode>].<Application ID>.obb
+adb push <OBB 路徑> /mnt/shell/emulated/obb/<Application ID 例如：com.supercell.clashofclans>/main.<Version code>.<Application ID>.obb
 ```
 如果還有 Patch OBB 則目標路徑的 `main` 要換成 `patch`
 
@@ -56,7 +56,7 @@ OBB 路徑有很多種，要確認有點麻煩，可能要記錄手上的機器�
 
 
 ## 檔案拉回電腦
-`adb push <Android 路徑> <PC 路徑>`
+`adb pull <Android 路徑> <PC 路徑>`
 
 從 Google Play 安裝的 APK 如果知道安裝路徑也可以拉
 
@@ -70,25 +70,27 @@ OBB 路徑有很多種，要確認有點麻煩，可能要記錄手上的機器�
 #### 輸入字串
 `adb shell input text <字串>`
 
-直接輸入字串，在手機上要輸入帳號密碼時非常好用  
+直接從電腦輸入字串，在手機上要輸入帳號密碼時非常好用  
 字串內如果有空白要用 `%s` 替代
+
+#### 模擬輸入事件
+`adb shell input keyevent <事件代號>`
+
+最常用的是 `4` 代表 `"KEYCODE_BACK"` Back Button，在 [Immersive mode](https://developer.android.com/training/system-ui/immersive) 相當好用  
+`adb shell input keyevent 4`
+
+事件清單：  
+https://stackoverflow.com/a/8483797/1294533
 
 #### 模擬點擊螢幕
 `adb shell input tap <X> <X>`
 
 模擬觸控螢幕一次，座標原點是螢幕左上
 
+#### 模擬滑動螢幕
+`adb shell input swipe <start.x> <start.y> <end.x> <end.y>`
 
-#### 模擬輸入事件
-`adb shell input keyevent <事件代號>`
-
-最常用的是 `4` 代表 Back button  
-`adb shell input keyevent 4`
-
-事件清單：  
-https://stackoverflow.com/a/8483797/1294533
-
-#### 獲取裝在機器上的 APK versionCode
+#### 獲取裝在機器上的 APK Version code
 `adb shell dumpsys package <Application ID> | grep version`
 
 
@@ -148,8 +150,8 @@ http://stackoverflow.com/a/18003462
 對完整路徑 adb pull：  
 `adb pull /data/app/com.supercell.clashofclans C:\clashofclans.apk`
 
-對 APK aapt 取得 versionCode  
+對 APK 以 aapt 取得 Version code  
 `aapt dump badging C:\clashofclans.apk`
 
-已 Application ID 與 versionCode （假設是 123）推測 OBB 位置拉回：  
+已 Application ID 與 Version code（假設是 123）推測 OBB 位置拉回：  
 `adb pull /mnt/shell/emulated/obb/clashofclans/main.123.supercell.clashofclans.obb C:\main.123.supercell.clashofclans.obb`
