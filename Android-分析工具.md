@@ -94,6 +94,17 @@ https://stackoverflow.com/a/8483797/1294533
 `adb shell dumpsys package <Application ID> | grep version`
 
 
+### run-as
+在登入 Android shell 的狀態下
+
+`run-as <Application ID>`
+
+如果該 APK 是 debugable（AndroidManifest 有 `android:debuggable="true"` [android:debuggable 文件](https://developer.android.com/guide/topics/manifest/application-element#debug)，Unity 開 Development build 會幫你加上 debuggable 但是兩者不是相同的概念，手動編輯建置 Gradle 可以做出 debuggable 的非 Development build）
+
+成功的話會進到 App 的私有目錄，可以存取 App 寫到手機的檔案如存檔、網路下載的 AssetBundle 或是 PlayerPrefs。如果不透過這樣只有有 Root 的機器才能讀取  
+沒有防護的 APK 可以用 [Apktool](https://ibotpeaches.github.io/Apktool) 拆解，編輯 AndroidManifest 手動加上 `android:debuggable` 後壓回安裝再 run-as 來存取
+
+
 ## Bug report
 `adb bugreport`
 
