@@ -8,6 +8,7 @@
     [How do I determine what is in my Scene bundle?](https://support.unity.com/hc/en-us/articles/217123266-How-do-I-determine-what-is-in-my-Scene-bundle-)
 * [Unity3D asset bundle 格式简析](https://blog.codingnow.com/2014/08/unity3d_asset_bundle.html)
   * [资源包的设计](https://blog.codingnow.com/2016/01/assets.html)
+* [FrankNine/BeyondAssetBundle](https://github.com/FrankNine/BeyondAssetBundle)（嘗試不透過 Unity Editor 製造 AssetBundle，只有 Header 完整）
 
 ## Load
 * [`AssetBundle.LoadAsset`](https://docs.unity3d.com/ScriptReference/AssetBundle.LoadAsset.html) 前一定要先確認所有直接間接依賴到的 AssetBundle 都有讀取，否則會 dereference 失敗
