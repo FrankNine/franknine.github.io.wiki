@@ -3,6 +3,7 @@
   * [第三方需求](第三方需求)
   * [Stripping](Stripping)
   * [語系問題](語系問題)
+  * [Asset 管理](Asset-管理)
   * [除錯](除錯)
     * [Android 分析工具](Android-分析工具)
 * [願景](願景)
