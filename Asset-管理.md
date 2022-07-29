@@ -1,3 +1,7 @@
+# YAML
+## 原理
+- [Understanding Unity’s serialization language, YAML](https://blog.unity.com/technology/understanding-unitys-serialization-language-yaml)  
+  > The Asset Bundle dependency calculation considers stale references, which might create unnecessary dependencies between bundles, loading more than required at runtime.
 # AssetBundle
 ## 原理
 * [AssetBundle 與 Resources 指南](https://franknine.github.io/posts/assets-resources-and-assetbundles/) （只有翻譯第一章）
