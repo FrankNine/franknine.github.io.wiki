@@ -14,3 +14,6 @@
 * [Splatoon and Splatoon 2: How to Invent a Stylish Franchise with Global Appeal](https://youtu.be/2VwTVIEge1g)
 * [The Real-time VFX of Spellsouls](https://youtu.be/YZWKdw03Gls)
 * [From mobile to high-end PC: Achieving high quality anime style rendering on Unity (崩壞 3)](https://youtu.be/egHSE0dpWRw)
+
+# Font
+* [Life of a Pixel (Chrome University 2020)](https://youtu.be/PwYxv-43iM4)
