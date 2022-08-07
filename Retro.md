@@ -12,3 +12,4 @@
 
 # Game
 * [Dangerous Dave In Copyright Infringement](https://youtu.be/cj4HJkeQSg0)
+* [The making of Streets of Rage 2](https://youtu.be/Yb3TEywgwMU)
