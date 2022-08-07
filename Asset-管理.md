@@ -1,5 +1,6 @@
 # 原理
 * [HandmadeCon 2016 - Asset Systems and Scalability](https://youtu.be/7KXVox0-7lU)
+* [Asset Manager Explained | Inside Unreal](https://youtu.be/9MGHBU5eNu0)
 
 # AssetDatabase
 ## 原理
@@ -25,6 +26,7 @@
 
 ## Workflow
 * [バンダイナムコスタジオ流Unityの使い方](https://youtu.be/w7Q3knl--H0)
+* [モバイルゲームを支えるリソース管理基盤のつくりかた](https://youtu.be/UPD6BS8mvGM)
 
 ## Load
 * [`AssetBundle.LoadAsset`](https://docs.unity3d.com/ScriptReference/AssetBundle.LoadAsset.html) 前一定要先確認所有直接間接依賴到的 AssetBundle 都有讀取，否則會 dereference 失敗
