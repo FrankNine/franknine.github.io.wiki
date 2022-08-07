@@ -5,6 +5,7 @@
 # AssetDatabase
 ## 原理
 * [AssetDatabase.Refresh() refresher](https://youtu.be/S2P9n5U9xVw)
+* [Speed up your asset imports for big projects](https://youtu.be/VF-Qe-0zXlc)
 
 # YAML & Prefab
 ## 原理
