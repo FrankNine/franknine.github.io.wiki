@@ -1,3 +1,6 @@
+# CRT
+* [How a TV Works in Slow Motion - The Slow Mo Guys](https://youtu.be/3BJU2drrtCM?t=105)
+
 # Credits Warp
 * [Super Mario World Credits Warp Explained](https://youtu.be/vAHXK2wut_I)
 
