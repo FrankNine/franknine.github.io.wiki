@@ -3,6 +3,7 @@
 * [Optimizing Mobile Applications](https://youtu.be/j4YAY36xjwE)
 * [Too Close to Draw Call: Pushing Unity to Max Performance on Mobile VR](https://youtu.be/belVA1C013A)
 * [Unite 2016 - Tools, Tricks and Technologies for Reaching Stutter Free 60 FPS in INSIDE](https://youtu.be/mQ2KTRn4BMI)
+* [Bringing Call of Duty to mobile - Unite Copenhagen](https://youtu.be/r-kICWS-XWI)
 
 # ECS
 * [Bob Nystrom - Is There More to Game Architecture than ECS?](https://youtu.be/JxI3Eu5DPwE)
