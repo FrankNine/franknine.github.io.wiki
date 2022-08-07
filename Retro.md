@@ -12,6 +12,7 @@
 # Graphics
 * [電玩畫質簡史 (一)：像素先驅 - Ahoy 系列](https://youtu.be/QlOOYAMoNz8)
 * [How Old School Computers and Games Work, The 8-Bit Guy](https://www.youtube.com/playlist?list=PLfABUWdDse7bfBp4HvkN_RSKdXygMO71Z)
+* [SuperRT - Realtime raytracing on the SNES](https://youtu.be/VeFF344NbZ4)
 * [【レトロゲーム再現】スーパーファミコンの疑似3D 【ゲーム・プログラミング】](https://youtu.be/mt4woV9fiDI)
 
 # Sprite
