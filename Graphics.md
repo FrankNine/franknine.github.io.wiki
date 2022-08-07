@@ -15,8 +15,10 @@
 * [Splatoon and Splatoon 2: How to Invent a Stylish Franchise with Global Appeal](https://youtu.be/2VwTVIEge1g)
 * [The Real-time VFX of Spellsouls](https://youtu.be/YZWKdw03Gls)
 * [From mobile to high-end PC: Achieving high quality anime style rendering on Unity (崩壞 3)](https://youtu.be/egHSE0dpWRw)
+* [「原神」におけるコンソールプラットフォーム開発](https://youtu.be/St1VqOctvnY)
 
 # Color Space
+* [Computer Color is Broken](https://youtu.be/LKnqECcg6Gw)
 * [Guy Davidson - Everything you know about colour is wrong](https://youtu.be/_zQ_uBAHA4A)
 
 # Font
