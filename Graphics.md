@@ -9,6 +9,8 @@
 * [The Illusion of Motion: Making Magic with Textures in the Vertex Shader](https://youtu.be/EUTE1SoOGrk)
 * [Shader Fundamentals - Normal Mapping](https://youtu.be/6_-NNKc4lrk)
 * [THE SIMPLE YET POWERFUL MATH WE DON'T TALK ABOUT - a talk by FREYA HOLMER](https://youtu.be/R6UB7mVO3fY)
+* [Math for Game Programmers: Understanding Homogeneous Coordinates](https://youtu.be/o1n02xKP138)
+
 
 # 個別遊戲
 * [〈七つの大罪〉をゲームで！高品質グラフィックを具現化するための技法と開発最適化のご紹介](https://youtu.be/8iKWEYvozws)
