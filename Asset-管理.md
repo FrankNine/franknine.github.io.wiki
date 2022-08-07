@@ -1,7 +1,13 @@
-# YAML
+# AssetDatabase
 ## 原理
-- [Understanding Unity’s serialization language, YAML](https://blog.unity.com/technology/understanding-unitys-serialization-language-yaml)  
+* [AssetDatabase.Refresh() refresher](https://youtu.be/S2P9n5U9xVw)
+
+# YAML & Prefab
+## 原理
+* [Understanding Unity’s serialization language, YAML](https://blog.unity.com/technology/understanding-unitys-serialization-language-yaml)  
   > The Asset Bundle dependency calculation considers stale references, which might create unnecessary dependencies between bundles, loading more than required at runtime.
+* [Technical deep dive into the new Prefab system](https://youtu.be/HxbSJ-EIjXI)
+
 # AssetBundle
 ## 原理
 * [AssetBundle 與 Resources 指南](https://franknine.github.io/posts/assets-resources-and-assetbundles/) （只有翻譯第一章）
@@ -13,6 +19,9 @@
 * [Unity3D asset bundle 格式简析](https://blog.codingnow.com/2014/08/unity3d_asset_bundle.html)
   * [资源包的设计](https://blog.codingnow.com/2016/01/assets.html)
 * [FrankNine/BeyondAssetBundle](https://github.com/FrankNine/BeyondAssetBundle)（嘗試不透過 Unity Editor 製造 AssetBundle，只有 Header 完整）
+
+## Workflow
+* [バンダイナムコスタジオ流Unityの使い方](https://youtu.be/w7Q3knl--H0)
 
 ## Load
 * [`AssetBundle.LoadAsset`](https://docs.unity3d.com/ScriptReference/AssetBundle.LoadAsset.html) 前一定要先確認所有直接間接依賴到的 AssetBundle 都有讀取，否則會 dereference 失敗
