@@ -2,6 +2,9 @@
 * [Technically Art](https://halisavakis.com/category/technically-art/)
 * [Graphics Programming weekly](https://www.jendrikillner.com/tags/weekly/)
 
+# GPU
+* [Adreno™ Hardware Tutorial 1: Graphics Pipeline Overview](https://youtu.be/ynm0_EFYVhc)
+
 # 原理
 * [The Illusion of Motion: Making Magic with Textures in the Vertex Shader](https://youtu.be/EUTE1SoOGrk)
 * [Shader Fundamentals - Normal Mapping](https://youtu.be/6_-NNKc4lrk)
