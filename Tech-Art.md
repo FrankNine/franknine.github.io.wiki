@@ -4,3 +4,5 @@
 
 # 個別遊戲
 * [〈七つの大罪〉をゲームで！高品質グラフィックを具現化するための技法と開発最適化のご紹介](https://youtu.be/8iKWEYvozws)
+* [Splatoon and Splatoon 2: How to Invent a Stylish Franchise with Global Appeal](https://youtu.be/2VwTVIEge1g)
+* [The Real-time VFX of Spellsouls](https://youtu.be/YZWKdw03Gls)
