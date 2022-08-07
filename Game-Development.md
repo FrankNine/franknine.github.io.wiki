@@ -4,3 +4,6 @@
 
 # QA
 * [Automated Testing of Gameplay Features in 'Sea of Thieves'](https://youtu.be/X673tOi8pU8)
+* [Horizon Zero Dawn: A QA Open World Case Study](https://youtu.be/2VDlX3Dqm0w)
+* [Jan van Valburg - Automated testing for Call of Duty](https://youtu.be/6OVFbLnIFR4)
+* ['Final Fantasy VII' Remake: Automating Quality Assurance and the Tools for the Future](https://youtu.be/L2bJ4E_4zN8)
