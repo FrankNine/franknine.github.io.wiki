@@ -4,6 +4,7 @@
 * [Too Close to Draw Call: Pushing Unity to Max Performance on Mobile VR](https://youtu.be/belVA1C013A)
 * [Unite 2016 - Tools, Tricks and Technologies for Reaching Stutter Free 60 FPS in INSIDE](https://youtu.be/mQ2KTRn4BMI)
 * [Bringing Call of Duty to mobile - Unite Copenhagen](https://youtu.be/r-kICWS-XWI)
+* [Ori And The Will of the Wisps Switch Analysis: Inside An 'Impossible' Port](https://youtu.be/kH6wTpIObxE)
 
 # ECS
 * [Bob Nystrom - Is There More to Game Architecture than ECS?](https://youtu.be/JxI3Eu5DPwE)
