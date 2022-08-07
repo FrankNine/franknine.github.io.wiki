@@ -5,12 +5,17 @@
 * [Super Mario World Credits Warp Explained](https://youtu.be/vAHXK2wut_I)
 
 # Programming
+* [我為什麼要把《惡魔城X：月下夜想曲》逆移植到世嘉MD？我是怎么做的？](https://youtu.be/28D0c56oBKE)
 * [The Ultimate Game Boy Talk (33c3)](https://youtu.be/HyzD8pNlpwI)
 * [How we fit an NES game into 40 Kilobytes](https://youtu.be/ZWQ0591PAxM)
 
 # Graphics
+* [電玩畫質簡史 (一)：像素先驅 - Ahoy 系列](https://youtu.be/QlOOYAMoNz8)
 * [How Old School Computers and Games Work, The 8-Bit Guy](https://www.youtube.com/playlist?list=PLfABUWdDse7bfBp4HvkN_RSKdXygMO71Z)
 * [【レトロゲーム再現】スーパーファミコンの疑似3D 【ゲーム・プログラミング】](https://youtu.be/mt4woV9fiDI)
+
+# Sprite
+* [Sprite Analysis | Street Fighter Alpha: A Study of Character Stylization](https://youtu.be/bLdbMxZn7Ec)
 
 # Game
 * [Dangerous Dave In Copyright Infringement](https://youtu.be/cj4HJkeQSg0)
