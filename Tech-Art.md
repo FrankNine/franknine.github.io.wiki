@@ -2,6 +2,10 @@
 * [Technically Art](https://halisavakis.com/category/technically-art/)
 * [Graphics Programming weekly](https://www.jendrikillner.com/tags/weekly/)
 
+# 原理
+* [The Illusion of Motion: Making Magic with Textures in the Vertex Shader](https://youtu.be/EUTE1SoOGrk)
+* [Shader Fundamentals - Normal Mapping](https://youtu.be/6_-NNKc4lrk)
+
 # 個別遊戲
 * [〈七つの大罪〉をゲームで！高品質グラフィックを具現化するための技法と開発最適化のご紹介](https://youtu.be/8iKWEYvozws)
 * [Splatoon and Splatoon 2: How to Invent a Stylish Franchise with Global Appeal](https://youtu.be/2VwTVIEge1g)
