@@ -19,6 +19,7 @@
 
 # Color Space
 * [Computer Color is Broken](https://youtu.be/LKnqECcg6Gw)
+* [The Benefits of Color Management](https://youtu.be/vdmFjFoE2YA)
 * [Guy Davidson - Everything you know about colour is wrong](https://youtu.be/_zQ_uBAHA4A)
 
 # Font
