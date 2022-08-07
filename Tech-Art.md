@@ -6,3 +6,4 @@
 * [〈七つの大罪〉をゲームで！高品質グラフィックを具現化するための技法と開発最適化のご紹介](https://youtu.be/8iKWEYvozws)
 * [Splatoon and Splatoon 2: How to Invent a Stylish Franchise with Global Appeal](https://youtu.be/2VwTVIEge1g)
 * [The Real-time VFX of Spellsouls](https://youtu.be/YZWKdw03Gls)
+* [From mobile to high-end PC: Achieving high quality anime style rendering on Unity (崩壞 3)](https://youtu.be/egHSE0dpWRw)
