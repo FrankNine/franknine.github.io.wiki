@@ -5,6 +5,9 @@
 # 課程
 * [Udacity CS291](https://classroom.udacity.com/courses/cs291)
   * 使用 [Three.js](https://threejs.org/) 的基礎圖學課程，雖然老但講得好
+* [Catlike Coding](https://catlikecoding.com/)
+  * 中文翻譯：[[教程汇总+持续更新]Unity从入门到入坟——收藏这一篇就够了](https://zhuanlan.zhihu.com/p/151238164)
+* [Red Blob Games](https://www.redblobgames.com/)
 * [Three.js Journey](https://threejs-journey.com/)
   * 待確認
 
@@ -26,6 +29,7 @@
 * [3D Math Primer for Graphics and Game Development](https://gamemath.com/book/intro.html)
 ## 線性代數
 * [Essence of linear algebra](https://www.youtube.com/watch?v=fNk_zzaMoSs&list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab)
+* [immersive linear algebra](http://immersivemath.com/ila/index.html)
 * [Introduction to Projective Geometry via Tic-Tac-Toe Grids](https://youtu.be/mTw3o8-xMIo)
   * Projective Transformation
   * Cross-ratio
