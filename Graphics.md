@@ -20,6 +20,7 @@
 * [The Book of Shaders](https://thebookofshaders.com/)
 * [The Illusion of Motion: Making Magic with Textures in the Vertex Shader](https://youtu.be/EUTE1SoOGrk)
 * [Shader Fundamentals - Normal Mapping](https://youtu.be/6_-NNKc4lrk)
+* [Removing Banding in Linelight](https://pixelmager.github.io/linelight/banding)
 
 # 數學
 * [3D Math Primer for Graphics and Game Development](https://gamemath.com/book/intro.html)
