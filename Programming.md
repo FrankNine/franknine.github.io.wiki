@@ -40,13 +40,22 @@
 
 [Object-Oriented Programming, lecture by Daniel Ingalls](https://youtu.be/Ao9W93OxQ7U)
 
+
 ## Lisp
-[SICP 中文字幕](https://www.youtube.com/watch?v=IcZSFewqr9k&list=PLkEwH_Z2WOlppy8oUfrGwFVlOuKyo3RO_)  
-[A Scheme Primer](https://spritely.institute/static/papers/scheme-primer.html)
+### SICP
+* [SICP 中文字幕](https://www.youtube.com/watch?v=IcZSFewqr9k&list=PLkEwH_Z2WOlppy8oUfrGwFVlOuKyo3RO_)
+* [《计算机程序的结构和解释》公开课 翻译项目](https://github.com/DeathKing/Learning-SICP)
+* [SICP Language](https://docs.racket-lang.org/sicp-manual/SICP_Language.html)
+* [Structure and Interpretation of Computer Programs](https://web.mit.edu/6.001/6.037/sicp.pdf)
+* [SICP JS](https://sourceacademy.org/sicpjs/foreword02)
+### Scheme
+* [A Scheme Primer](https://spritely.institute/static/papers/scheme-primer.html)
+* [Yet Another Scheme Tutorial](http://deathking.github.io/yast-cn/)
 
 ### 遊戲應用
-- [Dan Liebgold - Racket on the Playstation 3? It's Not What you Think!](https://youtu.be/oSmqbnhHp1c)
-- [Crash Bandicoot Co-Creator Andy Gavin: Extended Interview: G.O.O.L.](https://youtu.be/pSHj5UKSylk?t=5892)
+* [Dan Liebgold - Racket on the Playstation 3? It's Not What you Think!](https://youtu.be/oSmqbnhHp1c)
+* [Crash Bandicoot Co-Creator Andy Gavin: Extended Interview: G.O.O.L.](https://youtu.be/pSHj5UKSylk?t=5892)
+
 
 ## Objective-C
 [KKBOX iOS/Mac OS X 基礎開發教材](https://zonble.gitbooks.io/kkbox-ios-dev/content/)
