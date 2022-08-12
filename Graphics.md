@@ -2,13 +2,17 @@
 * [Technically Art](https://halisavakis.com/category/technically-art/)
 * [Graphics Programming weekly](https://www.jendrikillner.com/tags/weekly/)
 
-# 原理
-## 課程
+# 課程
 * [Udacity CS291](https://classroom.udacity.com/courses/cs291)
   * 使用 [Three.js](https://threejs.org/) 的基礎圖學課程，雖然老但講得好
-## GPU
+* [Lights and Shadows](https://ciechanow.ski/lights-and-shadows/)
+  * 互動式光的數學式教學
+
+# GPU
 * [Adreno™ Hardware Tutorial 1: Graphics Pipeline Overview](https://youtu.be/ynm0_EFYVhc)
-## 其他
+
+# Shader
+* [The Book of Shaders](https://thebookofshaders.com/)
 * [The Illusion of Motion: Making Magic with Textures in the Vertex Shader](https://youtu.be/EUTE1SoOGrk)
 * [Shader Fundamentals - Normal Mapping](https://youtu.be/6_-NNKc4lrk)
 
