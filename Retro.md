@@ -25,6 +25,9 @@
 # Credits Warp
 * [Super Mario World Credits Warp Explained](https://youtu.be/vAHXK2wut_I)
 
+# Input
+* [Smash Ultimate Input Lag Analysis (Button2Pixel)](https://youtu.be/FWqSODoookc)
+
 # Sprite
 * [Sprite Analysis | Street Fighter Alpha: A Study of Character Stylization](https://youtu.be/bLdbMxZn7Ec)
 
