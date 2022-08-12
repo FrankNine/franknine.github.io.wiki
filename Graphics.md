@@ -2,14 +2,15 @@
 * [Technically Art](https://halisavakis.com/category/technically-art/)
 * [Graphics Programming weekly](https://www.jendrikillner.com/tags/weekly/)
 
-# GPU
-* [Adreno™ Hardware Tutorial 1: Graphics Pipeline Overview](https://youtu.be/ynm0_EFYVhc)
-
 # 原理
+## 課程
+* [Udacity CS291](https://classroom.udacity.com/courses/cs291)
+  * 使用 [Three.js](https://threejs.org/) 的基礎圖學課程，雖然老但講得好
+## GPU
+* [Adreno™ Hardware Tutorial 1: Graphics Pipeline Overview](https://youtu.be/ynm0_EFYVhc)
+## 其他
 * [The Illusion of Motion: Making Magic with Textures in the Vertex Shader](https://youtu.be/EUTE1SoOGrk)
 * [Shader Fundamentals - Normal Mapping](https://youtu.be/6_-NNKc4lrk)
-* [THE SIMPLE YET POWERFUL MATH WE DON'T TALK ABOUT - a talk by FREYA HOLMER](https://youtu.be/R6UB7mVO3fY)
-* [Math for Game Programmers: Understanding Homogeneous Coordinates](https://youtu.be/o1n02xKP138)
 
 # 數學
 ## 線性代數
@@ -17,9 +18,13 @@
 * [Introduction to Projective Geometry via Tic-Tac-Toe Grids](https://youtu.be/mTw3o8-xMIo)
   * Projective Transformation
   * Cross-ratio
+* [Math for Game Programmers: Understanding Homogeneous Coordinates](https://youtu.be/o1n02xKP138)
 ## Geometric Algebra
 * [Siggraph2019 Geometric Algebra](https://youtu.be/tX4H_ctggYo)
 * [Let's remove Quaternions from every 3D Engine: Intro to Rotors from Geometric Algebra](http://marctenbosch.com/quaternions/)
+* [BiVector.net: Geometric Algebra Resources](https://bivector.net/)
+## 其他
+* [THE SIMPLE YET POWERFUL MATH WE DON'T TALK ABOUT - a talk by FREYA HOLMER](https://youtu.be/R6UB7mVO3fY)
 
 # Color Space
 * [Computer Color is Broken](https://youtu.be/LKnqECcg6Gw)
@@ -33,9 +38,15 @@
 * [The Benefits of Color Management](https://youtu.be/vdmFjFoE2YA)
 * [Guy Davidson - Everything you know about colour is wrong](https://youtu.be/_zQ_uBAHA4A)
 
-# Font
+# Font Rendering
 * [Slug Font Rendering Library](http://sluglibrary.com/)
 * [Life of a Pixel (Chrome University 2020)](https://youtu.be/PwYxv-43iM4)
+
+# 手作
+## Rasterizer
+* [Tiny Renderer or how OpenGL works](https://github.com/ssloy/tinyrenderer)
+## Ray Tracer
+* [Ray Tracing in One Weekend](https://raytracing.github.io/books/RayTracingInOneWeekend.html)
 
 # 個別遊戲
 * [〈七つの大罪〉をゲームで！高品質グラフィックを具現化するための技法と開発最適化のご紹介](https://youtu.be/8iKWEYvozws)
