@@ -3,12 +3,32 @@
   * [计算机图形学与混合现实在线平台](https://games-cn.org/)
 
 # Devlog
-* [I Tried Creating a Game Using Real-World Geographic Data](https://youtu.be/sLqXFF8mlEU)
-* [Trying to Improve My Geography Game with More Real-World Data](https://youtu.be/UXD97l7ZT0w)
+* Lucas Pope
+  * [Topic: Return of the Obra Dinn [Releasing Oct 18]](https://forums.tigsource.com/index.php?topic=40832)
+  * [Topic: Papers, Please [Available 8/8]](https://forums.tigsource.com/index.php?topic=29750)
+* Sebastian Lague's Tiny Geography Game
+  * [I Tried Creating a Game Using Real-World Geographic Data](https://youtu.be/sLqXFF8mlEU)
+  * [Trying to Improve My Geography Game with More Real-World Data](https://youtu.be/UXD97l7ZT0w)
+  * [Polishing and Releasing My Tiny Geography Game](https://youtu.be/pNp4ug5F6To)
+* [Scroll Back: The Theory and Practice of Cameras in Side-Scrollers](https://docs.google.com/document/d/1iNSQIyNpVGHeak6isbP6AHdHD50gs8MNXF1GCf08efg/pub)
+  * 2D Scroll 攝影機統整
 * [Pixel Art Animation. Reinvented - Astortion Devlog #26](https://youtu.be/HsOKwUwL1bE)
 
-# QA
+# QA 測試
+* [Game Automated Testing Resource Hub](https://trello.com/b/nGE5yqZk/game-automated-testing-resource-hub)
 * [Automated Testing of Gameplay Features in 'Sea of Thieves'](https://youtu.be/X673tOi8pU8)
+  * 以 Unreal Actor 為單位的測試
 * [Horizon Zero Dawn: A QA Open World Case Study](https://youtu.be/2VDlX3Dqm0w)
 * [Jan van Valburg - Automated testing for Call of Duty](https://youtu.be/6OVFbLnIFR4)
+  * Compass CI server，Python 撰寫
+  * 機器也是執行 Python Script
 * ['Final Fantasy VII' Remake: Automating Quality Assurance and the Tools for the Future](https://youtu.be/L2bJ4E_4zN8)
+
+# 音效
+* ['Unpacking': The Fun Behind the Foley](https://youtu.be/mA4nZQA2wrs)
+  * REAPER 音效切分、Wwise 匯入
+  * Google Sheet 標記、Unity 匯入 CSV、Editor 驗證
+  * 家族事業
+* [FMOD Celeste](https://www.fmod.com/docs/2.02/studio/appendix-a-celeste.html)
+  * Celeste FMOD 專案檔可供下載
+  * [Celeste FMOD Commentary](https://www.twitch.tv/videos/248998904)
