@@ -18,10 +18,15 @@
   * [Designing a Better Aim Assist for 2D Games](https://youtu.be/yGci-Lb87zs)
 * aarthificial
   * [Pixel Art Animation. Reinvented - Astortion Devlog #26](https://youtu.be/HsOKwUwL1bE)
+* [Blizzcon 開發影像](https://www.youtube.com/c/progammer/playlists)
+* [Moon Game Studios](https://www.youtube.com/user/MoonGameStudios/videos)
 
 # 遊戲設計
+* [Mental Checkpoint](https://www.youtube.com/c/MentalCheckpoint)
 * [Game Maker's Toolkit](https://www.youtube.com/c/MarkBrownGMT)
 * [Extra Credits](https://www.youtube.com/extracredits)
+## 格鬥遊戲設計
+* [Core-A Gaming](https://www.youtube.com/c/CoreAGaming/)
 
 # QA 測試
 * [Game Automated Testing Resource Hub](https://trello.com/b/nGE5yqZk/game-automated-testing-resource-hub)
