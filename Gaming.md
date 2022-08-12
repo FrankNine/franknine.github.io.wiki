@@ -20,3 +20,8 @@
   * 遊戲美術轉推
 * [PixelProspector](https://twitter.com/PixelProspector)
   * 像素遊戲
+
+# 音樂
+* [LittleVMills](https://www.youtube.com/c/LittleVMills)
+* [Smooth McGroove](https://www.youtube.com/user/SmoothMcGroove)
+* [music genre: video game 2](https://youtu.be/P3MBQciFeHo)
