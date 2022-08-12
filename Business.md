@@ -6,3 +6,4 @@
 # Case Study
 * [蝦皮衰落幕後：最像中國公司的東南亞巨頭全球化亂象](https://finance.technews.tw/2022/08/10/shopee-raod/)
 * [「500萬年薪空降大將」引發內鬥　PChome老員工曝內幕](https://finance.ettoday.net/news/2292228)
+* [因為自動飲料機而延畢的那一年](http://opass.logdown.com/posts/1273243-the-story-of-auto-beverage-machine-1)
