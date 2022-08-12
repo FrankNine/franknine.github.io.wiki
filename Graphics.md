@@ -11,6 +11,31 @@
 * [THE SIMPLE YET POWERFUL MATH WE DON'T TALK ABOUT - a talk by FREYA HOLMER](https://youtu.be/R6UB7mVO3fY)
 * [Math for Game Programmers: Understanding Homogeneous Coordinates](https://youtu.be/o1n02xKP138)
 
+# 數學
+## 線性代數
+* [Essence of linear algebra](https://www.youtube.com/watch?v=fNk_zzaMoSs&list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab)
+* [Introduction to Projective Geometry via Tic-Tac-Toe Grids](https://youtu.be/mTw3o8-xMIo)
+  * Projective Transformation
+  * Cross-ratio
+## Geometric Algebra
+* [Siggraph2019 Geometric Algebra](https://youtu.be/tX4H_ctggYo)
+* [Let's remove Quaternions from every 3D Engine: Intro to Rotors from Geometric Algebra](http://marctenbosch.com/quaternions/)
+
+# Color Space
+* [Computer Color is Broken](https://youtu.be/LKnqECcg6Gw)
+  * Gamma Space
+  * 顏色內插不應該在 Gamma Space 執行，應該在 Linear Space
+* [A perceptual color space for image processing](https://bottosson.github.io/posts/oklab/)
+  * 號稱比 Linear Interpolation 更好、介於 Gamma 跟 Linear 之間的 Oklab Perceptual Interpolation
+  * [Adobe 採用](https://twitter.com/bjornornorn/status/1453069681082896394)
+* [Mixbox - Practical Pigment Mixing for Digital Painting](https://scrtwpns.com/mixbox/)
+  * 改良顏料混色模擬
+* [The Benefits of Color Management](https://youtu.be/vdmFjFoE2YA)
+* [Guy Davidson - Everything you know about colour is wrong](https://youtu.be/_zQ_uBAHA4A)
+
+# Font
+* [Slug Font Rendering Library](http://sluglibrary.com/)
+* [Life of a Pixel (Chrome University 2020)](https://youtu.be/PwYxv-43iM4)
 
 # 個別遊戲
 * [〈七つの大罪〉をゲームで！高品質グラフィックを具現化するための技法と開発最適化のご紹介](https://youtu.be/8iKWEYvozws)
@@ -19,11 +44,3 @@
 * [From mobile to high-end PC: Achieving high quality anime style rendering on Unity (崩壞 3)](https://youtu.be/egHSE0dpWRw)
 * [「原神」におけるコンソールプラットフォーム開発](https://youtu.be/St1VqOctvnY)
 * [Creating Portals in Unreal for Psychonauts 2](https://youtu.be/w-Z1Fx0LvDc)
-
-# Color Space
-* [Computer Color is Broken](https://youtu.be/LKnqECcg6Gw)
-* [The Benefits of Color Management](https://youtu.be/vdmFjFoE2YA)
-* [Guy Davidson - Everything you know about colour is wrong](https://youtu.be/_zQ_uBAHA4A)
-
-# Font
-* [Life of a Pixel (Chrome University 2020)](https://youtu.be/PwYxv-43iM4)
