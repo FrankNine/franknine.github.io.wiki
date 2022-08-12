@@ -3,6 +3,7 @@
 * OO: Sandi Metz
 * Test: Ian Cooper
 * Functional (業界): Kevlin Henney
+  * [Refactoring to Immutability - Kevlin Henney](https://youtu.be/APUCMSPiNh4)
 * Functiona (學界): James Koppel
 * DDD (Functional), Monad: Scott Wlaschin
 * Optimization: Casey Muratori
