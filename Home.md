@@ -7,7 +7,7 @@
   * [除錯](除錯)
     * [Android 分析工具](Android-分析工具)
 * [願景](願景)
-* [書籤](書籤)
+* 書籤
   * [Programming](Programming)
   * [Graphics](Graphics)
   * [Game Development](Game-Development)
