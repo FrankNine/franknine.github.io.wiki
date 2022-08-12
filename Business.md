@@ -1,4 +1,8 @@
 # 行銷
-[Darius Kazemi, Tiny Subversions](https://youtu.be/l_F9jxsfGCw)
-* 病毒式爆紅是不能控制的
-* 完全相同的東西可以試兩次一次不會爆，第二次起飛
+* [Darius Kazemi, Tiny Subversions](https://youtu.be/l_F9jxsfGCw)
+  * 病毒式爆紅是不能控制的
+  * 完全相同的東西可以試兩次一次不會爆，第二次起飛
+
+# Case Study
+* [蝦皮衰落幕後：最像中國公司的東南亞巨頭全球化亂象](https://finance.technews.tw/2022/08/10/shopee-raod/)
+* [「500萬年薪空降大將」引發內鬥　PChome老員工曝內幕](https://finance.ettoday.net/news/2292228)
