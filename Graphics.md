@@ -5,10 +5,13 @@
 # 課程
 * [Udacity CS291](https://classroom.udacity.com/courses/cs291)
   * 使用 [Three.js](https://threejs.org/) 的基礎圖學課程，雖然老但講得好
-* [Lights and Shadows](https://ciechanow.ski/lights-and-shadows/)
-  * 互動式光的數學式教學
 * [Three.js Journey](https://threejs-journey.com/)
   * 待確認
+
+# 光學
+* [Lights and Shadows](https://ciechanow.ski/lights-and-shadows/)
+  * 互動式光的數學式教學
+* [Ray Optics Simulation](https://ricktu288.github.io/ray-optics/)
 
 # GPU
 * [Adreno™ Hardware Tutorial 1: Graphics Pipeline Overview](https://youtu.be/ynm0_EFYVhc)
@@ -19,6 +22,7 @@
 * [Shader Fundamentals - Normal Mapping](https://youtu.be/6_-NNKc4lrk)
 
 # 數學
+* [3D Math Primer for Graphics and Game Development](https://gamemath.com/book/intro.html)
 ## 線性代數
 * [Essence of linear algebra](https://www.youtube.com/watch?v=fNk_zzaMoSs&list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab)
 * [Introduction to Projective Geometry via Tic-Tac-Toe Grids](https://youtu.be/mTw3o8-xMIo)
