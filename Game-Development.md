@@ -14,7 +14,14 @@
   * [Polishing and Releasing My Tiny Geography Game](https://youtu.be/pNp4ug5F6To)
 * [Scroll Back: The Theory and Practice of Cameras in Side-Scrollers](https://docs.google.com/document/d/1iNSQIyNpVGHeak6isbP6AHdHD50gs8MNXF1GCf08efg/pub)
   * 2D Scroll 攝影機統整
-* [Pixel Art Animation. Reinvented - Astortion Devlog #26](https://youtu.be/HsOKwUwL1bE)
+* t3ssel8r
+  * [Designing a Better Aim Assist for 2D Games](https://youtu.be/yGci-Lb87zs)
+* aarthificial
+  * [Pixel Art Animation. Reinvented - Astortion Devlog #26](https://youtu.be/HsOKwUwL1bE)
+
+# 遊戲設計
+* [Game Maker's Toolkit](https://www.youtube.com/c/MarkBrownGMT)
+* [Extra Credits](https://www.youtube.com/extracredits)
 
 # QA 測試
 * [Game Automated Testing Resource Hub](https://trello.com/b/nGE5yqZk/game-automated-testing-resource-hub)
