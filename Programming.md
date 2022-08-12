@@ -32,6 +32,9 @@
 * 控制重啟粒度的系統 [Erlang supervisor](https://www.erlang.org/doc/man/supervisor.html)
 * 能自動重啟還是要蒐集鑑識資訊抓現在未知，以後該已知的錯
 
+[C Isn't A Programming Language Anymore](https://gankra.github.io/blah/c-isnt-a-language)
+* 作業系統都用 C 或是 C++ 當操作介面，使得它們定位在其他語言之上
+
 [Composition over Inheritance](https://youtu.be/wfMtDGfHWpA)
 * Composition > Inheritance 範例
 
