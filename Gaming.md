@@ -2,6 +2,7 @@
 * [MandaloreGaming](https://www.youtube.com/c/MandaloreGaming)
 * [SsethTzeentach](https://www.youtube.com/c/SsethTzeentach)
 * [videogamedunkey](https://www.youtube.com/user/videogamedunkey)
+* [DidYouKnowGaming?](https://www.youtube.com/user/DYKGaming/)
 * [森纳映画](https://www.youtube.com/c/SONAR%E6%A3%AE%E7%BA%B3%E6%98%A0%E7%94%BB)
 * [芒果冰OL](https://www.youtube.com/channel/UCIUYqpXe7yok4x3VkK67B3Q)
 * [老孫聊遊戲](https://www.youtube.com/c/%E8%80%81%E5%AD%99%E8%81%8A%E6%B8%B8%E6%88%8F)
