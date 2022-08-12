@@ -51,6 +51,9 @@
 ## Objective-C
 [KKBOX iOS/Mac OS X 基礎開發教材](https://zonble.gitbooks.io/kkbox-ios-dev/content/)
 
+# Monad
+* [I would complement it with](https://news.ycombinator.com/item?id=28941127)
+
 # 測試
 [Automated testing for Call of Duty](https://www.youtube.com/watch?v=6OVFbLnIFR4)
 * Per-commit build 約 30 分，會平行建置，真的塞車會 skip
