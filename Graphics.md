@@ -67,3 +67,4 @@
 * [「原神」におけるコンソールプラットフォーム開発](https://youtu.be/St1VqOctvnY)
 * [Creating Portals in Unreal for Psychonauts 2](https://youtu.be/w-Z1Fx0LvDc)
 * [Tech Art of Wizard with a Gun - Water](https://straypixels.net/wwag-waterfalls/)
+* [アニメ作品の世界にいるかのようなグラフィックスが魅力のファンタジーアートRPG『二ノ国: Cross Worlds』](https://cgworld.jp/feature/202109-2worlds-2.html)
