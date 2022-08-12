@@ -1,10 +1,14 @@
-# CRT
-* [How a TV Works in Slow Motion - The Slow Mo Guys](https://youtu.be/3BJU2drrtCM?t=105)
-
-# Credits Warp
-* [Super Mario World Credits Warp Explained](https://youtu.be/vAHXK2wut_I)
+# General
+* [The 8-Bit Guy](https://www.youtube.com/c/The8BitGuy)
+* [LGR](https://www.youtube.com/user/phreakindee)
+* [GameHut](https://www.youtube.com/c/GameHut)
+* [Modern Vintage Gamer](https://www.youtube.com/c/ModernVintageGamer)
+* [Retrohistories](https://www.youtube.com/user/trioptimumuk)
 
 # Programming
+* [Displaced Gamers](https://www.youtube.com/c/DisplacedGamers)
+* [Retro Game Mechanics Explained](https://www.youtube.com/c/RetroGameMechanicsExplained)
+* [stacksmashing](https://www.youtube.com/c/stacksmashing)
 * [我為什麼要把《惡魔城X：月下夜想曲》逆移植到世嘉MD？我是怎么做的？](https://youtu.be/28D0c56oBKE)
 * [The Ultimate Game Boy Talk (33c3)](https://youtu.be/HyzD8pNlpwI)
 * [How we fit an NES game into 40 Kilobytes](https://youtu.be/ZWQ0591PAxM)
@@ -14,6 +18,12 @@
 * [How Old School Computers and Games Work, The 8-Bit Guy](https://www.youtube.com/playlist?list=PLfABUWdDse7bfBp4HvkN_RSKdXygMO71Z)
 * [SuperRT - Realtime raytracing on the SNES](https://youtu.be/VeFF344NbZ4)
 * [【レトロゲーム再現】スーパーファミコンの疑似3D 【ゲーム・プログラミング】](https://youtu.be/mt4woV9fiDI)
+
+# CRT
+* [How a TV Works in Slow Motion - The Slow Mo Guys](https://youtu.be/3BJU2drrtCM?t=105)
+
+# Credits Warp
+* [Super Mario World Credits Warp Explained](https://youtu.be/vAHXK2wut_I)
 
 # Sprite
 * [Sprite Analysis | Street Fighter Alpha: A Study of Character Stylization](https://youtu.be/bLdbMxZn7Ec)
