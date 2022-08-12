@@ -13,6 +13,7 @@
   * [Game Development](Game-Development)
   * [Network](Network)
   * [Optimization](Optimization)
+  * [Gaming](Gaming)
   * [Retro](Retro)
   * [Procedure](Procedure)
   * [Toolsmith](Toolsmith)
