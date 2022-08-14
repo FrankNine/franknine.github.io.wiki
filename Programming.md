@@ -7,6 +7,17 @@
 * Functiona (學界): James Koppel
 * DDD (Functional), Monad: Scott Wlaschin
 * Optimization: Casey Muratori
+  * [Simple Code, High Performance](https://youtu.be/Ge3aKEmZcqY)
+    * Witness 的 Ray Cast 案例：以對問題的知識限縮問題的 Domain，尋求以簡單解替代通用解（ex 往下透影取代可以任方向射線的 Ray Cast Library）
+    * ["Simple Code" Follow-up Part 1: A (Very) Simplified CPU Diagram](https://youtu.be/8VakkEFOiJc)
+    * ["Simple Code" Follow-up Part 2: Analysis with Compiler Explorer and UICA](https://youtu.be/1tEqsQ55-8I)
+  * [Where Does Bad Code Come From?](https://youtu.be/7YpFGkG-u1w)
+    * ["Where Does Bad Code Come From?" - Q&A](https://youtu.be/cOcaj_cRBvE)
+  * [The Only Unbreakable Law](https://youtu.be/5IUj1EZwpJY)
+    * Conway's Law
+    * 軟體架構會長得像公司人事組織架構，加上 Leagcy Code 帶進來的過往人事架構
+  * [Twenty Minutes of Reasons to Use the RemedyBG Debugger](https://youtu.be/r9eQth4Q5jg)
+  * [Video Game Programming From Scratch With Casey Muratori](https://corecursive.com/062-game-programming/)
 * Design Pattern: Bob Nystrom (另有 What color is your function)
 
 # 語言
