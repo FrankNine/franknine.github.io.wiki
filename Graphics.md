@@ -47,6 +47,7 @@
 * [Visualizing quaternions (4d numbers) with stereographic projection](https://youtu.be/d4EgbgTm0Bg)
 * [Quaternions and 3d rotation, explained interactively](https://youtu.be/zjMuIxRvygQ)
   * [Visualizing Quaternions An explorable video series](https://eater.net/quaternions)
+  * 內插踩到 Gimble Lock 範例：[Most realistic graphics ever in Fifa history](https://www.reddit.com/r/FIFA/comments/9gms3n/most_realistic_graphics_ever_in_fifa_history/)
 ## 其他
 * [THE SIMPLE YET POWERFUL MATH WE DON'T TALK ABOUT - a talk by FREYA HOLMER](https://youtu.be/R6UB7mVO3fY)
 
