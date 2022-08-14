@@ -41,6 +41,7 @@
 * [What is the Inverse of a Vector?](https://mattferraro.dev/posts/geometric-algebra)
 * [Siggraph2019 Geometric Algebra](https://youtu.be/tX4H_ctggYo)
 * [Let's remove Quaternions from every 3D Engine: Intro to Rotors from Geometric Algebra](http://marctenbosch.com/quaternions/)
+* [Geometric Algebra in 2D - Two Reflections is a Rotation](https://youtu.be/Hy2gbdbrJZ8)
 * [BiVector.net: Geometric Algebra Resources](https://bivector.net/)
 ## 其他
 * [THE SIMPLE YET POWERFUL MATH WE DON'T TALK ABOUT - a talk by FREYA HOLMER](https://youtu.be/R6UB7mVO3fY)
