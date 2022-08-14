@@ -37,6 +37,7 @@
   * Cross-ratio
 * [Math for Game Programmers: Understanding Homogeneous Coordinates](https://youtu.be/o1n02xKP138)
 ## Geometric Algebra
+* [What is the Inverse of a Vector?](https://mattferraro.dev/posts/geometric-algebra)
 * [Siggraph2019 Geometric Algebra](https://youtu.be/tX4H_ctggYo)
 * [Let's remove Quaternions from every 3D Engine: Intro to Rotors from Geometric Algebra](http://marctenbosch.com/quaternions/)
 * [BiVector.net: Geometric Algebra Resources](https://bivector.net/)
