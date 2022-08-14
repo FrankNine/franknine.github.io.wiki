@@ -43,6 +43,10 @@
 * [Let's remove Quaternions from every 3D Engine: Intro to Rotors from Geometric Algebra](http://marctenbosch.com/quaternions/)
 * [Geometric Algebra in 2D - Two Reflections is a Rotation](https://youtu.be/Hy2gbdbrJZ8)
 * [BiVector.net: Geometric Algebra Resources](https://bivector.net/)
+# Quaternion
+* [Visualizing quaternions (4d numbers) with stereographic projection](https://youtu.be/d4EgbgTm0Bg)
+* [Quaternions and 3d rotation, explained interactively](https://youtu.be/zjMuIxRvygQ)
+  * [Visualizing Quaternions An explorable video series](https://eater.net/quaternions)
 ## 其他
 * [THE SIMPLE YET POWERFUL MATH WE DON'T TALK ABOUT - a talk by FREYA HOLMER](https://youtu.be/R6UB7mVO3fY)
 
