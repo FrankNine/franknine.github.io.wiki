@@ -26,6 +26,7 @@
 * [The Illusion of Motion: Making Magic with Textures in the Vertex Shader](https://youtu.be/EUTE1SoOGrk)
 * [Shader Fundamentals - Normal Mapping](https://youtu.be/6_-NNKc4lrk)
 * [Removing Banding in Linelight](https://pixelmager.github.io/linelight/banding)
+  * 蓄意加入 Noise
 
 # 數學
 * [3D Math Primer for Graphics and Game Development](https://gamemath.com/book/intro.html)
@@ -52,26 +53,35 @@
   * 號稱比 Linear Interpolation 更好、介於 Gamma 跟 Linear 之間的 Oklab Perceptual Interpolation
   * [Adobe 採用](https://twitter.com/bjornornorn/status/1453069681082896394)
 * [Mixbox - Practical Pigment Mixing for Digital Painting](https://scrtwpns.com/mixbox/)
-  * 改良顏料混色模擬
-* [The Benefits of Color Management](https://youtu.be/vdmFjFoE2YA)
-* [Guy Davidson - Everything you know about colour is wrong](https://youtu.be/_zQ_uBAHA4A)
+  * 改良的顏料混色模擬
 
 # Font Rendering
 * [Slug Font Rendering Library](http://sluglibrary.com/)
-* [Life of a Pixel (Chrome University 2020)](https://youtu.be/PwYxv-43iM4)
+  * GPU Font Renderer
+  * 作者表示無法只做成 Unity Plugin，需要 Unity 願意改動引擎本體：  
+    https://twitter.com/EricLengyel/status/963237915097628672
 
 # 手作
 ## Rasterizer
-* [Tiny Renderer or how OpenGL works](https://github.com/ssloy/tinyrenderer)
+* [Tiny Renderer or how OpenGL works](https://github.com/ssloy/tinyrenderer/wiki/Lesson-0:-getting-started)
+  * 三角形填充法
+    * 非平行：[Line Sweeping](https://github.com/ssloy/tinyrenderer/wiki/Lesson-2:-Triangle-rasterization-and-back-face-culling#old-school-method-line-sweeping)
+    * 平行：[Barycentric Coordinate](https://github.com/ssloy/tinyrenderer/wiki/Lesson-2:-Triangle-rasterization-and-back-face-culling#the-method-i-adopt-for-my-code)
 ## Ray Tracer
 * [Ray Tracing in One Weekend](https://raytracing.github.io/books/RayTracingInOneWeekend.html)
+  * https://github.com/RayTracing/raytracing.github.io/
+  * 可免費閱讀
+* [The Ray Tracer Challenge](http://raytracerchallenge.com/)
 
 # 個別遊戲
-* [〈七つの大罪〉をゲームで！高品質グラフィックを具現化するための技法と開発最適化のご紹介](https://youtu.be/8iKWEYvozws)
-* [Splatoon and Splatoon 2: How to Invent a Stylish Franchise with Global Appeal](https://youtu.be/2VwTVIEge1g)
-* [The Real-time VFX of Spellsouls](https://youtu.be/YZWKdw03Gls)
+## 米哈遊
 * [From mobile to high-end PC: Achieving high quality anime style rendering on Unity (崩壞 3)](https://youtu.be/egHSE0dpWRw)
 * [「原神」におけるコンソールプラットフォーム開発](https://youtu.be/St1VqOctvnY)
-* [Creating Portals in Unreal for Psychonauts 2](https://youtu.be/w-Z1Fx0LvDc)
-* [Tech Art of Wizard with a Gun - Water](https://straypixels.net/wwag-waterfalls/)
+# 其他動畫風格
+* [〈七つの大罪〉をゲームで！高品質グラフィックを具現化するための技法と開発最適化のご紹介](https://youtu.be/8iKWEYvozws)
 * [アニメ作品の世界にいるかのようなグラフィックスが魅力のファンタジーアートRPG『二ノ国: Cross Worlds』](https://cgworld.jp/feature/202109-2worlds-2.html)
+* [Splatoon and Splatoon 2: How to Invent a Stylish Franchise with Global Appeal](https://youtu.be/2VwTVIEge1g)
+# 其他
+* [The Real-time VFX of Spellsouls](https://youtu.be/YZWKdw03Gls)
+* [Creating Portals in Unreal for Psychonauts 2](https://youtu.be/w-Z1Fx0LvDc)
+  * 最詳盡的傳送門實作教學
