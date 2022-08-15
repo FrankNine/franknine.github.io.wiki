@@ -81,6 +81,10 @@
 ## Objective-C
 [KKBOX iOS/Mac OS X 基礎開發教材](https://zonble.gitbooks.io/kkbox-ios-dev/content/)
 
+# Category Theory
+* [Category Theory for Programmers](https://bartoszmilewski.com/2014/10/28/category-theory-for-programmers-the-preface/)
+* [27 Unhelpful Facts About Category Theory](https://youtu.be/H0Ek86IH-3Y)
+
 # Monad
 * [I would complement it with](https://news.ycombinator.com/item?id=28941127)
 
