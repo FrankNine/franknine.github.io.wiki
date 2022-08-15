@@ -11,6 +11,7 @@
   * [Programming](Programming)
   * [Graphics](Graphics)
   * [Game Development](Game-Development)
+  * [Animation](Animation)
   * [Network](Network)
   * [Optimization](Optimization)
   * [Gaming](Gaming)
