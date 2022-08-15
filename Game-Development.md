@@ -12,8 +12,6 @@
   * [I Tried Creating a Game Using Real-World Geographic Data](https://youtu.be/sLqXFF8mlEU)
   * [Trying to Improve My Geography Game with More Real-World Data](https://youtu.be/UXD97l7ZT0w)
   * [Polishing and Releasing My Tiny Geography Game](https://youtu.be/pNp4ug5F6To)
-* [Scroll Back: The Theory and Practice of Cameras in Side-Scrollers](https://docs.google.com/document/d/1iNSQIyNpVGHeak6isbP6AHdHD50gs8MNXF1GCf08efg/pub)
-  * 2D Scroll 攝影機統整
 * t3ssel8r
   * [Designing a Better Aim Assist for 2D Games](https://youtu.be/yGci-Lb87zs)
 * aarthificial
@@ -22,11 +20,20 @@
 * [Moon Game Studios](https://www.youtube.com/user/MoonGameStudios/videos)
 
 # 遊戲設計
+## YouTube 頻道
+### 通用設計
 * [Mental Checkpoint](https://www.youtube.com/c/MentalCheckpoint)
 * [Game Maker's Toolkit](https://www.youtube.com/c/MarkBrownGMT)
 * [Extra Credits](https://www.youtube.com/extracredits)
-## 格鬥遊戲設計
+### 格鬥遊戲設計
 * [Core-A Gaming](https://www.youtube.com/c/CoreAGaming/)
+## 機制探討
+* [Scroll Back: The Theory and Practice of Cameras in Side-Scrollers](https://docs.google.com/document/d/1iNSQIyNpVGHeak6isbP6AHdHD50gs8MNXF1GCf08efg/pub)
+  * 2D Scroll 攝影機統整
+  * GDC 演講：https://www.youtube.com/watch?v=pdvCO97jOQk
+* [Celeste 動作容錯系統](https://twitter.com/MaddyThorson/status/1238338574220546049)
+  * Medium 版本：[Celeste & Forgiveness](https://maddythorson.medium.com/celeste-forgiveness-31e4a40399f1)
+　* Source Code：https://github.com/NoelFB/Celeste/tree/master/Source/Player
 
 # QA 測試
 * [Game Automated Testing Resource Hub](https://trello.com/b/nGE5yqZk/game-automated-testing-resource-hub)
