@@ -21,7 +21,20 @@
 * [PixelProspector](https://twitter.com/PixelProspector)
   * 像素遊戲
 
+# 非技術開發傳記
+* [The Most Dangerous Gamer](https://www.theatlantic.com/magazine/archive/2012/05/the-most-dangerous-gamer/308928/)
+  * 簡體中文翻譯：[最危险的游戏开发者：对话 Jonathan Blow](https://indienova.com/indie-game-news/the-most-dangerous-gamer/)
+* [Masters of Doom](https://en.wikipedia.org/wiki/Masters_of_Doom)
+
 # 音樂
 * [LittleVMills](https://www.youtube.com/c/LittleVMills)
 * [Smooth McGroove](https://www.youtube.com/user/SmoothMcGroove)
 * [music genre: video game 2](https://youtu.be/P3MBQciFeHo)
+* [BAD APPLE!! || METAL COVER by RichaadEB ft. Cristina Vee](https://youtu.be/9Xz4NV0zsbY)
+
+# 遊戲剪輯
+* [Go Right](https://www.youtube.com/watch?v=3qaVhzJLfag)
+  * Archive.org：https://archive.org/details/GoRight
+* Jess T
+  * [The Video Games of 2012](https://youtu.be/vjiHydlmL24)
+  * [The Video Games of 2013](https://youtu.be/MEkjrUo0RO4)
