@@ -12,9 +12,12 @@
   * [I Tried Creating a Game Using Real-World Geographic Data](https://youtu.be/sLqXFF8mlEU)
   * [Trying to Improve My Geography Game with More Real-World Data](https://youtu.be/UXD97l7ZT0w)
   * [Polishing and Releasing My Tiny Geography Game](https://youtu.be/pNp4ug5F6To)
-* [Xbox Pioneers: Creativity & Innovation — Past, Present & Future](https://youtu.be/tadtqchbbh0)
-* [Power On: The Story of Xbox](https://www.youtube.com/watch?v=AJYsA1jXf60&list=PL0il2l-B_WwadxfTkK3-NLoYNcQEHdBGO)
-  * 有中文字幕
+* Xbox
+  * [Xbox Pioneers: Creativity & Innovation — Past, Present & Future](https://youtu.be/tadtqchbbh0)
+  * [Power On: The Story of Xbox](https://www.youtube.com/watch?v=AJYsA1jXf60&list=PL0il2l-B_WwadxfTkK3-NLoYNcQEHdBGO)
+    * 有中文字幕
+* Riot
+  * [The Legends of Runeterra CI/CD Pipeline](https://technology.riotgames.com/news/legends-runeterra-cicd-pipeline)
 * [God of War | Raising Kratos | "Making Of" Documentary](https://youtu.be/ra_R-K_IoUc)
   * [PS4『God of War』戰神再起紀錄片(繁體中文字幕版)](https://youtu.be/SxgIFnD3b6w)
   * 到 Ascension 市調顯示人們已經厭煩了打打殺殺的 Kratos
