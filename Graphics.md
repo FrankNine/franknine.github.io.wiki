@@ -18,8 +18,20 @@
 * [Ray Optics Simulation](https://ricktu288.github.io/ray-optics/)
 
 # GPU
+* [Arm Mali GPU Training Series](https://www.youtube.com/watch?v=tnR4mExVClY&list=PLKjl7IFAwc4QUTejaX2vpIwXstbgf8Ik7)
+  * 有中文字幕 by Owen
 * [A trip through the Graphics Pipeline 2011](https://fgiesen.wordpress.com/2011/07/09/a-trip-through-the-graphics-pipeline-2011-index/)
 * [Adreno™ Hardware Tutorial 1: Graphics Pipeline Overview](https://youtu.be/ynm0_EFYVhc)
+
+# IEEE 754 浮點數
+* [Floating Point Visually Explained](https://fabiensanglard.net/floating_point_visually_explained/)
+* [Floating-point Precision Breakdown](https://twitter.com/BigVinegar/status/1239181197172826112)
+  * VRchat 第一人稱觀測遠離原點，浮點數開始喪失精度的現象
+  * [Floating Point Leviathan](https://twitter.com/floatingpointl1/status/1344978040732971009)
+    * 刻意製造喪失精度視覺效果的遊戲
+  * [曠野之息喪失精度案例](https://twitter.com/old_sound/status/1036515934540771328)
+* [動態網格視覺化](https://twitter.com/D_M_Gregory/status/1044008750162604032)
+* [靜態網格視覺化](https://twitter.com/_AlecJacobson/status/1339666344061628432)
 
 # Shader
 * [The Book of Shaders](https://thebookofshaders.com/)
@@ -43,7 +55,7 @@
 * [Let's remove Quaternions from every 3D Engine: Intro to Rotors from Geometric Algebra](http://marctenbosch.com/quaternions/)
 * [Geometric Algebra in 2D - Two Reflections is a Rotation](https://youtu.be/Hy2gbdbrJZ8)
 * [BiVector.net: Geometric Algebra Resources](https://bivector.net/)
-# Quaternion
+## Quaternion
 * [Visualizing quaternions (4d numbers) with stereographic projection](https://youtu.be/d4EgbgTm0Bg)
 * [Quaternions and 3d rotation, explained interactively](https://youtu.be/zjMuIxRvygQ)
   * [Visualizing Quaternions An explorable video series](https://eater.net/quaternions)
@@ -91,3 +103,18 @@
 * [The Real-time VFX of Spellsouls](https://youtu.be/YZWKdw03Gls)
 * [Creating Portals in Unreal for Psychonauts 2](https://youtu.be/w-Z1Fx0LvDc)
   * 最詳盡的傳送門實作教學
+
+# Frame 分析
+## Behind the Pretty Frames
+* [Behind the Pretty Frames: Resident Evil](https://mamoniem.com/behind-the-pretty-frames-resident-evil/)
+* [Behind the Pretty Frames: Elden Ring](https://mamoniem.com/behind-the-pretty-frames-elden-ring/)
+* [Behind the Pretty Frames: God of War](https://mamoniem.com/behind-the-pretty-frames-god-of-war/)
+## Adrian Courrèges
+* [Graphics Studies Compilation](https://www.adriancourreges.com/blog/2020/12/29/graphics-studies-compilation/)
+* [Metal Gear Solid V - Graphics Study](https://www.adriancourreges.com/blog/2017/12/15/mgs-v-graphics-study/)
+* [DOOM (2016) - Graphics Study](https://www.adriancourreges.com/blog/2016/09/09/doom-2016-graphics-study/)
+* [GTA V - Graphics Study](https://www.adriancourreges.com/blog/2015/11/02/gta-v-graphics-study/)
+  * [GTA V - Graphics Study - Part 2](https://www.adriancourreges.com/blog/2015/11/02/gta-v-graphics-study-part-2/)
+  * [GTA V - Graphics Study - Part 3](https://www.adriancourreges.com/blog/2015/11/02/gta-v-graphics-study-part-3/)
+## Fabien Sanglard
+* [Doom3 Source Code Review](https://fabiensanglard.net/doom3/)
