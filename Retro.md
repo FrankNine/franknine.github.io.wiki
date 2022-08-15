@@ -5,7 +5,12 @@
 * [Modern Vintage Gamer](https://www.youtube.com/c/ModernVintageGamer)
 * [Retrohistories](https://www.youtube.com/user/trioptimumuk)
 
+
 # Programming
+* ["Game Development in Eight Bits" by Kevin Zurawel](https://youtu.be/TPbroUDHG0s)
+  * 紅白機硬體儲存空間，如何節約
+  * 如何在有限的計算力下做魂斗羅的彈幕碰撞偵測
+  * 如何得到亂數
 * [Displaced Gamers](https://www.youtube.com/c/DisplacedGamers)
 * [Retro Game Mechanics Explained](https://www.youtube.com/c/RetroGameMechanicsExplained)
 * [stacksmashing](https://www.youtube.com/c/stacksmashing)
@@ -13,20 +18,28 @@
 * [The Ultimate Game Boy Talk (33c3)](https://youtu.be/HyzD8pNlpwI)
 * [How we fit an NES game into 40 Kilobytes](https://youtu.be/ZWQ0591PAxM)
 
+
 # Graphics
 * [電玩畫質簡史 (一)：像素先驅 - Ahoy 系列](https://youtu.be/QlOOYAMoNz8)
 * [How Old School Computers and Games Work, The 8-Bit Guy](https://www.youtube.com/playlist?list=PLfABUWdDse7bfBp4HvkN_RSKdXygMO71Z)
 * [SuperRT - Realtime raytracing on the SNES](https://youtu.be/VeFF344NbZ4)
 * [【レトロゲーム再現】スーパーファミコンの疑似3D 【ゲーム・プログラミング】](https://youtu.be/mt4woV9fiDI)
 
-# CRT
+
+# 硬體
+## CRT
 * [How a TV Works in Slow Motion - The Slow Mo Guys](https://youtu.be/3BJU2drrtCM?t=105)
+## 晶片
+* [](https://twitter.com/russelbuck/status/1474108824961363971)
+  * Decap 拆除晶片封裝，用顯微鏡觀察晶片以獲得模擬用資訊的示範
+  * 找到硬體彩蛋
+## Input
+* [Smash Ultimate Input Lag Analysis (Button2Pixel)](https://youtu.be/FWqSODoookc)
+
 
 # Credits Warp
 * [Super Mario World Credits Warp Explained](https://youtu.be/vAHXK2wut_I)
 
-# Input
-* [Smash Ultimate Input Lag Analysis (Button2Pixel)](https://youtu.be/FWqSODoookc)
 
 # Sprite
 * [Sprite Analysis | Street Fighter Alpha: A Study of Character Stylization](https://youtu.be/bLdbMxZn7Ec)
