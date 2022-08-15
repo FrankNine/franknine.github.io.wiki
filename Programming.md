@@ -23,6 +23,7 @@
     * 又稱 Clean Architecture、Hexagonal Architecture、Port and Adapters... 但重點一直是 Pure
     * 很多時候你想做 Dependency Injection 只是因為你想在三明治內層 Pure 的部位打 Side-effect，往兩頭外層推就不需要注入了（Dependency Rejection）
     * [From dependency injection to dependency rejection](https://blog.ploeh.dk/2017/01/27/from-dependency-injection-to-dependency-rejection/)
+* [Favor real dependencies for unit testing](https://stackoverflow.blog/2022/01/03/favor-real-dependencies-for-unit-testing/)
 ## Functional (學界)：James Koppel
 * [Abstraction: Not What You Think It Is](https://www.pathsensitive.com/2022/03/abstraction-not-what-you-think-it-is.html)
 ## Functional DDD：Scott Wlaschin
