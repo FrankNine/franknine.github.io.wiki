@@ -31,6 +31,7 @@
 * [Scroll Back: The Theory and Practice of Cameras in Side-Scrollers](https://docs.google.com/document/d/1iNSQIyNpVGHeak6isbP6AHdHD50gs8MNXF1GCf08efg/pub)
   * 2D Scroll 攝影機統整
   * GDC 演講：https://www.youtube.com/watch?v=pdvCO97jOQk
+  * IGDSHARE 翻譯：https://igdshare.org/content/gdc2015-2d-scrolling-itay-keren
 * [Celeste 動作容錯系統](https://twitter.com/MaddyThorson/status/1238338574220546049)
   * Medium 版本：[Celeste & Forgiveness](https://maddythorson.medium.com/celeste-forgiveness-31e4a40399f1)
 　* Source Code：https://github.com/NoelFB/Celeste/tree/master/Source/Player
