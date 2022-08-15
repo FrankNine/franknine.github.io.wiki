@@ -6,13 +6,23 @@
   * [Refactoring to Immutability - Kevlin Henney](https://youtu.be/APUCMSPiNh4)
 * Functiona (學界): James Koppel
 * DDD (Functional), Monad: Scott Wlaschin
+  * [Railway Oriented Programming](https://fsharpforfunandprofit.com/rop/)
+  * > [Twitter](https://twitter.com/aaefiikmnnnr/status/1451826450441531393)：Monad 不難，但是他沒有現實中的比方。看到在打比方的教學就直接關掉，像是盒子、馬桶塞甚麼的。唯一可以看的比方是 Scott Wlaschin 的 Railway Oriented Programming[0]，但是鐵路比方的是 Maybe Monad 不是 Monad。Monad 就是這麼 Meta，但是不難。
 * Optimization: Casey Muratori
   * [Simple Code, High Performance](https://youtu.be/Ge3aKEmZcqY)
     * Witness 的 Ray Cast 案例：以對問題的知識限縮問題的 Domain，尋求以簡單解替代通用解（ex 往下透影取代可以任方向射線的 Ray Cast Library）
+    * > [Twitter](https://twitter.com/aaefiikmnnnr/status/1449646746154377218)：最佳化之神終於做了比較入門的教學 (大部分聽得懂)。用第一原則分析硬體能做多少 ops，會發現現在很多程式都比理論速度慢三個數量級以上。不過這也大概是業界不同的關係，遊戲界效能就是真金白銀的競爭優勢，早期大家都是比誰能從機器榨出比較多的效能來畫面輾壓對方。
     * ["Simple Code" Follow-up Part 1: A (Very) Simplified CPU Diagram](https://youtu.be/8VakkEFOiJc)
     * ["Simple Code" Follow-up Part 2: Analysis with Compiler Explorer and UICA](https://youtu.be/1tEqsQ55-8I)
   * [Where Does Bad Code Come From?](https://youtu.be/7YpFGkG-u1w)
+    * > [Twitter](https://twitter.com/aaefiikmnnnr/status/1458140125632688129)：SOLID 沒有被用實際的數據量測（有遵循跟沒遵循相比，使用人月的增減、產出的品質、新進人員閱讀上手所需要的時間），不像演算法 Big O 一翻兩瞪眼。變成不確定有沒有用的東西一直流傳（我自己覺得 Scrum 的爛帳也是）  
+務實就是數據說話，Clean Code 像是宗教儀式
     * ["Where Does Bad Code Come From?" - Q&A](https://youtu.be/cOcaj_cRBvE)
+      > [Twitter](https://twitter.com/aaefiikmnnnr/status/1458148932127629313)：
+      > * 沒有人能預先設計出所有實作細節，如果能就等於你已經有程式了
+      > * 決定實作細節是探索的過程，有 35 年經驗還是不會跟你說這不用試
+      > * 預寫設計文件因為不完整無法執行量測，只會把探索鎖死在不知好壞的位置
+      > * 文件記錄做過的事，而非訂死要做的事
   * [The Only Unbreakable Law](https://youtu.be/5IUj1EZwpJY)
     * Conway's Law
     * 軟體架構會長得像公司人事組織架構，加上 Leagcy Code 帶進來的過往人事架構
@@ -20,8 +30,8 @@
   * [Video Game Programming From Scratch With Casey Muratori](https://corecursive.com/062-game-programming/)
 * Design Pattern: Bob Nystrom (另有 What color is your function)
 
-# 語言
 
+# 語言
 [Monad transformers down to earth by Gabriele Petronella](https://www.youtube.com/watch?v=jd5e71nFEZM)
 * 層套的 Monad 無法像 Functor Generically 拆開
 * 但是可以寫特製的 Monad Transformer 拆開內層，外層能繼續 Generically Compose
@@ -93,3 +103,6 @@
 * 潮流未必可信
 * 投資報酬率，還是求 Z > B
 * 短時間低成本試毒
+
+[The compiler will optimize that away](https://blog.royalsloth.eu/posts/the-compiler-will-optimize-that-away/)
+* > [Twitter](https://twitter.com/aaefiikmnnnr/status/1451920480139575299)：處理器跟記憶體的速度落差越來越大，已經是以前的 400 倍差距。當初覺得 Random Access Object 造成 Cache miss 是可接受的妥協，現在是無比的浪費。後面也拋出由語言做 AoS 變 SoA 的可能。
