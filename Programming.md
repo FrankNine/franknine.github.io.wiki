@@ -1,34 +1,61 @@
 # 講者推薦
-* 根基: SICP 1986
-* OO: Sandi Metz
-* Test: Ian Cooper
-* Functional (業界): Kevlin Henney
-  * [Refactoring to Immutability - Kevlin Henney](https://youtu.be/APUCMSPiNh4)
-* Functiona (學界): James Koppel
-* DDD (Functional), Monad: Scott Wlaschin
-  * [Railway Oriented Programming](https://fsharpforfunandprofit.com/rop/)
+## 一切的根源：SICP
+* [SICP 中文字幕](https://www.youtube.com/watch?v=IcZSFewqr9k&list=PLkEwH_Z2WOlppy8oUfrGwFVlOuKyo3RO_)
+* [Structure and Interpretation of Computer Programs](https://web.mit.edu/6.001/6.037/sicp.pdf)
+* [Structure and Interpretation of Computer Programs - JavaScript Edition](https://sourceacademy.org/sicpjs/foreword02)
+* [《计算机程序的结构和解释》公开课 翻译项目](https://github.com/DeathKing/Learning-SICP)
+* [SICP Language](https://docs.racket-lang.org/sicp-manual/SICP_Language.html)
+## OO：Sandi Metz
+* [Nothing is Something](https://youtu.be/OMPfEXIlTVE)
+* [99 Bottles of OOP](https://sandimetz.com/99bottles)
+## Test：Ian Cooper
+* [TDD, Where Did It All Go Wrong](https://youtu.be/EZ05e7EMOLM)
+  * BDD 不應該存在，一開始我們就該測 Behaviour，而不是測錯再喊 BDD 繞回來
+  * 沒有非技術願意跟你一起讀 Cucumber，Behaviour 程式自己測
+* [TDD Revisited](https://youtu.be/vOO3hulIcsY)
+## Functional (業界)：Kevlin Henney
+* [Refactoring to Immutability - Kevlin Henney](https://youtu.be/APUCMSPiNh4)
+* [Structure and Interpretation of Test Cases](https://youtu.be/tWn8RA_DEic)
+  * 反對 Test Case 三段命名
+## Dependency Injection 的替代：Mark Seemann
+* [From Dependency injection to dependency rejection](https://youtu.be/cxs7oLGrxQ4)
+  * **Impure - Pure - Impure** 三明治
+    * 又稱 Clean Architecture、Hexagonal Architecture、Port and Adapters... 但重點一直是 Pure
+    * 很多時候你想做 Dependency Injection 只是因為你想在三明治內層 Pure 的部位打 Side-effect，往兩頭外層推就不需要注入了（Dependency Rejection）
+    * [From dependency injection to dependency rejection](https://blog.ploeh.dk/2017/01/27/from-dependency-injection-to-dependency-rejection/)
+## Functional (學界)：James Koppel
+* [Abstraction: Not What You Think It Is](https://www.pathsensitive.com/2022/03/abstraction-not-what-you-think-it-is.html)
+## Functional DDD：Scott Wlaschin
+* [Domain Modeling Made Functional](https://youtu.be/Up7LcbGZFuo)
+  * 使用 Sum Type 做 DDD 效過遠好過沒有的語言使用繼承
+  * [Domain Modeling Made Functional](https://pragprog.com/titles/swdddf/domain-modeling-made-functional/)
+* [Railway Oriented Programming](https://fsharpforfunandprofit.com/rop/)
   * > [Twitter](https://twitter.com/aaefiikmnnnr/status/1451826450441531393)：Monad 不難，但是他沒有現實中的比方。看到在打比方的教學就直接關掉，像是盒子、馬桶塞甚麼的。唯一可以看的比方是 Scott Wlaschin 的 Railway Oriented Programming[0]，但是鐵路比方的是 Maybe Monad 不是 Monad。Monad 就是這麼 Meta，但是不難。
-* Optimization: Casey Muratori
-  * [Simple Code, High Performance](https://youtu.be/Ge3aKEmZcqY)
-    * Witness 的 Ray Cast 案例：以對問題的知識限縮問題的 Domain，尋求以簡單解替代通用解（ex 往下透影取代可以任方向射線的 Ray Cast Library）
-    * > [Twitter](https://twitter.com/aaefiikmnnnr/status/1449646746154377218)：最佳化之神終於做了比較入門的教學 (大部分聽得懂)。用第一原則分析硬體能做多少 ops，會發現現在很多程式都比理論速度慢三個數量級以上。不過這也大概是業界不同的關係，遊戲界效能就是真金白銀的競爭優勢，早期大家都是比誰能從機器榨出比較多的效能來畫面輾壓對方。
-    * ["Simple Code" Follow-up Part 1: A (Very) Simplified CPU Diagram](https://youtu.be/8VakkEFOiJc)
-    * ["Simple Code" Follow-up Part 2: Analysis with Compiler Explorer and UICA](https://youtu.be/1tEqsQ55-8I)
-  * [Where Does Bad Code Come From?](https://youtu.be/7YpFGkG-u1w)
-    * > [Twitter](https://twitter.com/aaefiikmnnnr/status/1458140125632688129)：SOLID 沒有被用實際的數據量測（有遵循跟沒遵循相比，使用人月的增減、產出的品質、新進人員閱讀上手所需要的時間），不像演算法 Big O 一翻兩瞪眼。變成不確定有沒有用的東西一直流傳（我自己覺得 Scrum 的爛帳也是）  
+## Optimization：Casey Muratori
+* [Simple Code, High Performance](https://youtu.be/Ge3aKEmZcqY)
+  * Witness 的 Ray Cast 案例：以對問題的知識限縮問題的 Domain，尋求以簡單解替代通用解（ex 往下透影取代可以任方向射線的 Ray Cast Library）
+  * > [Twitter](https://twitter.com/aaefiikmnnnr/status/1449646746154377218)：最佳化之神終於做了比較入門的教學 (大部分聽得懂)。用第一原則分析硬體能做多少 ops，會發現現在很多程式都比理論速度慢三個數量級以上。不過這也大概是業界不同的關係，遊戲界效能就是真金白銀的競爭優勢，早期大家都是比誰能從機器榨出比較多的效能來畫面輾壓對方。
+  * ["Simple Code" Follow-up Part 1: A (Very) Simplified CPU Diagram](https://youtu.be/8VakkEFOiJc)
+  * ["Simple Code" Follow-up Part 2: Analysis with Compiler Explorer and UICA](https://youtu.be/1tEqsQ55-8I)
+* [Where Does Bad Code Come From?](https://youtu.be/7YpFGkG-u1w)
+  * > [Twitter](https://twitter.com/aaefiikmnnnr/status/1458140125632688129)：SOLID 沒有被用實際的數據量測（有遵循跟沒遵循相比，使用人月的增減、產出的品質、新進人員閱讀上手所需要的時間），不像演算法 Big O 一翻兩瞪眼。變成不確定有沒有用的東西一直流傳（我自己覺得 Scrum 的爛帳也是）  
 務實就是數據說話，Clean Code 像是宗教儀式
-    * ["Where Does Bad Code Come From?" - Q&A](https://youtu.be/cOcaj_cRBvE)
-      > [Twitter](https://twitter.com/aaefiikmnnnr/status/1458148932127629313)：
-      > * 沒有人能預先設計出所有實作細節，如果能就等於你已經有程式了
-      > * 決定實作細節是探索的過程，有 35 年經驗還是不會跟你說這不用試
-      > * 預寫設計文件因為不完整無法執行量測，只會把探索鎖死在不知好壞的位置
-      > * 文件記錄做過的事，而非訂死要做的事
-  * [The Only Unbreakable Law](https://youtu.be/5IUj1EZwpJY)
-    * Conway's Law
-    * 軟體架構會長得像公司人事組織架構，加上 Leagcy Code 帶進來的過往人事架構
-  * [Twenty Minutes of Reasons to Use the RemedyBG Debugger](https://youtu.be/r9eQth4Q5jg)
-  * [Video Game Programming From Scratch With Casey Muratori](https://corecursive.com/062-game-programming/)
-* Design Pattern: Bob Nystrom (另有 What color is your function)
+  * ["Where Does Bad Code Come From?" - Q&A](https://youtu.be/cOcaj_cRBvE)
+    > [Twitter](https://twitter.com/aaefiikmnnnr/status/1458148932127629313)：
+    > * 沒有人能預先設計出所有實作細節，如果能就等於你已經有程式了
+    > * 決定實作細節是探索的過程，有 35 年經驗還是不會跟你說這不用試
+    > * 預寫設計文件因為不完整無法執行量測，只會把探索鎖死在不知好壞的位置
+    > * 文件記錄做過的事，而非訂死要做的事
+* [The Only Unbreakable Law](https://youtu.be/5IUj1EZwpJY)
+  * Conway's Law
+  * 軟體架構會長得像公司人事組織架構，加上 Leagcy Code 帶進來的過往人事架構
+* [Twenty Minutes of Reasons to Use the RemedyBG Debugger](https://youtu.be/r9eQth4Q5jg)
+* [Video Game Programming From Scratch With Casey Muratori](https://corecursive.com/062-game-programming/)
+## Design Pattern：Bob Nystrom
+* [Game Programming Patterns](https://gameprogrammingpatterns.com/)
+* [Crafting Interpreters](https://craftinginterpreters.com/)
+* [What Color is Your Function?](https://journal.stuffwithstuff.com/2015/02/01/what-color-is-your-function/)
+* [Iteration Inside and Out](https://journal.stuffwithstuff.com/2013/01/13/iteration-inside-and-out/)
 
 
 # 語言
@@ -63,16 +90,9 @@
 
 
 ## Lisp
-### SICP
-* [SICP 中文字幕](https://www.youtube.com/watch?v=IcZSFewqr9k&list=PLkEwH_Z2WOlppy8oUfrGwFVlOuKyo3RO_)
-* [《计算机程序的结构和解释》公开课 翻译项目](https://github.com/DeathKing/Learning-SICP)
-* [SICP Language](https://docs.racket-lang.org/sicp-manual/SICP_Language.html)
-* [Structure and Interpretation of Computer Programs](https://web.mit.edu/6.001/6.037/sicp.pdf)
-* [SICP JS](https://sourceacademy.org/sicpjs/foreword02)
 ### Scheme
 * [A Scheme Primer](https://spritely.institute/static/papers/scheme-primer.html)
 * [Yet Another Scheme Tutorial](http://deathking.github.io/yast-cn/)
-
 ### 遊戲應用
 * [Dan Liebgold - Racket on the Playstation 3? It's Not What you Think!](https://youtu.be/oSmqbnhHp1c)
 * [Crash Bandicoot Co-Creator Andy Gavin: Extended Interview: G.O.O.L.](https://youtu.be/pSHj5UKSylk?t=5892)
@@ -84,6 +104,7 @@
 # Category Theory
 * [Category Theory for Programmers](https://bartoszmilewski.com/2014/10/28/category-theory-for-programmers-the-preface/)
 * [27 Unhelpful Facts About Category Theory](https://youtu.be/H0Ek86IH-3Y)
+  * [A Sensible Introduction to Category Theory](https://youtu.be/yAi3XWCBkDo)
 
 # Monad
 * [I would complement it with](https://news.ycombinator.com/item?id=28941127)
