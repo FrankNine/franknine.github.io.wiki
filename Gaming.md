@@ -6,6 +6,7 @@
 * [森纳映画](https://www.youtube.com/c/SONAR%E6%A3%AE%E7%BA%B3%E6%98%A0%E7%94%BB)
 * [芒果冰OL](https://www.youtube.com/channel/UCIUYqpXe7yok4x3VkK67B3Q)
 * [老孫聊遊戲](https://www.youtube.com/c/%E8%80%81%E5%AD%99%E8%81%8A%E6%B8%B8%E6%88%8F)
+* [壞孩子的角落](https://www.youtube.com/channel/UCFdbPAH4OcF4xgQ2nN6sfqg)
 
 # Twitter 帳號
 * [Can You Pet the Dog?](https://twitter.com/canyoupetthedog)
@@ -38,3 +39,4 @@
 * Jess T
   * [The Video Games of 2012](https://youtu.be/vjiHydlmL24)
   * [The Video Games of 2013](https://youtu.be/MEkjrUo0RO4)
+* [New Blood 2022](https://youtu.be/VkIavrCy4bo)
