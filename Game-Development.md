@@ -12,6 +12,13 @@
   * [I Tried Creating a Game Using Real-World Geographic Data](https://youtu.be/sLqXFF8mlEU)
   * [Trying to Improve My Geography Game with More Real-World Data](https://youtu.be/UXD97l7ZT0w)
   * [Polishing and Releasing My Tiny Geography Game](https://youtu.be/pNp4ug5F6To)
+* [Xbox Pioneers: Creativity & Innovation — Past, Present & Future](https://youtu.be/tadtqchbbh0)
+* [Power On: The Story of Xbox](https://www.youtube.com/watch?v=AJYsA1jXf60&list=PL0il2l-B_WwadxfTkK3-NLoYNcQEHdBGO)
+  * 有中文字幕
+* [God of War | Raising Kratos | "Making Of" Documentary](https://youtu.be/ra_R-K_IoUc)
+  * [PS4『God of War』戰神再起紀錄片(繁體中文字幕版)](https://youtu.be/SxgIFnD3b6w)
+  * 到 Ascension 市調顯示人們已經厭煩了打打殺殺的 Kratos
+  * 被取消的《Internal-7》畫面與介紹
 * t3ssel8r
   * [Designing a Better Aim Assist for 2D Games](https://youtu.be/yGci-Lb87zs)
 * aarthificial
