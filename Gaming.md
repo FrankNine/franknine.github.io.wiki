@@ -24,7 +24,8 @@
 
 # 非技術開發傳記
 * [The Most Dangerous Gamer](https://www.theatlantic.com/magazine/archive/2012/05/the-most-dangerous-gamer/308928/)
-  * 簡體中文翻譯：[最危险的游戏开发者：对话 Jonathan Blow](https://indienova.com/indie-game-news/the-most-dangerous-gamer/)
+  * 簡體中文翻譯：[最危险的游戏开发者：对话 Jonathan Blow](https://indienova.com/indie-game-news/the-most-dangerous-gamer/)  
+    > 探索之路把你带离了人群，在这条路上走得越远，你与他人之间的距离就愈发遥远，世间就越不能理解你的所想所为。当你终于意识到真相时才发现，真相就是你所寻求的东西带来了毁灭性的后果，它们像原子弹一样，彻底毁了你的人生。
 * [Masters of Doom](https://en.wikipedia.org/wiki/Masters_of_Doom)
 
 # 音樂
