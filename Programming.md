@@ -23,7 +23,7 @@
   * Metalinguistic Abstraction
     * 建立一門語言，解決一類問題。這們語言在上層需求改變時能承接住變化，使變化不繼續往別層擴散
     * Lisp 的能力可以改造文法，甚至是改到範式（Paradigm）（想像以這個能力做 DDD）  
-      （John Carmack 的 [反對使用](https://youtu.be/I845O57ZSy4?t=993) 這種可塑性，覺得 Scale Up 後會有一塊難以理解的語言核心不方便交給不夠資深的人。可能範例：[Continuations: The Swiss Army Knife of Flow Control](https://youtu.be/Ju3KKu_mthg) 你要非常懂 call/cc 才能知道為什麼叫檢查 call/cc 的回傳是不是 procedure?）
+      （John Carmack 的 [反對使用](https://youtu.be/I845O57ZSy4?t=993) 這種可塑性，覺得 Scale Up 後會有一塊難以理解的語言核心不方便交給不夠資深的人。可能範例：[Continuations: The Swiss Army Knife of Flow Control](https://youtu.be/Ju3KKu_mthg) 你要非常懂 call/cc 才能知道為什麼要檢查 call/cc 的回傳是不是 `procedure?`）
 * Wishful thinking
   * 想像還沒動工的下層，已經做成我最想要的介面
     * Top-down
