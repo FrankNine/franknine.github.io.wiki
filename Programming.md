@@ -29,6 +29,7 @@
   * 想像還沒動工的下層，已經做成我最想要的介面
     * Top-down
     * Program to interface
+    * TDD
 * 從沒有狀態的 Lisp 進到有狀態的 Lisp，感受狀態有多難實作跟處理
   * 狀態在硬體是自然，在計算理論是難以維護。什麼地方要給機器自然，什麼地方要給人推論自然？
 
@@ -50,7 +51,9 @@
     * TDD 觸發條件應該是實作一個 **需求** （我想要軟體做到的事、Use Case、Stroy）（你沒有從外部收到希望某方法執行加法結果正確的需求）
     * 測 Public(Exported) API （非 HTTP 或是 ATDD）
     * 測試單位不是一個 Class（Class 不是 Unit，太在意要單獨測 Class 導致 Mock 過度），是整個模組向外的 Export
-  * BDD 不應該存在，一開始我們就該測 Behaviour，而不是測錯再喊 BDD 繞回來
+  * BDD 名詞不應該存在，一開始 TDD 就該測 Behaviour，而不是測錯再喊 Test Behaviours 繞回來。BDD 名詞本身只是重造 Kent 的輪子
+  * Test First 等於是預先設想還不存在的 API 該怎麼樣才好互動（SICP 的 Wishful Thinking）
+  * Unit of Isolation 是 Test（面對 Module being Tested） 不是 Class under Test
 
 * [TDD Revisited](https://youtu.be/vOO3hulIcsY)
 ## Functional (業界)：Kevlin Henney
