@@ -5,6 +5,33 @@
 * [Structure and Interpretation of Computer Programs - JavaScript Edition](https://sourceacademy.org/sicpjs/foreword02)
 * [《计算机程序的结构和解释》公开课 翻译项目](https://github.com/DeathKing/Learning-SICP)
 * [SICP Language](https://docs.racket-lang.org/sicp-manual/SICP_Language.html)
+
+### 筆記
+* 大型軟體系統不受物理限制，僅受人類心智能力限制
+  * 人類心智能力有限才需要分層與抽象，機器自己不需要整理程式，Program Counter 一直跳就能執行（甚至切分對機器還是累贅所以才有 Compiler Inlining）
+* 三個抑制複雜度的方法
+  * 黑箱抽象
+    * 將人承受的資訊量減少，隔絕底層資訊對人心智造成的負擔
+    * 要素
+      * 基礎元素（Primitive Elements）
+      * 合成的方法（Means of Combination）
+      * 抽象的方法（Means of Abstraction）
+        * 把複雜的東西裝進黑箱
+        * 加以命名使其像是基礎元素
+        * 繼續往上構建（使用者應該無法區分基礎元素跟抽象過的合成元素）
+  * 通用介面
+  * Metalinguistic Abstraction
+    * 建立一門語言，解決一類問題。這們語言在上層需求改變時能承接住變化，使變化不繼續往別層擴散
+    * Lisp 的能力可以改造文法，甚至是改到範式（Paradigm）（想像以這個能力做 DDD）  
+      （John Carmack 的 [反對使用](https://youtu.be/I845O57ZSy4?t=993) 這種可塑性，覺得 Scale Up 後會有一塊難以理解的語言核心不方便交給不夠資深的人。可能範例：[Continuations: The Swiss Army Knife of Flow Control](https://youtu.be/Ju3KKu_mthg) 你要非常懂 call/cc 才能知道為什麼叫檢查 call/cc 的回傳是不是 procedure?）
+* Wishful thinking
+  * 想像還沒動工的下層，已經做成我最想要的介面
+    * Top-down
+    * Program to interface
+* 從沒有狀態的 Lisp 進到有狀態的 Lisp，感受狀態有多難實作跟處理
+  * 狀態在硬體是自然，在計算理論是難以維護。什麼地方要給機器自然，什麼地方要給人推論自然？
+
+
 ## OO：Sandi Metz
 * [Nothing is Something](https://youtu.be/OMPfEXIlTVE)
 * [99 Bottles of OOP](https://sandimetz.com/99bottles)
