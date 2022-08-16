@@ -38,8 +38,20 @@
 * [99 Bottles of OOP](https://sandimetz.com/99bottles)
 ## Test：Ian Cooper
 * [TDD, Where Did It All Go Wrong](https://youtu.be/EZ05e7EMOLM)
+  * TDD 的人就是比較慢 Ship vs Move Fast and Break Things（獲得商業姿勢）
+    * 輸給 Duct Tape Programmer，非技術人員就是愛 Shipping，不管 Code 好不好
+  * 用到 Mock 就是測到實作細節，Refactor 定義上只改實作細節不改行為，理不應造成測試需要修改
+  * 沒有非技術客戶願意跟你一起讀 Fitness、Gherkin、SpecFlow
+    * 在整個 Feature 開發週期 ATDD 都是紅的，沒有在過程提供任何知識
+    * 開發者也不想寫，沒有可見的好處，他們只想建構程式
+  * 回到 Kent Beck 的 TDD，移除後來加的違建
+  * 原初 TDD：**避免測試實作細節，測試行為（Avoid testing implementation details, test behaviours）**
+    * 以加入一個 Method 開始 TDD 循環是錯的
+    * TDD 觸發條件應該是實作一個 **需求** （我想要軟體做到的事、Use Case、Stroy）（你沒有從外部收到希望某方法執行加法結果正確的需求）
+    * 測 Public(Exported) API （非 HTTP 或是 ATDD）
+    * 測試單位不是一個 Class（Class 不是 Unit，太在意要單獨測 Class 導致 Mock 過度），是整個模組向外的 Export
   * BDD 不應該存在，一開始我們就該測 Behaviour，而不是測錯再喊 BDD 繞回來
-  * 沒有非技術願意跟你一起讀 Cucumber，Behaviour 程式自己測
+
 * [TDD Revisited](https://youtu.be/vOO3hulIcsY)
 ## Functional (業界)：Kevlin Henney
 * [Refactoring to Immutability - Kevlin Henney](https://youtu.be/APUCMSPiNh4)
