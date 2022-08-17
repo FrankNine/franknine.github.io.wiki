@@ -54,6 +54,12 @@
   * BDD 名詞不應該存在，一開始 TDD 就該測 Behaviour，而不是測錯再喊 Test Behaviours 繞回來。BDD 名詞本身只是重造 Kent 的輪子
   * Test First 等於是預先設想還不存在的 API 該怎麼樣才好互動（SICP 的 Wishful Thinking）
   * Unit of Isolation 是 Test（面對 Module being Tested） 不是 Class under Test
+  * Red-Green-Refactor
+    * Red：證明沒有實作測試會失敗，寫的測試有鑑別力
+    * Green：求測試通過，手段多髒都可以，速度要比美上面討人厭的 Duct Tape Programmer。過程中學習該如何實作（Speed Trumps Design）
+    * Refactor：把 Duct Tape 在有測試保障的情況下理成好 Code，速度完不要留垃圾禍害人
+      不能寫任何新測試，Refactor 照定義沒有改並沒有改變行為，沒有新行為就不應該有新測試
+    * 你很難同時寫對跟跟寫好，改求分開兩次：一次寫對/探索理解問題的答案（Green），一次寫好（Refactor）
 
 * [TDD Revisited](https://youtu.be/vOO3hulIcsY)
 ## Functional (業界)：Kevlin Henney
