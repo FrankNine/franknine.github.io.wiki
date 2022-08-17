@@ -1,13 +1,15 @@
 # 講者推薦
 ## 一切的根源：SICP
-* [SICP 中文字幕](https://www.youtube.com/watch?v=IcZSFewqr9k&list=PLkEwH_Z2WOlppy8oUfrGwFVlOuKyo3RO_)
+* [SICP 中文字幕（1986）](https://www.youtube.com/watch?v=IcZSFewqr9k&list=PLkEwH_Z2WOlppy8oUfrGwFVlOuKyo3RO_)
+  * [《计算机程序的结构和解释》公开课 翻译项目](https://github.com/DeathKing/Learning-SICP)
 * [Structure and Interpretation of Computer Programs](https://web.mit.edu/6.001/6.037/sicp.pdf)
+  * 第一版課本 Lisp（1985）
 * [Structure and Interpretation of Computer Programs - JavaScript Edition](https://sourceacademy.org/sicpjs/foreword02)
-* [《计算机程序的结构和解释》公开课 翻译项目](https://github.com/DeathKing/Learning-SICP)
+  * 第二版課本 JavaScript（2022）
 * [SICP Language](https://docs.racket-lang.org/sicp-manual/SICP_Language.html)
 
 ### 筆記
-* 大型軟體系統不受物理限制，僅受人類心智能力限制
+* 大型軟體系統工程不像其他工程受物理限制，僅受人類心智能力限制
   * 人類心智能力有限才需要分層與抽象，機器自己不需要整理程式，Program Counter 一直跳就能執行（甚至切分對機器還是累贅所以才有 Compiler Inlining）
 * 三個抑制複雜度的方法
   * 黑箱抽象
@@ -24,14 +26,12 @@
     * 建立一門語言，解決一類問題。這們語言在上層需求改變時能承接住變化，使變化不繼續往別層擴散  
       （重見於 [Patterns of Enterprise Application Architecture](https://martinfowler.com/books/eaa.html) 的 Layering 跟 [Gorking Simplicity](https://grokkingsimplicity.com/) 的 [Stratified Design](https://livebook.manning.com/book/grokking-simplicity/chapter-8/)）
     * Lisp 的能力可以改造文法，甚至是改到範式（Paradigm）（想像以這個能力做 DDD）  
-      （John Carmack 的 [反對使用](https://youtu.be/I845O57ZSy4?t=993) 這種可塑性，覺得 Scale Up 後會有一塊難以理解的語言核心不方便交給不夠資深的人。可能範例：[Continuations: The Swiss Army Knife of Flow Control](https://youtu.be/Ju3KKu_mthg) 你要非常懂 call/cc 才能知道為什麼要檢查 call/cc 的回傳是不是 `procedure?`）
+      （John Carmack 的 [反對使用](https://youtu.be/I845O57ZSy4?t=993) 這種可塑性，覺得 Scale Up 後會有一塊難以理解的語言核心不方便交給不夠資深的人。可能範例：[Continuations: The Swiss Army Knife of Flow Control](https://youtu.be/Ju3KKu_mthg) 你要懂 call/cc 才能知道為什麼要檢查 call/cc 的回傳是不是 `procedure?`）
 * Wishful thinking
-  * 想像還沒動工的下層，已經做成我最想要的介面
-    * Top-down
-    * Program to interface
-    * TDD
+  * 想像還沒動工的下層，已經做成上層最想要的介面
+    * （Top-down Approach，重見於 Programing to Interface、TDD）
 * 從沒有狀態的 Lisp 進到有狀態的 Lisp，感受狀態有多難實作跟處理
-  * 狀態在硬體是自然，在計算理論是難以維護。什麼地方要給機器自然，什麼地方要給人推論自然？
+  * 狀態在硬體是自然，在計算理論是難以維護。什麼地方要給機器自然取硬體的[力量](Programming#optimizationcasey-muratori)，什麼地方要給人推論自然？
 
 
 ## OO：Sandi Metz
@@ -41,25 +41,31 @@
 * [TDD, Where Did It All Go Wrong](https://youtu.be/EZ05e7EMOLM)
   * TDD 的人就是比較慢 Ship vs Move Fast and Break Things（獲得商業姿勢）
     * 輸給 Duct Tape Programmer，非技術人員就是愛 Shipping，不管 Code 好不好
+  * 以 Developer Test 代稱 Unit Test
   * 用到 Mock 就是測到實作細節，Refactor 定義上只改實作細節不改行為，理不應造成測試需要修改
   * 沒有非技術客戶願意跟你一起讀 Fitness、Gherkin、SpecFlow
     * 在整個 Feature 開發週期 ATDD 都是紅的，沒有在過程提供任何知識
-    * 開發者也不想寫，沒有可見的好處，他們只想建構程式
+    * 開發者也不想寫，他們只想建構程式，沒有可見的好處
   * 回到 Kent Beck 的 TDD，移除後來加的違建
   * 原初 TDD：**避免測試實作細節，測試行為（Avoid testing implementation details, test behaviours）**
-    * 以加入一個 Method 開始 TDD 循環是錯的
-    * TDD 觸發條件應該是實作一個 **需求** （我想要軟體做到的事、Use Case、Stroy）（你沒有從外部收到希望某方法執行加法結果正確的需求）
-    * 測 Public(Exported) API （非 HTTP 或是 ATDD）
+    * 以加入一個 Method 開始 TDD 循環是錯的，TDD 觸發條件應該是實作一個 **需求** （我想要軟體做到的事、Use Case、Stroy）（客戶沒有給你希望某內部 Utility 方法執行結果正確的需求）
+    * 測 Public(Exported) API （API 非 HTTP 或是 ATDD）
     * 測試單位不是一個 Class（Class 不是 Unit，太在意要單獨測 Class 導致 Mock 過度），是整個模組向外的 Export
-  * BDD 名詞不應該存在，一開始 TDD 就該測 Behaviour，而不是測錯再喊 Test Behaviours 繞回來。BDD 名詞本身只是重造 Kent 的輪子
-  * Test First 等於是預先設想還不存在的 API 該怎麼樣才好互動（SICP 的 Wishful Thinking）
-  * Unit of Isolation 是 Test（面對 Module being Tested） 不是 Class under Test
+  * BDD 名詞不應該存在，一開始 TDD 就該測 Behaviour，而不是測錯成實作再喊 Test Behaviours 繞回來。BDD 名詞本身只是重造 Kent 的輪子
+  * Test First 等於是預先設想還不存在的 API 該怎麼樣才好互動（SICP 的 [Wishful Thinking](Programming#筆記)）
+  * 隔絕的單位（Unit of Isolation）是測試，測試間隔絕影響，不是把單位當成一個 Class 把它 Mock 到出來（也不要把非 API 的欄位弄成 Public 或是使用 [`InternalsVisibleTo`](https://docs.microsoft.com/zh-tw/dotnet/api/system.runtime.compilerservices.internalsvisibletoattribute)，測試就是只到 **API**）
   * Red-Green-Refactor
     * Red：證明沒有實作測試會失敗，寫的測試有鑑別力
     * Green：求測試通過，手段多髒都可以，速度要比美上面討人厭的 Duct Tape Programmer。過程中學習該如何實作（Speed Trumps Design）
     * Refactor：把 Duct Tape 在有測試保障的情況下理成好 Code，速度完不要留垃圾禍害人
-      不能寫任何新測試，Refactor 照定義沒有改並沒有改變行為，沒有新行為就不應該有新測試
+      * 不能寫任何新測試，Refactor 照定義沒有改並沒有改變行為，沒有新行為就不應該有新測試
+      * Refactor to Pattern，知道怎麼做到功能（Green），才能 Apply Pattern
     * 你很難同時寫對跟跟寫好，改求分開兩次：一次寫對/探索理解問題的答案（Green），一次寫好（Refactor）
+  * 在 Port and Adaptor 的 Port Unit 測試（以測試夾住 [Impure-Pure-Impure](dependency-injection-的替代mark-seemann) 的 Pure）
+    * 往外以 Integration Test 處理 Impure
+    * 最後使用者最外層 End-to-End System Test
+    * 不應該測試時使用 IoC Container，有需要代表結構不對沒有做到 Dependency Rejection
+  * 檔位，高檔位程式太簡單直接寫，低檔位問題困難要寫額外測試輔助（**寫實作的輔助測試，完成後要刪除，不能留下**，理由同上沒有新行為不應追加測試）
 
 * [TDD Revisited](https://youtu.be/vOO3hulIcsY)
 ## Functional (業界)：Kevlin Henney
