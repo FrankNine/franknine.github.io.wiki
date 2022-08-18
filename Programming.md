@@ -36,6 +36,31 @@
 
 ## OO：Sandi Metz
 * [Nothing is Something](https://youtu.be/OMPfEXIlTVE)
+  * `if` 關鍵字可以以對物件送 `if_true` Message 替代
+    ```ruby
+    if ( 1==1 )
+      puts 'true'
+    end
+    ```
+    ```ruby
+    class TrueClass
+      define if_true
+        yield
+        self
+      end
+    end
+    (1==1).if_true { puts 'true' }
+    ```
+  * `if` 對 Procedure 自然，對 OO 不自然（重構：以多型取代條件表示式）
+  * Null Object Pattern
+    * Active Nothing
+    * if null then do something => 在 null 的位置放一個收到共通 Message 會跟 null 一樣 do something 的物件
+  * Inheritance is for specialization, not for sharing code
+  * 將繼承到卡在多重繼承的程式，觀察出有演算法跟 "沒做事演算法" 兩種行為，抽出這兩者改成可 Composition 物件替代繼承  
+    Object plays as the thing that varies  
+    ![](https://user-images.githubusercontent.com/1787738/185480678-10086215-3942-402d-aa67-60835d3416ff.png)
+  * 0 的概念類似於這裡的 Nothing
+
 * [99 Bottles of OOP](https://sandimetz.com/99bottles)
 
 ## Test：Ian Cooper
