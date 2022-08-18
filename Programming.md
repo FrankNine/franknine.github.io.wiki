@@ -9,50 +9,51 @@
 * [SICP Language](https://docs.racket-lang.org/sicp-manual/SICP_Language.html)
 
 ### 筆記
-* 大型軟體系統工程不像其他工程受物理限制，僅受人類心智能力限制
-  * 人類心智能力有限才需要分層與抽象，機器自己不需要整理程式，Program Counter 一直跳就能執行（甚至切分對機器還是累贅所以才有 Compiler Inlining）
+* 大型軟體系統工程不像其他工程受材料物理特性限制，僅受人類心智處理複雜度能力限制
+  * 人類心智能力有限才需要分層與抽象，機器自己不需要整理程式，Program Counter 一直跳就能執行  
+    （甚至切分對機器還是累贅所以才有 Compiler Inlining）
 * 三個抑制複雜度的方法
   * 黑箱抽象
-    * 將人承受的資訊量減少，隔絕底層資訊對人心智造成的負擔
+    * 將人承受的資訊量減少，隔絕下層資訊對人心智造成的負擔
     * 要素
       * 基礎元素（Primitive Elements）
       * 合成的方法（Means of Combination）
       * 抽象的方法（Means of Abstraction）
         * 把複雜的東西裝進黑箱
         * 加以命名使其像是基礎元素
-        * 繼續往上構建（使用者應該無法區分基礎元素跟抽象過的合成元素）
+        * 繼續往上構建（使用者應該要無法區分基礎元素跟抽象過的合成元素）
   * 通用介面
   * Metalinguistic Abstraction
     * 建立一門語言，解決一類問題。這們語言在上層需求改變時能承接住變化，使變化不繼續往別層擴散  
       （重見於 [Patterns of Enterprise Application Architecture](https://martinfowler.com/books/eaa.html) 的 Layering 跟 [Gorking Simplicity](https://grokkingsimplicity.com/) 的 [Stratified Design](https://livebook.manning.com/book/grokking-simplicity/chapter-8/)）
-    * Lisp 的能力可以改造文法，甚至是改到範式（Paradigm）（想像以這個能力做 DDD）  
+    * Lisp 的能力可以改造文法，甚至是改到不同範式（Paradigm）（想像以這個能力做 DDD）  
       （John Carmack 的 [反對使用](https://youtu.be/I845O57ZSy4?t=993) 這種可塑性，覺得 Scale Up 後會有一塊難以理解的語言核心不方便交給不夠資深的人。可能範例：[Continuations: The Swiss Army Knife of Flow Control](https://youtu.be/Ju3KKu_mthg) 你要懂 call/cc 才能知道為什麼要檢查 call/cc 的回傳是不是 `procedure?`）
 * Wishful thinking
   * 想像還沒動工的下層，已經做成上層最想要的介面
     * （Top-down Approach，重見於 Programing to Interface、TDD）
 * 從沒有狀態的 Lisp 進到有狀態的 Lisp，感受狀態有多難實作跟處理
-  * 狀態在硬體是自然，在計算理論是難以維護。什麼地方要給機器自然取硬體的[力量](Programming#optimizationcasey-muratori)，什麼地方要給人推論自然？
-
+  * 狀態在硬體是自然，在計算理論是難以維護。什麼地方要給機器自然取硬體的[力量](#optimizationcasey-muratori)，什麼地方要給人推論自然？
 
 ## OO：Sandi Metz
 * [Nothing is Something](https://youtu.be/OMPfEXIlTVE)
 * [99 Bottles of OOP](https://sandimetz.com/99bottles)
+
 ## Test：Ian Cooper
 * [TDD, Where Did It All Go Wrong](https://youtu.be/EZ05e7EMOLM)
-  * TDD 的人就是比較慢 Ship vs Move Fast and Break Things（獲得商業姿勢）
-    * 輸給 Duct Tape Programmer，非技術人員就是愛 Shipping，不管 Code 好不好
-  * 以 Developer Test 代稱 Unit Test
+  * 有寫測試的人就是比 Move Fast and Break Things 的人慢交付商業價值
+    * Duct Tape Programmer 短期更受青睞，非技術人員就是愛 Shipping，不管 Code 好不好
+  * 以 Developer Test 代稱 Unit Test。Unit 的定義已經混砸，原本是指 Test 不是指一個 Class
   * 用到 Mock 就是測到實作細節，Refactor 定義上只改實作細節不改行為，理不應造成測試需要修改
   * 沒有非技術客戶願意跟你一起讀 Fitness、Gherkin、SpecFlow
-    * 在整個 Feature 開發週期 ATDD 都是紅的，沒有在過程提供任何知識
-    * 開發者也不想寫，他們只想建構程式，沒有可見的好處
+    * 在整個 Feature 開發週期 ATDD 都是紅的，沒有在過程提供任何幫助
+    * 開發者也不想寫，他們只想建構程式，ATDD 沒有可見的好處
   * 回到 Kent Beck 的 TDD，移除後來加的違建
   * 原初 TDD：**避免測試實作細節，測試行為（Avoid testing implementation details, test behaviours）**
-    * 以加入一個 Method 開始 TDD 循環是錯的，TDD 觸發條件應該是實作一個 **需求** （我想要軟體做到的事、Use Case、Stroy）（客戶沒有給你希望某內部 Utility 方法執行結果正確的需求）
-    * 測 Public(Exported) API （API 非 HTTP 或是 ATDD）
+    * 以加入一個 Method 開始 TDD 循環是錯的，TDD 觸發條件應該是實作一個 **需求** （我想要軟體做到的事、Use Case、Stroy）（客戶沒有給你希望某個內部實作 Utility 方法執行結果正確的需求）
+    * 測 Public（Exported）API （API 非 HTTP 或是 ATDD）
     * 測試單位不是一個 Class（Class 不是 Unit，太在意要單獨測 Class 導致 Mock 過度），是整個模組向外的 Export
   * BDD 名詞不應該存在，一開始 TDD 就該測 Behaviour，而不是測錯成實作再喊 Test Behaviours 繞回來。BDD 名詞本身只是重造 Kent 的輪子
-  * Test First 等於是預先設想還不存在的 API 該怎麼樣才好互動（SICP 的 [Wishful Thinking](Programming#筆記)）
+  * Test First 等於是預先設想還不存在的 API 該怎麼樣才好互動（SICP 的 [Wishful Thinking](#筆記)）
   * 隔絕的單位（Unit of Isolation）是測試，測試間隔絕影響，不是把單位當成一個 Class 把它 Mock 到出來（也不要把非 API 的欄位弄成 Public 或是使用 [`InternalsVisibleTo`](https://docs.microsoft.com/zh-tw/dotnet/api/system.runtime.compilerservices.internalsvisibletoattribute)，測試就是只到 **API**）
   * Red-Green-Refactor
     * Red：證明沒有實作測試會失敗，寫的測試有鑑別力
@@ -66,27 +67,32 @@
     * 最後使用者最外層 End-to-End System Test
     * 不應該測試時使用 IoC Container，有需要代表結構不對沒有做到 Dependency Rejection
   * 檔位，高檔位程式太簡單直接寫，低檔位問題困難要寫額外測試輔助（**寫實作的輔助測試，完成後要刪除，不能留下**，理由同上沒有新行為不應追加測試）
-
 * [TDD Revisited](https://youtu.be/vOO3hulIcsY)
+
 ## Functional (業界)：Kevlin Henney
 * [Refactoring to Immutability - Kevlin Henney](https://youtu.be/APUCMSPiNh4)
 * [Structure and Interpretation of Test Cases](https://youtu.be/tWn8RA_DEic)
   * 反對 Test Case 三段命名
+
 ## Dependency Injection 的替代：Mark Seemann
 * [From Dependency injection to dependency rejection](https://youtu.be/cxs7oLGrxQ4)
   * **Impure - Pure - Impure** 三明治
-    * 又稱 Clean Architecture、Hexagonal Architecture、Port and Adapters... 但重點一直是 Pure
+    * 又稱 Clean Architecture、Hexagonal Architecture、Port and Adapters... 但重點一直是識別 Pure / Impure
     * 很多時候你想做 Dependency Injection 只是因為你想在三明治內層 Pure 的部位打 Side-effect，往兩頭外層推就不需要注入了（Dependency Rejection）
+    * Haskell IO type 明確標示 Side-effect 就不像 F# 能在 Pure 裡面混雜 Impure（IO Type mismatch），用 Haskell 寫會自然產生 Impure - Pure - Impure
     * [From dependency injection to dependency rejection](https://blog.ploeh.dk/2017/01/27/from-dependency-injection-to-dependency-rejection/)
 * [Favor real dependencies for unit testing](https://stackoverflow.blog/2022/01/03/favor-real-dependencies-for-unit-testing/)
+
 ## Functional (學界)：James Koppel
 * [Abstraction: Not What You Think It Is](https://www.pathsensitive.com/2022/03/abstraction-not-what-you-think-it-is.html)
+
 ## Functional DDD：Scott Wlaschin
 * [Domain Modeling Made Functional](https://youtu.be/Up7LcbGZFuo)
   * 使用 Sum Type 做 DDD 效過遠好過沒有的語言使用繼承
   * [Domain Modeling Made Functional](https://pragprog.com/titles/swdddf/domain-modeling-made-functional/)
 * [Railway Oriented Programming](https://fsharpforfunandprofit.com/rop/)
   * > [Twitter](https://twitter.com/aaefiikmnnnr/status/1451826450441531393)：Monad 不難，但是他沒有現實中的比方。看到在打比方的教學就直接關掉，像是盒子、馬桶塞甚麼的。唯一可以看的比方是 Scott Wlaschin 的 Railway Oriented Programming[0]，但是鐵路比方的是 Maybe Monad 不是 Monad。Monad 就是這麼 Meta，但是不難。
+
 ## Optimization：Casey Muratori
 * [Simple Code, High Performance](https://youtu.be/Ge3aKEmZcqY)
   * Witness 的 Ray Cast 案例：以對問題的知識限縮問題的 Domain，尋求以簡單解替代通用解（ex 往下透影取代可以任方向射線的 Ray Cast Library）
@@ -107,6 +113,7 @@
   * 軟體架構會長得像公司人事組織架構，加上 Leagcy Code 帶進來的過往人事架構
 * [Twenty Minutes of Reasons to Use the RemedyBG Debugger](https://youtu.be/r9eQth4Q5jg)
 * [Video Game Programming From Scratch With Casey Muratori](https://corecursive.com/062-game-programming/)
+
 ## Design Pattern：Bob Nystrom
 * [Game Programming Patterns](https://gameprogrammingpatterns.com/)
 * [Crafting Interpreters](https://craftinginterpreters.com/)
@@ -119,12 +126,6 @@
 * 層套的 Monad 無法像 Functor Generically 拆開
 * 但是可以寫特製的 Monad Transformer 拆開內層，外層能繼續 Generically Compose
 * 推友回覆: https://twitter.com/viktor_lin/status/1548248515838877696
-
-[From dependency injection to dependency rejection](https://blog.ploeh.dk/2017/01/27/from-dependency-injection-to-dependency-rejection/)
-* 依賴可以注入，但是不應該注入
-* 因為很多時候你是想用依賴在裡面打 Side-effect，但應該是做出 Impure(Read)-Pure-Impure(Write) 三明治結構，將 Side-effect 隔絕在頭尾
-* 隔絕在頭尾就不需要注入
-* Haskell 的 IO Type 可以凸顯你將 Side-effect 送進內層的行為
 
 [On rebooting: the unreasonable effectiveness of turning computers off and on again](https://keunwoo.com/notes/rebooting/)
 * 當程式進入 "不預期" 的錯誤狀態，程式設計師沒有準備相應的錯誤處理程序時，唯一合理的行為就是洗掉狀態重來
@@ -141,8 +142,6 @@
 
 [Composition over Inheritance](https://youtu.be/wfMtDGfHWpA)
 * Composition > Inheritance 範例
-
-[Object-Oriented Programming, lecture by Daniel Ingalls](https://youtu.be/Ao9W93OxQ7U)
 
 
 ## Lisp
