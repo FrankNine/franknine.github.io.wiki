@@ -97,6 +97,8 @@
 ## Functional (業界)：Kevlin Henney
 * [Refactoring to Immutability - Kevlin Henney](https://youtu.be/APUCMSPiNh4)
 * [Structure and Interpretation of Test Cases](https://youtu.be/tWn8RA_DEic)
+  * 如同 SICP 的引言，測試應該為了人想要理解程式的人寫，剛好能被機器執行跟驗證
+    * 測試如同文件，Refactor SOLID 測試過頭會妨礙文件的功能，測試跟 Production 不一樣
   * 反對 Test Case 三段命名
 
 ## Dependency Injection 的替代：Mark Seemann
