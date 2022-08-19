@@ -102,7 +102,8 @@
   * Unit Test 執行成功與否應該只取決於 Unit Test 本身跟 Unit under Test 的正確性
     * 才對測試有功效有信心，才能加速開發
     * 引入 Side Effect（檔案讀寫、網路...）後就無法滿足這個定義，系統一定有 Side Effect 所以一定有無法 Unit Test 部分 
-  * 反對 Test Case 三段命名
+  * 如何用程式傳達觀念？
+  * 反對 Test Case 三段命名，改以類似說故事方式撰寫
 
 ## Dependency Injection 的替代：Mark Seemann
 * [From Dependency injection to dependency rejection](https://youtu.be/cxs7oLGrxQ4)
