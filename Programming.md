@@ -97,8 +97,11 @@
 ## Functional (業界)：Kevlin Henney
 * [Refactoring to Immutability - Kevlin Henney](https://youtu.be/APUCMSPiNh4)
 * [Structure and Interpretation of Test Cases](https://youtu.be/tWn8RA_DEic)
-  * 如同 SICP 的引言，測試應該為了人想要理解程式的人寫，剛好能被機器執行跟驗證
-    * 測試如同文件，Refactor SOLID 測試過頭會妨礙文件的功能，測試跟 Production 不一樣
+  * 如同 SICP 的引言，測試應該為了想要理解程式的人寫，剛好能被機器執行跟驗證
+    * 測試如同文件，SOLID Refactor 測試過頭會妨礙文件的功能，測試跟 Production Code 不一樣
+  * Unit Test 執行成功與否應該只取決於 Unit Test 本身跟 Unit under Test 的正確性
+    * 才對測試有功效有信心，才能加速開發
+    * 引入 Side Effect（檔案讀寫、網路...）後就無法滿足這個定義，系統一定有 Side Effect 所以一定有無法 Unit Test 部分 
   * 反對 Test Case 三段命名
 
 ## Dependency Injection 的替代：Mark Seemann
@@ -149,11 +152,6 @@
 
 
 # 語言
-[Monad transformers down to earth by Gabriele Petronella](https://www.youtube.com/watch?v=jd5e71nFEZM)
-* 層套的 Monad 無法像 Functor Generically 拆開
-* 但是可以寫特製的 Monad Transformer 拆開內層，外層能繼續 Generically Compose
-* 推友回覆: https://twitter.com/viktor_lin/status/1548248515838877696
-
 [On rebooting: the unreasonable effectiveness of turning computers off and on again](https://keunwoo.com/notes/rebooting/)
 * 當程式進入 "不預期" 的錯誤狀態，程式設計師沒有準備相應的錯誤處理程序時，唯一合理的行為就是洗掉狀態重來
 * "不預期" 與 "Jazz" 的類比，Jazz 有指定要即興發揮的橋段  
@@ -190,6 +188,10 @@
 
 # Monad
 * [I would complement it with](https://news.ycombinator.com/item?id=28941127)
+* [Monad transformers down to earth by Gabriele Petronella](https://www.youtube.com/watch?v=jd5e71nFEZM)
+  * 層套的 Monad 無法像 Functor Generically 拆開
+  * 但是可以寫特製的 Monad Transformer 拆開內層，外層能繼續 Generically Compose
+  * 推友回覆: https://twitter.com/viktor_lin/status/1548248515838877696
 
 # 測試
 [Automated testing for Call of Duty](https://www.youtube.com/watch?v=6OVFbLnIFR4)
