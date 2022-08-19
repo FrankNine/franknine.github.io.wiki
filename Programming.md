@@ -60,8 +60,8 @@
     Object plays as the thing that varies  
     ![](https://user-images.githubusercontent.com/1787738/185480678-10086215-3942-402d-aa67-60835d3416ff.png)
   * 0 的概念類似於這裡的 Nothing
-
 * [99 Bottles of OOP](https://sandimetz.com/99bottles)
+  * 以小歌唱遊戲逐步加入規則示範 TDD 跟 Refactor 應對需求改變
 
 ## Test：Ian Cooper
 * [TDD, Where Did It All Go Wrong](https://youtu.be/EZ05e7EMOLM)
