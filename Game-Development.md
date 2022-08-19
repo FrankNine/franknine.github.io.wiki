@@ -64,3 +64,19 @@
 * [FMOD Celeste](https://www.fmod.com/docs/2.02/studio/appendix-a-celeste.html)
   * Celeste FMOD 專案檔可供下載
   * [Celeste FMOD Commentary](https://www.twitch.tv/videos/248998904)
+
+# Roundtable
+* [【珍贵录音】上海游戏圈老板们密谋如何教大伟哥做人](https://www.bilibili.com/video/BV1sP4y1F7xa)
+  * 新人在競技類遊戲初期勝率很影響留存，用 AI 堆上去也要他贏
+    * 新人在社交遊戲裡沒有社交關係，只有贏跟退
+  * 留存後期要靠社交固定，勝負都是社交話題，而勝率不再那麼主要
+    * 在遊戲裡建立比現實生活更配對的戰友
+  * 米哈遊：內容遊戲，不停更新內容如同美劇　https://www.bilibili.com/video/BV1sP4y1F7xa?t=2440
+　　* 玩法上相對保守
+　　* 美術、技術生產力
+　　* 工業化以至規模化有紅利出來
+  * 中國以人力規模，走歐美日不想走的平台
+  * 遊戲做成年輕人的麻將
+  * 做玩法 vs 做內容 vs 做服務
+  * 是真的做贏還是只是熟悉中國市場與用戶的紅利？
+  * 騰訊也怕在手機上被傳統廠降維打擊
