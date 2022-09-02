@@ -153,21 +153,21 @@
 
 
 # 語言
-[On rebooting: the unreasonable effectiveness of turning computers off and on again](https://keunwoo.com/notes/rebooting/)
-* 當程式進入 "不預期" 的錯誤狀態，程式設計師沒有準備相應的錯誤處理程序時，唯一合理的行為就是洗掉狀態重來
-* "不預期" 與 "Jazz" 的類比，Jazz 有指定要即興發揮的橋段  
-  "Play whatever you want" from [Genesis Noir: Bringing Jazz Improvisation To Gaming](https://www.youtube.com/watch?v=enccMn3LObU)  
-  [[https://user-images.githubusercontent.com/1787738/180506016-1b147779-9143-4be6-8596-6bf61128c041.png|width=500px]]
-* 但是即興是不合理的行為（例如 Unity 吃到 Managed Exception 還會繼續跑）
-* 重啟有粒度之分，當 Function local state 爛掉重新呼叫即可、Global state 爛掉重啟程式就好、OS 狀態壞掉要重開機、傷到開機區就要重灌了，有這種粒度之分
-* 控制重啟粒度的系統 [Erlang supervisor](https://www.erlang.org/doc/man/supervisor.html)
-* 能自動重啟還是要蒐集鑑識資訊抓現在未知，以後該已知的錯
+* [On rebooting: the unreasonable effectiveness of turning computers off and on again](https://keunwoo.com/notes/rebooting/)
+  * 當程式進入 "不預期" 的錯誤狀態，程式設計師沒有準備相應的錯誤處理程序時，唯一合理的行為就是洗掉狀態重來
+  * "不預期" 與 "Jazz" 的類比，Jazz 有指定要即興發揮的橋段  
+    "Play whatever you want" from [Genesis Noir: Bringing Jazz Improvisation To Gaming](https://www.youtube.com/watch?v=enccMn3LObU)  
+    [[https://user-images.githubusercontent.com/1787738/180506016-1b147779-9143-4be6-8596-6bf61128c041.png|width=500px]]
+  * 但是即興是不合理的行為（例如 Unity 吃到 Managed Exception 還會繼續跑）
+  * 重啟有粒度之分，當 Function local state 爛掉重新呼叫即可、Global state 爛掉重啟程式就好、OS 狀態壞掉要重開機、傷到開機區就要重灌了，有這種粒度之分
+  * 控制重啟粒度的系統 [Erlang supervisor](https://www.erlang.org/doc/man/supervisor.html)
+  * 能自動重啟還是要蒐集鑑識資訊抓現在未知，以後該已知的錯
 
-[C Isn't A Programming Language Anymore](https://gankra.github.io/blah/c-isnt-a-language)
-* 作業系統都用 C 或是 C++ 當操作介面，使得它們定位在其他語言之上
+* [C Isn't A Programming Language Anymore](https://gankra.github.io/blah/c-isnt-a-language)
+  * 作業系統都用 C 或是 C++ 當操作介面，使得它們定位在其他語言之上
 
-[Composition over Inheritance](https://youtu.be/wfMtDGfHWpA)
-* Composition > Inheritance 範例
+* [Composition over Inheritance](https://youtu.be/wfMtDGfHWpA)
+  * Composition > Inheritance 範例
 
 
 ## Lisp
@@ -180,7 +180,7 @@
 
 
 ## Objective-C
-[KKBOX iOS/Mac OS X 基礎開發教材](https://zonble.gitbooks.io/kkbox-ios-dev/content/)
+* [KKBOX iOS/Mac OS X 基礎開發教材](https://zonble.gitbooks.io/kkbox-ios-dev/content/)
 
 # Category Theory
 * [Category Theory for Programmers](https://bartoszmilewski.com/2014/10/28/category-theory-for-programmers-the-preface/)
@@ -195,13 +195,13 @@
   * 推友回覆: https://twitter.com/viktor_lin/status/1548248515838877696
 
 # 測試
-[Automated testing for Call of Duty](https://www.youtube.com/watch?v=6OVFbLnIFR4)
-* Per-commit build 約 30 分，會平行建置，真的塞車會 skip
-* 自己用 Python 撰寫，Build script 是 Python 直接在目標機器執行
-* 問題做 ID 分 Bucket，有些問題 Auto-retry、有些重開測試機或是禁用，避免 Error 太多  
-  什麼能 Auto-retry 很看情況
-* 控制使用者安裝軟體：[Puppet](https://puppet.com/)
-* 主機比 PC 穩定適合截圖或比較數據
+* [Automated testing for Call of Duty](https://www.youtube.com/watch?v=6OVFbLnIFR4)
+  * Per-commit build 約 30 分，會平行建置，真的塞車會 skip
+  * 自己用 Python 撰寫，Build script 是 Python 直接在目標機器執行
+  * 問題做 ID 分 Bucket，有些問題 Auto-retry、有些重開測試機或是禁用，避免 Error 太多  
+    什麼能 Auto-retry 很看情況
+  * 控制使用者安裝軟體：[Puppet](https://puppet.com/)
+  * 主機比 PC 穩定適合截圖或比較數據
 
 # 技術
 * [Choose Boring Technology](https://boringtechnology.club/)
