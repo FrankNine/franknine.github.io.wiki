@@ -1,6 +1,8 @@
 # Unity
 * [Let's Talk (Content) Optimization](https://youtu.be/n-oZa4Fb12U)
 * [Optimizing Mobile Applications](https://youtu.be/j4YAY36xjwE)
+* [Fix your (Unity) Timestep!](https://johnaustin.io/articles/2019/fix-your-unity-timestep)
+* [Fast Domain Reloads in Unity](https://johnaustin.io/articles/2020/domain-reloads-in-unity)
 * [Too Close to Draw Call: Pushing Unity to Max Performance on Mobile VR](https://youtu.be/belVA1C013A)
 * [Unite 2016 - Tools, Tricks and Technologies for Reaching Stutter Free 60 FPS in INSIDE](https://youtu.be/mQ2KTRn4BMI)
 * [Bringing Call of Duty to mobile - Unite Copenhagen](https://youtu.be/r-kICWS-XWI)
