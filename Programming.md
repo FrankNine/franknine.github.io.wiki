@@ -204,20 +204,17 @@
 * 主機比 PC 穩定適合截圖或比較數據
 
 # 技術
-[Choose Boring Technology](https://boringtechnology.club/)
-* 未知有分 **已知的未知** 跟 **未知的未知**，使用新技術容易在 **未知的未知** 上被 Gank
-* 將採用新技術當作消費代幣，限制你專案的創新代幣用量
-* 總成本 = 維護成本 - 加速的效益，一切還是求 Z > B
-
-[一窩蜂驅動開發](https://franknine.github.io/posts/hype-driven-development/)
-* 潮流未必可信
-* 投資報酬率，還是求 Z > B
-* 短時間低成本試毒
-
-[The compiler will optimize that away](https://blog.royalsloth.eu/posts/the-compiler-will-optimize-that-away/)
-* 現在流傳的語言設計在 Memory Latency 跟 CPU Latency 差不多的年代
-* 新的語言應該處理降低 Random Access 次數
-* 語言等級的 Array of Structure to Structure of Array 轉換 (JAI)
-* > [Twitter](https://twitter.com/aaefiikmnnnr/status/1451920480139575299)：處理器跟記憶體的速度落差越來越大，已經是以前的 400 倍差距。當初覺得 Random Access Object 造成 Cache miss 是可接受的妥協，現在是無比的浪費。後面也拋出由語言做 AoS 變 SoA 的可能。
-
-[Legacy • Chad Fowler](https://youtu.be/YruzQgWdv48)
+* [Choose Boring Technology](https://boringtechnology.club/)
+  * 未知有分 **已知的未知** 跟 **未知的未知**，使用新技術容易在 **未知的未知** 上出意外
+  * 將採用新技術當作消費創新代幣，限制你專案的代幣用量
+  * 總成本 = 維護成本 - 加速的效益，一切還是求利大於弊
+* [一窩蜂驅動開發](https://franknine.github.io/posts/hype-driven-development/)
+  * 潮流未必可信
+  * 投資報酬率，還是求 Z > B
+  * 短時間低成本試毒
+* [The compiler will optimize that away](https://blog.royalsloth.eu/posts/the-compiler-will-optimize-that-away/)
+  * 現在流傳的語言設計在 Memory Latency 跟 CPU Latency 差不多的年代
+  * 新的語言應該處理降低 Random Access 次數
+  * 語言等級的 Array of Structure to Structure of Array 轉換 (JAI)
+  * > [Twitter](https://twitter.com/aaefiikmnnnr/status/1451920480139575299)：處理器跟記憶體的速度落差越來越大，已經是以前的 400 倍差距。當初覺得 Random Access Object 造成 Cache miss 是可接受的妥協，現在是無比的浪費。後面也拋出由語言做 AoS 變 SoA 的可能。
+* [Legacy • Chad Fowler](https://youtu.be/YruzQgWdv48)
