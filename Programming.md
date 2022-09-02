@@ -162,10 +162,8 @@
   * 重啟有粒度之分，當 Function local state 爛掉重新呼叫即可、Global state 爛掉重啟程式就好、OS 狀態壞掉要重開機、傷到開機區就要重灌了，有這種粒度之分
   * 控制重啟粒度的系統 [Erlang supervisor](https://www.erlang.org/doc/man/supervisor.html)
   * 能自動重啟還是要蒐集鑑識資訊抓現在未知，以後該已知的錯
-
 * [C Isn't A Programming Language Anymore](https://gankra.github.io/blah/c-isnt-a-language)
   * 作業系統都用 C 或是 C++ 當操作介面，使得它們定位在其他語言之上
-
 * [Composition over Inheritance](https://youtu.be/wfMtDGfHWpA)
   * Composition > Inheritance 範例
 
@@ -183,7 +181,8 @@
 * [KKBOX iOS/Mac OS X 基礎開發教材](https://zonble.gitbooks.io/kkbox-ios-dev/content/)
 
 # Category Theory
-* [Category Theory for Programmers](https://bartoszmilewski.com/2014/10/28/category-theory-for-programmers-the-preface/)
+* [Category Theory by Bartosz Milewski](https://www.youtube.com/watch?v=I8LbkfSSR58&list=PLbgaMIhjbmEnaH_LTkxLI7FMa2HsnawM_)
+  * [Category Theory for Programmers](https://bartoszmilewski.com/2014/10/28/category-theory-for-programmers-the-preface/)
 * [27 Unhelpful Facts About Category Theory](https://youtu.be/H0Ek86IH-3Y)
   * [A Sensible Introduction to Category Theory](https://youtu.be/yAi3XWCBkDo)
 
