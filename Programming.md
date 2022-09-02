@@ -215,6 +215,9 @@
 * 短時間低成本試毒
 
 [The compiler will optimize that away](https://blog.royalsloth.eu/posts/the-compiler-will-optimize-that-away/)
+* 現在流傳的語言設計在 Memory Latency 跟 CPU Latency 差不多的年代
+* 新的語言應該處理降低 Random Access 次數
+* 語言等級的 Array of Structure to Structure of Array 轉換 (JAI)
 * > [Twitter](https://twitter.com/aaefiikmnnnr/status/1451920480139575299)：處理器跟記憶體的速度落差越來越大，已經是以前的 400 倍差距。當初覺得 Random Access Object 造成 Cache miss 是可接受的妥協，現在是無比的浪費。後面也拋出由語言做 AoS 變 SoA 的可能。
 
 [Legacy • Chad Fowler](https://youtu.be/YruzQgWdv48)
