@@ -7,6 +7,9 @@
 * [69 Tools We Use To Make Our Game Satisfactory](https://youtu.be/o6ao9-UIZIQ)
 ## 特定工具介紹
 * [Twenty Minutes of Reasons to Use the RemedyBG Debugger](https://youtu.be/r9eQth4Q5jg)
+### git
+* [Git’s database internals II: commit history queries](https://github.blog/2022-08-30-gits-database-internals-ii-commit-history-queries/)
+  * `commit-graph`
 
 # Immutable 編輯工具設計
 * Tools for 'Marvel's Spider-Man': Editing with Immutable Data
