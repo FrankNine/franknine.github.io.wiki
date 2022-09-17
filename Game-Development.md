@@ -28,6 +28,7 @@
   * [Pixel Art Animation. Reinvented - Astortion Devlog #26](https://youtu.be/HsOKwUwL1bE)
 * [Blizzcon 開發影像](https://www.youtube.com/c/progammer/playlists)
 * [Moon Game Studios](https://www.youtube.com/user/MoonGameStudios/videos)
+* [What it Takes to Make a Game by Yourself](https://dillonshook.com/what-it-takes-to-make-a-game-by-yourself/)
 
 # 遊戲設計
 ## YouTube 頻道
