@@ -120,3 +120,12 @@
   * [GTA V - Graphics Study - Part 3](https://www.adriancourreges.com/blog/2015/11/02/gta-v-graphics-study-part-3/)
 ## Fabien Sanglard
 * [Doom3 Source Code Review](https://fabiensanglard.net/doom3/)
+## Persona
+* https://twitter.com/bgolus/status/1425002125046673411
+
+# Meme
+## Dragon Ball Z-Fighting
+* https://twitter.com/Snapman_I_Am/status/800567120765616128
+* https://twitter.com/aras_p/status/1524017264529399810
+## 黑洞成像（1978）
+* https://twitter.com/br00t4lism/status/1481667163031277571
