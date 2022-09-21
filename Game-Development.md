@@ -105,6 +105,9 @@
   * https://twitter.com/DaveMAdams/status/915684159552577536
 * Gears of War 4
   * https://twitter.com/GearsofWar/status/916011038084124673
+* Sea of Thieves
+  * https://twitter.com/rare_fanatic/status/1572300446177595405
+    * From: https://www.youtube.com/watch?v=KvrELawdTZw
 * Dishonored
   * https://twitter.com/FritsLaat/status/1465254434666131458
 * Half-Life: Alyx
@@ -114,6 +117,8 @@
 * Splatoon
   * https://twitter.com/GeneticJen/status/1572196207727939585
     * From: https://youtu.be/2VwTVIEge1g?t=171
+* PowerWash
+  * https://twitter.com/peeteco/status/1572338752332394502
 * Skate
   * https://twitter.com/skateEA/status/1542539425405493248
 * This War of Mine
@@ -136,6 +141,8 @@
   * https://twitter.com/_Troglobytes_/status/1454450030375489537
   * https://twitter.com/_Troglobytes_/status/1454058194058285059
   * https://twitter.com/_Troglobytes_/status/1453686735976677384
+* Frozen Synapse
+  * https://twitter.com/mode7games/status/1572328758576812032
 * 關卡創作
   * https://twitter.com/StefanStorhus/status/1453391045127933956
 
