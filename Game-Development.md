@@ -30,6 +30,116 @@
 * [Moon Game Studios](https://www.youtube.com/user/MoonGameStudios/videos)
 * [What it Takes to Make a Game by Yourself](https://dillonshook.com/what-it-takes-to-make-a-game-by-yourself/)
 
+# Blocktober
+* https://twitter.com/BlocktoberLD
+* Uncharted 4
+  * https://twitter.com/kurtmargenau/status/915653024214691841
+  * https://twitter.com/nicholaslance/status/915343044236345344
+  * https://twitter.com/thegreatbluebit/status/914579449038872576
+  * https://twitter.com/lizfiacco/status/915271588571865088
+* Uncharted: The Lost Legacy
+  * https://twitter.com/PopRelics/status/1047929193525211136
+* Uncharted 3
+  * https://twitter.com/thegreatbluebit/status/916334403638370304
+  * https://twitter.com/thegreatbluebit/status/915108804567564289
+* The Last of Us Part II
+  * https://twitter.com/vaccaro3d/status/1453098786159353856
+  * http://www.mikebarclay.co.uk/blocktober-2021/
+  * http://www.mikebarclay.co.uk/blocktober-2020/
+  * https://twitter.com/PeteEllisGames/status/1319118465777557504
+  * https://twitter.com/PeteEllisGames/status/1320224757955006467
+* The Last of Us
+  * https://twitter.com/Peter__Field/status/1052617388921942016
+* God of War
+  * https://twitter.com/cianmaher0/status/1572247496692477954
+  * https://twitter.com/CheetoBandeeto/status/1054426280920211456
+  * https://twitter.com/ozswald1/status/1050454017980026880
+  * https://twitter.com/CheetoBandeeto/status/1053029778276540416
+  * https://twitter.com/illermil/status/1050926665524637696
+* The Witness
+  * https://twitter.com/Orsi_Spanyol/status/915264334917287937
+* DmC
+  * https://twitter.com/Peter__Field/status/915685709981380608
+* Hitman 2
+  * https://twitter.com/IOInteractive/status/1188092922526195712
+* Horizon: Zero Dawn
+  * https://twitter.com/cianmaher0/status/1572194481071599616
+* Spider-Man
+  * https://twitter.com/Zerocool1000/status/1454720734236864513
+  * https://twitter.com/Zerocool1000/status/1454725760950755329
+  * https://twitter.com/Zerocool1000/status/1454737177665892364
+  * https://twitter.com/JosueNBenavidez/status/1052673307571499008
+  * https://twitter.com/JosueNBenavidez/status/1053058288546471936
+  * https://twitter.com/shanemccloskey_/status/1053380872034934784
+  * https://twitter.com/shanemccloskey_/status/1052663133469200384
+* Control
+  * https://twitter.com/bacon_sanwich/status/1572329874915721219
+  * https://www.youtube.com/watch?v=F1RoUTl3gis
+* Days Gone
+  * https://twitter.com/JakeRocket/status/1187546846115192832
+* Jedi Fallen Order
+  * https://twitter.com/TheSwoit/status/1328035127725748230
+  * https://twitter.com/jeffmagers/status/1328062446318219265
+* Ratchet And Clank: Rift Apart
+  * https://twitter.com/Zerocool1000/status/1454754830581264391
+* Enslaved - Odyssey to the West
+  * https://twitter.com/Peter__Field/status/915321037327388678
+* Call of Duty: Modern Warfare
+  * https://twitter.com/JrBakerChee/status/1179195931448635392
+  * https://twitter.com/JrBakerChee/status/1182384066881916928
+* Halo
+  * https://twitter.com/bacon_sanwich/status/1181242193056600068
+  * https://twitter.com/kolbepayne/status/1568821707741478914
+  * https://twitter.com/kolbepayne/status/1543736028929921025
+  * https://twitter.com/HoboSteeve/status/1455045165970755584
+* Apex Legends
+  * https://twitter.com/Iam_RyanSmith/status/1454608864997957636
+  * https://twitter.com/LyolyoLK/status/1450903844511043590
+  * https://twitter.com/LyolyoLK/status/1450907308146393088
+  * https://twitter.com/TheHorseMangler/status/1234986544609419266
+  * https://twitter.com/RodneyReece7/status/1179563503838887936
+  * https://twitter.com/Alex_Graner/status/1181624865259839489
+* Titanfall 2
+  * https://twitter.com/chucknology_/status/915260703291748352
+* Overwatch
+  * https://twitter.com/DaveMAdams/status/915684159552577536
+* Gears of War 4
+  * https://twitter.com/GearsofWar/status/916011038084124673
+* Dishonored
+  * https://twitter.com/FritsLaat/status/1465254434666131458
+* Half-Life: Alyx
+  * https://twitter.com/LowRezGames/status/1455040520330305538
+* Half Life: Black Mesa
+  * https://twitter.com/The_Stormseeker/status/1454589992123179014
+* Splatoon
+  * https://twitter.com/GeneticJen/status/1572196207727939585
+    * From: https://youtu.be/2VwTVIEge1g?t=171
+* Skate
+  * https://twitter.com/skateEA/status/1542539425405493248
+* This War of Mine
+  * https://twitter.com/11bitstudios/status/1572603447802724353
+* Frontpunk
+  * https://twitter.com/11bitstudios/status/1572591665009012736
+* Firewatch
+  * https://twitter.com/camposanto/status/920519186996170752
+* Ghost of a Tale
+  * https://twitter.com/GhostOfATale/status/1046836939851063299
+* Blasphemous
+  * https://twitter.com/BlasphemousGame/status/915610058523889664
+* Cult of the Lamb
+  * https://twitter.com/cultofthelamb/status/1572300561072128000
+* The Tale of Bistun
+  * https://twitter.com/BlackCubeGames/status/1454432910686269440
+  * https://twitter.com/MajidRahmani/status/1453329890435080192
+  * https://twitter.com/BlackCubeGames/status/1453126794941329410
+* Blind Fate: Edo no Yami
+  * https://twitter.com/_Troglobytes_/status/1454450030375489537
+  * https://twitter.com/_Troglobytes_/status/1454058194058285059
+  * https://twitter.com/_Troglobytes_/status/1453686735976677384
+* 關卡創作
+  * https://twitter.com/StefanStorhus/status/1453391045127933956
+
+
 # 遊戲設計
 ## YouTube 頻道
 ### 通用設計
