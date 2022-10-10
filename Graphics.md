@@ -51,6 +51,10 @@
   * Projective Transformation
   * Cross-ratio
 * [Math for Game Programmers: Understanding Homogeneous Coordinates](https://youtu.be/o1n02xKP138)
+* [Clipping Using Homogeneous Coordinates](https://www.microsoft.com/en-us/research/publication/clipping-using-homogeneous-coordinates/)  
+  除以 Homogeneous Coordinate w 之後，相機會到 -∞ 相機後的線段會繞過 -∞ 從 +∞ 到 1 的 External Segment 造成 Clipping 困難。所以 Clipping 在尚未除 w 的四維 Clip Space 執行。
+
+除以 Homogeneous Coordinate w 之後，相機會到 -∞ 相機後的線段會繞過 -∞ 從 +∞ 到 1 的 External Segment 造成 Clipping 困難。所以 Clipping 在尚未除 w 的四維 Clip Space 執行。
 ## Geometric Algebra
 * [What is the Inverse of a Vector?](https://mattferraro.dev/posts/geometric-algebra)
 * [Siggraph2019 Geometric Algebra](https://youtu.be/tX4H_ctggYo)
