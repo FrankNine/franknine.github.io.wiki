@@ -43,6 +43,7 @@
   * https://twitter.com/thegreatbluebit/status/916334403638370304
   * https://twitter.com/thegreatbluebit/status/915108804567564289
 * The Last of Us Part II
+  * https://twitter.com/arnaldo42/status/1579537265927540736
   * https://medium.com/@arnaldo42/the-escape-brewery-1690f81ff1e
   * https://medium.com/@arnaldo42/the-flooded-city-mall-infiltration-e4aaee877353
   * https://twitter.com/vaccaro3d/status/1453098786159353856
