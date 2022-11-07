@@ -67,6 +67,13 @@
   * https://twitter.com/Peter__Field/status/915685709981380608
 * Hitman 2
   * https://twitter.com/IOInteractive/status/1188092922526195712
+* Horizon: Forbidden West
+  * https://youtu.be/MAXJWEoKbxY
+  * https://twitter.com/DennisMicka/status/1587105969397551107
+  * https://twitter.com/DennisMicka/status/1587106686917124096
+  * https://twitter.com/DennisMicka/status/1587107095224238081
+  * https://twitter.com/Accidentally_NL/status/1587100049951031298
+  * https://twitter.com/Bigrebo/status/1587111344607997952
 * Horizon: Zero Dawn
   * https://twitter.com/cianmaher0/status/1572194481071599616
 * Spider-Man
