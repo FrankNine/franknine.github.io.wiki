@@ -195,6 +195,23 @@
   * Celeste FMOD 專案檔可供下載
   * [Celeste FMOD Commentary](https://www.twitch.tv/videos/248998904)
 
+# UI
+* Re:Dive 制作事例 ～UIを高速かつ高品質に作るためのプロトタイプ開発のススメ！
+  * https://tech.cygames.co.jp/archives/3141/
+  * https://jp.gamesindustry.biz/article/1808/18082801/
+
+# Pipeline
+* [大規模ゲーム開発における build 高速化と安定化](https://www.slideshare.net/dena_tech/build-87960933)
+* 大竹 悠人
+  * [Unity 2018-2019を見据えたDeNAのUnity開発のこれから](https://www.slideshare.net/dena_tech/unity-20182019denaunity-dena-techcon-2019)
+    * https://www.youtube.com/watch?v=gCFmNZiOv9A
+    * AssetBundle 依照 git 歷史部分建置
+  * [Deep-Dive into Scriptable Build Pipeline](https://www.youtube.com/watch?v=iCrgOOFobng)
+  * [PCにあるアセットを 実機からホットリロードする](https://speakerdeck.com/dena_tech/pcniaruasetutowo-shi-ji-karahotutorirodosuru)
+  * [リアルタイムリモートデバッグ環境によるゲーム開発イテレーションの高速化](https://www.slideshare.net/dena_tech/real-time-remote-debugging)
+    * gRPC 控制安裝在手機上的 Build
+  * [モバイルゲームを支えるリソース管理基盤のつくりかた](https://speakerdeck.com/dena_tech/techcon2021-10)
+
 # Roundtable
 * [【珍贵录音】上海游戏圈老板们密谋如何教大伟哥做人](https://www.bilibili.com/video/BV1sP4y1F7xa)
   * 新人在競技類遊戲初期勝率很影響留存，用 AI 堆上去也要他贏
