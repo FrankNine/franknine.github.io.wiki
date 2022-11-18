@@ -210,6 +210,7 @@
   * [PCにあるアセットを 実機からホットリロードする](https://speakerdeck.com/dena_tech/pcniaruasetutowo-shi-ji-karahotutorirodosuru)
   * [リアルタイムリモートデバッグ環境によるゲーム開発イテレーションの高速化](https://www.slideshare.net/dena_tech/real-time-remote-debugging)
     * gRPC 控制安裝在手機上的 Build
+    * https://github.com/grpc/grpc/issues/22485#issuecomment-933666885
   * [モバイルゲームを支えるリソース管理基盤のつくりかた](https://speakerdeck.com/dena_tech/techcon2021-10)
 
 # Roundtable
