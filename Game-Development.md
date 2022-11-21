@@ -29,6 +29,7 @@
 * [Blizzcon 開發影像](https://www.youtube.com/c/progammer/playlists)
 * [Moon Game Studios](https://www.youtube.com/user/MoonGameStudios/videos)
 * [What it Takes to Make a Game by Yourself](https://dillonshook.com/what-it-takes-to-make-a-game-by-yourself/)
+* [「ライブアライブ」28年前の作品をHD-2Dで蘇らせる挑戦【UNREAL FEST WEST ’22】](https://www.docswell.com/s/EpicGamesJapan/Z32GJ5-UE_UFE22W_SQEX_Historia)
 
 # Blocktober
 * https://twitter.com/BlocktoberLD
