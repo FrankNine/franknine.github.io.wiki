@@ -2,7 +2,7 @@
 * [GAMES-Webinar](https://space.bilibili.com/512313464/channel/series)
   * [计算机图形学与混合现实在线平台](https://games-cn.org/)
 
-# Devlog
+# 開發日誌 Devlog
 * Lucas Pope
   * [Topic: Return of the Obra Dinn [Releasing Oct 18]](https://forums.tigsource.com/index.php?topic=40832)
   * [Topic: Papers, Please [Available 8/8]](https://forums.tigsource.com/index.php?topic=29750)
