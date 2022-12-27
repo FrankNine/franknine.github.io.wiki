@@ -11,6 +11,7 @@
   * [Programming](Programming)
   * [Graphics](Graphics)
   * [Game Development](Game-Development)
+    * [Blocktober](Blocktober)
   * [Animation](Animation)
   * [Network](Network)
   * [Optimization](Optimization)
