@@ -91,6 +91,9 @@
     * https://github.com/grpc/grpc/issues/22485#issuecomment-933666885
   * [モバイルゲームを支えるリソース管理基盤のつくりかた](https://speakerdeck.com/dena_tech/techcon2021-10)
 
+# Marketing
+* [如何讓日本一線媒體報導你的遊戲？](https://medium.com/@sigono/%E5%A6%82%E4%BD%95%E8%AE%93%E6%97%A5%E6%9C%AC%E4%B8%80%E7%B7%9A%E5%AA%92%E9%AB%94%E5%A0%B1%E5%B0%8E%E4%BD%A0%E7%9A%84%E9%81%8A%E6%88%B2-b01f213d3954)
+
 # Roundtable
 * [【珍贵录音】上海游戏圈老板们密谋如何教大伟哥做人](https://www.bilibili.com/video/BV1sP4y1F7xa)
   * 新人在競技類遊戲初期勝率很影響留存，用 AI 堆上去也要他贏
