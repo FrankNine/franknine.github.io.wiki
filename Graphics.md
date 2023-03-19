@@ -79,6 +79,10 @@
 * [Mixbox - Practical Pigment Mixing for Digital Painting](https://scrtwpns.com/mixbox/)
   * 改良的顏料混色模擬
 
+# Universal Scene Description
+* [What is USD?](https://www.youtube.com/watch?v=JixC53cQn5U)
+* [Book of USD](https://remedy-entertainment.github.io/USDBook/index.html)
+
 # Font Rendering
 * [Slug Font Rendering Library](http://sluglibrary.com/)
   * GPU Font Renderer
