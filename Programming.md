@@ -187,6 +187,12 @@
 * [27 Unhelpful Facts About Category Theory](https://youtu.be/H0Ek86IH-3Y)
   * [A Sensible Introduction to Category Theory](https://youtu.be/yAi3XWCBkDo)
 
+# Haskell
+* [Graham Hutton](https://www.youtube.com/@haskellhutt/playlists)
+
+# Optimization
+* [Practical Optimizations - Jason Booth](https://www.youtube.com/watch?v=NAVbI1HIzCE)
+
 # Monad
 * [I would complement it with](https://news.ycombinator.com/item?id=28941127)
 * [Monad transformers down to earth by Gabriele Petronella](https://www.youtube.com/watch?v=jd5e71nFEZM)
