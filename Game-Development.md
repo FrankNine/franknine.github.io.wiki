@@ -83,6 +83,7 @@
 # Pipeline
 * [大規模ゲーム開発における build 高速化と安定化](https://www.slideshare.net/dena_tech/build-87960933)
 * [Making Tools for Big Games](https://www.guerrilla-games.com/read/making-tools-for-big-games)
+* [兼任でもコンバートから通しプレイまで自動化。Jenkinsを中心に構築した『Xenoblade3（ゼノブレイド3）』の自動化の取り組み](https://gamemakers.jp/article/2023_02_08_27985/)
 * 大竹 悠人
   * [Unity 2018-2019を見据えたDeNAのUnity開発のこれから](https://www.slideshare.net/dena_tech/unity-20182019denaunity-dena-techcon-2019)
     * https://www.youtube.com/watch?v=gCFmNZiOv9A
