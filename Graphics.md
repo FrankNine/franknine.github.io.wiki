@@ -105,6 +105,10 @@
 * [Dungeons of Hinterberg](https://twitter.com/PhilippSeifried/status/1362466015976783872)
 * [Ben Golus](https://twitter.com/bgolus/status/1532830971573129216)
 
+# Sprite Dicing
+* [NITW](https://twitter.com/desplesda/status/752320174691233792)
+* [Elringus / SpriteDicing](https://github.com/Elringus/SpriteDicing)
+
 # Optimization
 * [Branching on a GPU](https://medium.com/@jasonbooth_86226/branching-on-a-gpu-18bfc83694f2)
 
@@ -149,6 +153,8 @@
 * [Doom3 Source Code Review](https://fabiensanglard.net/doom3/)
 ## Persona
 * https://twitter.com/bgolus/status/1425002125046673411
+## Super Mario Odyssey
+* https://twitter.com/chriswade__/status/924061000919285761
 
 # Meme
 ## Dragon Ball Z-Fighting
