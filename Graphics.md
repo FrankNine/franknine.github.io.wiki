@@ -1,6 +1,7 @@
 # 電子報
 * [Technically Art](https://halisavakis.com/category/technically-art/)
 * [Graphics Programming weekly](https://www.jendrikillner.com/tags/weekly/)
+* [Yucchiy's Note](https://blog.yucchiy.com/)
 
 # 課程
 * [Udacity CS291](https://classroom.udacity.com/courses/cs291)
