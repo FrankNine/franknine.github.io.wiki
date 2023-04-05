@@ -151,6 +151,9 @@
 * [What Color is Your Function?](https://journal.stuffwithstuff.com/2015/02/01/what-color-is-your-function/)
 * [Iteration Inside and Out](https://journal.stuffwithstuff.com/2013/01/13/iteration-inside-and-out/)
 
+# 名人對談（戰）
+* [Is TDD Dead? - DHH vs Kent Beck - TDD or not](https://martinfowler.com/articles/is-tdd-dead/)
+* ["Clean" Code, Horrible Performance - Casey Muratori vs Uncle Bob - Is clean code bad](https://github.com/cmuratori/misc/blob/main/cleancodeqa.md)
 
 # 語言
 * [On rebooting: the unreasonable effectiveness of turning computers off and on again](https://keunwoo.com/notes/rebooting/)
@@ -176,6 +179,12 @@
 * [Dan Liebgold - Racket on the Playstation 3? It's Not What you Think!](https://youtu.be/oSmqbnhHp1c)
 * [Crash Bandicoot Co-Creator Andy Gavin: Extended Interview: G.O.O.L.](https://youtu.be/pSHj5UKSylk?t=5892)
 
+## Haskell
+* [Graham Hutton](https://www.youtube.com/@haskellhutt/playlists)
+* Free Monad
+  * [Monads for Free](https://skillsmatter.com/skillscasts/4430-monads-for-free#video)
+* Effect System
+  * [Polysemy is fun!](https://haskell-explained.gitlab.io/blog/posts/2019/07/28/polysemy-is-cool-part-1/)
 
 ## Objective-C
 * [KKBOX iOS/Mac OS X 基礎開發教材](https://zonble.gitbooks.io/kkbox-ios-dev/content/)
@@ -186,9 +195,6 @@
   * [Category Theory for Programmers](https://bartoszmilewski.com/2014/10/28/category-theory-for-programmers-the-preface/)
 * [27 Unhelpful Facts About Category Theory](https://youtu.be/H0Ek86IH-3Y)
   * [A Sensible Introduction to Category Theory](https://youtu.be/yAi3XWCBkDo)
-
-# Haskell
-* [Graham Hutton](https://www.youtube.com/@haskellhutt/playlists)
 
 # Optimization
 * [Practical Optimizations - Jason Booth](https://www.youtube.com/watch?v=NAVbI1HIzCE)
