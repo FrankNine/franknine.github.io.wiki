@@ -44,6 +44,7 @@
 
 # 數學
 * [3D Math Primer for Graphics and Game Development](https://gamemath.com/book/intro.html)
+
 ## 線性代數
 * [Essence of linear algebra](https://www.youtube.com/watch?v=fNk_zzaMoSs&list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab)
 * [immersive linear algebra](http://immersivemath.com/ila/index.html)
@@ -55,17 +56,21 @@
   除以 Homogeneous Coordinate w 之後，相機會到 -∞ 相機後的線段會繞過 -∞ 從 +∞ 到 1 的 External Segment 造成 Clipping 困難。所以 Clipping 在尚未除 w 的四維 Clip Space 執行。
 
 除以 Homogeneous Coordinate w 之後，相機會到 -∞ 相機後的線段會繞過 -∞ 從 +∞ 到 1 的 External Segment 造成 Clipping 困難。所以 Clipping 在尚未除 w 的四維 Clip Space 執行。
+
 ## Geometric Algebra
 * [What is the Inverse of a Vector?](https://mattferraro.dev/posts/geometric-algebra)
 * [Siggraph2019 Geometric Algebra](https://youtu.be/tX4H_ctggYo)
 * [Let's remove Quaternions from every 3D Engine: Intro to Rotors from Geometric Algebra](http://marctenbosch.com/quaternions/)
 * [Geometric Algebra in 2D - Two Reflections is a Rotation](https://youtu.be/Hy2gbdbrJZ8)
 * [BiVector.net: Geometric Algebra Resources](https://bivector.net/)
+* [Practical Projective Geometric Algebra](https://terathon.com/gdc23_lengyel.pdf)
+
 ## Quaternion
 * [Visualizing quaternions (4d numbers) with stereographic projection](https://youtu.be/d4EgbgTm0Bg)
 * [Quaternions and 3d rotation, explained interactively](https://youtu.be/zjMuIxRvygQ)
   * [Visualizing Quaternions An explorable video series](https://eater.net/quaternions)
   * 內插踩到 Gimble Lock 範例：[Most realistic graphics ever in Fifa history](https://www.reddit.com/r/FIFA/comments/9gms3n/most_realistic_graphics_ever_in_fifa_history/)
+
 ## 其他
 * [THE SIMPLE YET POWERFUL MATH WE DON'T TALK ABOUT - a talk by FREYA HOLMER](https://youtu.be/R6UB7mVO3fY)
 
@@ -88,6 +93,12 @@
   * GPU Font Renderer
   * 作者表示無法只做成 Unity Plugin，需要 Unity 願意改動引擎本體：  
     https://twitter.com/EricLengyel/status/963237915097628672
+
+# 2D Sprite Filtering
+* [Tim Soret 評八方旅人](https://twitter.com/timsoret/status/1017673147590561793)
+  * [Tim Soret 實作示範](https://twitter.com/timsoret/status/1017676352726687744)
+* [Tyler Glaiel 實作](https://twitter.com/TylerGlaiel/status/1580321295379546114)
+* [Ben Golus Pixel Art Filtering Comparison](https://www.shadertoy.com/view/ltBfRD)
 
 # 手作
 ## Rasterizer
