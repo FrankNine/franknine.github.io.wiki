@@ -122,3 +122,10 @@
   * 是真的做贏還是只是熟悉中國市場與用戶的紅利？
   * 騰訊也怕在手機上被傳統廠降維打擊
 * [手打·米哈游员工手册](https://www.bilibili.com/read/readlist/rl572345)
+
+# Meme
+## Full Motion Video
+* [Demolition Man (3DO - 1994) Sylvester Stallone](https://twitter.com/GameAnim/status/1640322272446541825)
+* [Mortal Kombat](https://twitter.com/noobde/status/1521897781073432576)
+## War story
+* [Bioshock Infinite 麵包小孩](https://twitter.com/direGoldfish/status/1490719398138630149)
