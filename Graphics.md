@@ -156,6 +156,3 @@
 * https://twitter.com/aras_p/status/1524017264529399810
 ## 黑洞成像（1978）
 * https://twitter.com/br00t4lism/status/1481667163031277571
-## Full Motion Video
-* [Demolition Man (3DO - 1994) Sylvester Stallone](https://twitter.com/GameAnim/status/1640322272446541825)
-* [Mortal Kombat](https://twitter.com/noobde/status/1521897781073432576)
