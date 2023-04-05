@@ -1,7 +1,6 @@
 # 電子報
 * [Technically Art](https://halisavakis.com/category/technically-art/)
 * [Graphics Programming weekly](https://www.jendrikillner.com/tags/weekly/)
-* [Yucchiy's Note](https://blog.yucchiy.com/)
 
 # 課程
 * [Udacity CS291](https://classroom.udacity.com/courses/cs291)
@@ -101,6 +100,14 @@
 * [Tyler Glaiel 實作](https://twitter.com/TylerGlaiel/status/1580321295379546114)
 * [Ben Golus Pixel Art Filtering Comparison](https://www.shadertoy.com/view/ltBfRD)
 
+# Outline
+* [Mars First Logistics](https://twitter.com/ianmaclarty/status/1499494878908403712)
+* [Dungeons of Hinterberg](https://twitter.com/PhilippSeifried/status/1362466015976783872)
+* [Ben Golus](https://twitter.com/bgolus/status/1532830971573129216)
+
+# Optimization
+* [Branching on a GPU](https://medium.com/@jasonbooth_86226/branching-on-a-gpu-18bfc83694f2)
+
 # 手作
 ## Rasterizer
 * [Tiny Renderer or how OpenGL works](https://github.com/ssloy/tinyrenderer/wiki/Lesson-0:-getting-started)
@@ -149,3 +156,6 @@
 * https://twitter.com/aras_p/status/1524017264529399810
 ## 黑洞成像（1978）
 * https://twitter.com/br00t4lism/status/1481667163031277571
+## Full Motion Video
+* [Demolition Man (3DO - 1994) Sylvester Stallone](https://twitter.com/GameAnim/status/1640322272446541825)
+* [Mortal Kombat](https://twitter.com/noobde/status/1521897781073432576)
