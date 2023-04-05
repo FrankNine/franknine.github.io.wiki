@@ -1,3 +1,6 @@
+# 電子報
+* [Yucchiy's Note](https://blog.yucchiy.com/)
+
 # 課程
 * [GAMES-Webinar](https://space.bilibili.com/512313464/channel/series)
   * [计算机图形学与混合现实在线平台](https://games-cn.org/)
