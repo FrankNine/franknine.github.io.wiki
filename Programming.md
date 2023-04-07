@@ -190,6 +190,9 @@
 * [KKBOX iOS/Mac OS X 基礎開發教材](https://zonble.gitbooks.io/kkbox-ios-dev/content/)
 * [WWDC Archive](https://gist.github.com/IsaacXen/874c59aec92a13f30728aecdabb9ea80)
 
+## JavaScript
+* [React.js: The Documentary](https://www.youtube.com/watch?v=8pDqJVdNa44)
+
 # Category Theory
 * [Category Theory by Bartosz Milewski](https://www.youtube.com/watch?v=I8LbkfSSR58&list=PLbgaMIhjbmEnaH_LTkxLI7FMa2HsnawM_)
   * [Category Theory for Programmers](https://bartoszmilewski.com/2014/10/28/category-theory-for-programmers-the-preface/)
