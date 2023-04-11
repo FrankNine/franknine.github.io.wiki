@@ -231,5 +231,13 @@
   * 現在流傳的語言設計在 Memory Latency 跟 CPU Latency 差不多的年代
   * 新的語言應該處理降低 Random Access 次數
   * 語言等級的 Array of Structure to Structure of Array 轉換 (JAI)
-  * > [Twitter](https://twitter.com/aaefiikmnnnr/status/1451920480139575299)：處理器跟記憶體的速度落差越來越大，已經是以前的 400 倍差距。當初覺得 Random Access Object 造成 Cache miss 是可接受的妥協，現在是無比的浪費。後面也拋出由語言做 AoS 變 SoA 的可能。
+  * > [Twitter](https://twitter.com/aaefiikmnnnr/status/1451920480139575299)：處理器跟記憶體的速度落差越來越大，已經是以前的 400 倍差距。當初覺得 Random Access Object 造成 Cache miss 是可接受的妥協，現在是無比的浪費。後面也拋出由語言做 AoS 變 SoA 的可能
 * [Legacy • Chad Fowler](https://youtu.be/YruzQgWdv48)
+
+# 紀錄片
+* [React.js: The Documentary](https://www.youtube.com/watch?v=8pDqJVdNa44)
+  * https://twitter.com/aaefiikmnnnr/status/1644345389204795398  
+    React 的訪談紀錄片，算是蠻完整記錄一個新的 Library 如何在公司體系存活下來、由少量的先行者說服公司投資人力、在 Library 之外完善 Documentation 以求 Buy-in、撐過公司使用既有技術的人的阻力、開源（不太順利）、最後到慢慢改變與外界互動方式建立起社群的過程。
+* [Kubernetes: The Documentary](https://www.youtube.com/watch?v=BE77h7dmoQU) [Part 2](https://www.youtube.com/watch?v=318elIq37PE)
+  * 最接近使用者的 Orchestration 介面最有價值
+  * 成立 Cloud Native 基金會避免原來條款寫要給 Google Re-license 權利造成 Contributor 遲疑
