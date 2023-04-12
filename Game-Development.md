@@ -56,7 +56,7 @@
 * 2D Platformer 動作容錯
   * [Celeste 動作容錯系統](https://twitter.com/MaddyThorson/status/1238338574220546049)
     * Medium 版本：[Celeste & Forgiveness](https://maddythorson.medium.com/celeste-forgiveness-31e4a40399f1)
-　  * Source Code：https://github.com/NoelFB/Celeste/tree/master/Source/Player
+    * Source Code：https://github.com/NoelFB/Celeste/tree/master/Source/Player
   * [Rusted Moss 動作容錯系統](https://twitter.com/RustedMoss/status/1643637361828397056)
 
 
