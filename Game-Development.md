@@ -36,6 +36,7 @@
 * [「ライブアライブ」28年前の作品をHD-2Dで蘇らせる挑戦【UNREAL FEST WEST ’22】](https://www.docswell.com/s/EpicGamesJapan/Z32GJ5-UE_UFE22W_SQEX_Historia)
 * [对话《失落迷城：群星的诅咒》制作人：在游戏中复刻快乐](http://www.chuapp.com/article/289064.html)
 * [Atlantic 41](https://stephanrewind.itch.io/atlantic-41/devlog)
+* [How we make a game called Hidden Folks](https://imgur.com/gallery/2l6af)
 
 # Blocktober
 * [Blocktober](Blocktober)
@@ -54,6 +55,7 @@
   * 2D Scroll 攝影機統整
   * GDC 演講：https://www.youtube.com/watch?v=pdvCO97jOQk
   * IGDSHARE 翻譯：https://igdshare.org/content/gdc2015-2d-scrolling-itay-keren
+  * https://www.gamedeveloper.com/design/scroll-back-the-theory-and-practice-of-cameras-in-side-scrollers
 * 2D Platformer 動作容錯
   * [Celeste 動作容錯系統](https://twitter.com/MaddyThorson/status/1238338574220546049)
     * Medium 版本：[Celeste & Forgiveness](https://maddythorson.medium.com/celeste-forgiveness-31e4a40399f1)
