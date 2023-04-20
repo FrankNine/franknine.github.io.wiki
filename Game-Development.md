@@ -37,6 +37,7 @@
 * [对话《失落迷城：群星的诅咒》制作人：在游戏中复刻快乐](http://www.chuapp.com/article/289064.html)
 * [Atlantic 41](https://stephanrewind.itch.io/atlantic-41/devlog)
 * [How we make a game called Hidden Folks](https://imgur.com/gallery/2l6af)
+* [happy cake day, 5 years of gamedev will kill you](https://imgur.com/gallery/bGLAQ)
 
 # Blocktober
 * [Blocktober](Blocktober)
