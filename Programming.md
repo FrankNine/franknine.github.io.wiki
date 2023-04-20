@@ -192,6 +192,7 @@
 
 ## JavaScript
 * [React.js: The Documentary](https://www.youtube.com/watch?v=8pDqJVdNa44)
+* [react.gg](https://react.gg/visualized)
 
 # Category Theory
 * [Category Theory by Bartosz Milewski](https://www.youtube.com/watch?v=I8LbkfSSR58&list=PLbgaMIhjbmEnaH_LTkxLI7FMa2HsnawM_)
