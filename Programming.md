@@ -194,6 +194,9 @@
 * [React.js: The Documentary](https://www.youtube.com/watch?v=8pDqJVdNa44)
 * [react.gg](https://react.gg/visualized)
 
+## Python
+* [Python Tutor code visualizer](https://pythontutor.com/visualize.html)
+
 # Category Theory
 * [Category Theory by Bartosz Milewski](https://www.youtube.com/watch?v=I8LbkfSSR58&list=PLbgaMIhjbmEnaH_LTkxLI7FMa2HsnawM_)
   * [Category Theory for Programmers](https://bartoszmilewski.com/2014/10/28/category-theory-for-programmers-the-preface/)
