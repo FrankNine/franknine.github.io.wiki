@@ -106,6 +106,9 @@
 # Marketing
 * [如何讓日本一線媒體報導你的遊戲？](https://medium.com/@sigono/%E5%A6%82%E4%BD%95%E8%AE%93%E6%97%A5%E6%9C%AC%E4%B8%80%E7%B7%9A%E5%AA%92%E9%AB%94%E5%A0%B1%E5%B0%8E%E4%BD%A0%E7%9A%84%E9%81%8A%E6%88%B2-b01f213d3954)
 
+# Burnout
+* [Occupational Burnout in Games: Causes, Impact, and Solutions](https://gdcvault.com/play/1029254/Occupational-Burnout-in-Games-Causes)
+
 # 引擎
 * [CUSTOM GAME ENGINES: A Small Study](https://gist.github.com/raysan5/909dc6cf33ed40223eb0dfe625c0de74)
 * [Tyler Glaiel - Open Source libraries I use in my game engine and really like a lot](https://twitter.com/TylerGlaiel/status/1642625030940131328)
