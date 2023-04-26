@@ -46,6 +46,11 @@
 # 數學
 * [3D Math Primer for Graphics and Game Development](https://gamemath.com/book/intro.html)
 
+## Curve
+* [The Continuity of Splines](https://www.youtube.com/watch?v=jvPPXbo87ds)
+  * 影片收益：https://twitter.com/FreyaHolmer/status/1625187065548750852
+* [Curves and Surfaces](https://ciechanow.ski/curves-and-surfaces/)
+
 ## 線性代數
 * [Essence of linear algebra](https://www.youtube.com/watch?v=fNk_zzaMoSs&list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab)
 * [immersive linear algebra](http://immersivemath.com/ila/index.html)
