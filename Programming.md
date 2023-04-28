@@ -172,7 +172,7 @@
   * 作業系統都用 C 或是 C++ 當操作介面，使得它們定位在其他語言之上
 * [Composition over Inheritance](https://youtu.be/wfMtDGfHWpA)
   * Composition > Inheritance 範例
-
+* [A list of programming playgrounds](https://jvns.ca/blog/2023/04/17/a-list-of-programming-playgrounds/)
 
 ## Lisp
 ### Scheme
