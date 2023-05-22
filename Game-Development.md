@@ -38,6 +38,7 @@
 * [Atlantic 41](https://stephanrewind.itch.io/atlantic-41/devlog)
 * [How we make a game called Hidden Folks](https://imgur.com/gallery/2l6af)
 * [happy cake day, 5 years of gamedev will kill you](https://imgur.com/gallery/bGLAQ)
+* [How I designed Fruit Ninja](https://www.youtube.com/watch?v=St5v2uI-Nis)
 
 # Blocktober
 * [Blocktober](Blocktober)
