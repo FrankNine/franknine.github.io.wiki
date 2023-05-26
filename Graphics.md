@@ -105,6 +105,7 @@
   * [Tim Soret 實作示範](https://twitter.com/timsoret/status/1017676352726687744)
 * [Tyler Glaiel 實作](https://twitter.com/TylerGlaiel/status/1580321295379546114)
 * [Ben Golus Pixel Art Filtering Comparison](https://www.shadertoy.com/view/ltBfRD)
+* [Achieving Artifact-Free Pixel Art Rendering](https://www.youtube.com/watch?v=d6tp43wZqps)
 
 # Outline
 * [Mars First Logistics](https://twitter.com/ianmaclarty/status/1499494878908403712)
