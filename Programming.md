@@ -249,6 +249,7 @@
     * Slope
     * Constant
   * O of line count or file size are different
+* https://twitter.com/BruceDawson0xB/status/1120381406700429312
 
 # 紀錄片
 * [React.js: The Documentary](https://www.youtube.com/watch?v=8pDqJVdNa44)
