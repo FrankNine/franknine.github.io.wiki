@@ -245,6 +245,10 @@
 
 # 演算法
 * [Big O myths busted! (Time complexity is complicated)](https://www.youtube.com/watch?v=7VHG6Y2QmtM)
+  * Time complexity != time
+    * Slope
+    * Constant
+  * O of line count or file size are different
 
 # 紀錄片
 * [React.js: The Documentary](https://www.youtube.com/watch?v=8pDqJVdNa44)
