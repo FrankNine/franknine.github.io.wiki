@@ -12,6 +12,7 @@
   * [Graphics](Graphics)
   * [Game Development](Game-Development)
     * [Blocktober](Blocktober)
+    * [Motion Capture](Motion-Capture)
   * [Animation](Animation)
   * [Network](Network)
   * [Optimization](Optimization)
