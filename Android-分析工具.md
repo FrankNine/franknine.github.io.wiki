@@ -166,3 +166,9 @@ http://stackoverflow.com/a/18003462
 
 已 Application ID 與 Version code（假設是 123）推測 OBB 位置拉回：  
 `adb pull /mnt/shell/emulated/obb/clashofclans/main.123.supercell.clashofclans.obb C:\main.123.supercell.clashofclans.obb`
+
+# 記憶體分析
+* [Unity如何统计安卓PSS内存？](https://zhuanlan.zhihu.com/p/372883142)
+* [Understanding Android memory usage](https://www.youtube.com/watch?v=w7K0jio8afM)
+* [Android内存分析命令](http://gityuan.com/2016/01/02/memory-analysis-command/)
+* [`adb shell dumpsys meminfo`](https://developer.android.com/studio/command-line/dumpsys#meminfo)
