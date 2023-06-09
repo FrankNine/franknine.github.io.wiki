@@ -15,6 +15,7 @@
 * [Extra Credits](https://www.youtube.com/extracredits)
 ### 格鬥遊戲設計
 * [Core-A Gaming](https://www.youtube.com/c/CoreAGaming/)
+* [完全理解Frame/幀數概念](https://www.youtube.com/watch?v=UnCXPu9mRyU)
 ## 機制探討
 * [Scroll Back: The Theory and Practice of Cameras in Side-Scrollers](https://docs.google.com/document/d/1iNSQIyNpVGHeak6isbP6AHdHD50gs8MNXF1GCf08efg/pub)
   * 2D Scroll 攝影機統整
