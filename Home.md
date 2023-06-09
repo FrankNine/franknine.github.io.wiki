@@ -12,6 +12,7 @@
   * [Programming](Programming)
   * [Graphics](Graphics)
   * [Game Development](Game-Development)
+    * [Devlog](Devlog)
     * [Blocktober](Blocktober)
     * [Motion Capture](Motion-Capture)
   * [Animation](Animation)
