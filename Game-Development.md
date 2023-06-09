@@ -1,47 +1,10 @@
 # 電子報
 * [Yucchiy's Note](https://blog.yucchiy.com/)
 
+
 # 課程
 * [GAMES-Webinar](https://space.bilibili.com/512313464/channel/series)
   * [计算机图形学与混合现实在线平台](https://games-cn.org/)
-
-# 開發日誌 Devlog
-* Lucas Pope
-  * [Topic: Return of the Obra Dinn [Releasing Oct 18]](https://forums.tigsource.com/index.php?topic=40832)
-  * [Topic: Papers, Please [Available 8/8]](https://forums.tigsource.com/index.php?topic=29750)
-  * [Mars After Midnight](https://dukope.itch.io/mars-after-midnight/devlog/506740/sound-design)
-* [Topic: Leilani's Island](https://forums.tigsource.com/index.php?topic=46289.0)
-  * 神級 2D Platformer Devlog
-* Sebastian Lague's Tiny Geography Game
-  * [I Tried Creating a Game Using Real-World Geographic Data](https://youtu.be/sLqXFF8mlEU)
-  * [Trying to Improve My Geography Game with More Real-World Data](https://youtu.be/UXD97l7ZT0w)
-  * [Polishing and Releasing My Tiny Geography Game](https://youtu.be/pNp4ug5F6To)
-* Xbox
-  * [Xbox Pioneers: Creativity & Innovation — Past, Present & Future](https://youtu.be/tadtqchbbh0)
-  * [Power On: The Story of Xbox](https://www.youtube.com/watch?v=AJYsA1jXf60&list=PL0il2l-B_WwadxfTkK3-NLoYNcQEHdBGO)
-    * 有中文字幕
-* Riot
-  * [The Legends of Runeterra CI/CD Pipeline](https://technology.riotgames.com/news/legends-runeterra-cicd-pipeline)
-* [God of War | Raising Kratos | "Making Of" Documentary](https://youtu.be/ra_R-K_IoUc)
-  * [PS4『God of War』戰神再起紀錄片(繁體中文字幕版)](https://youtu.be/SxgIFnD3b6w)
-  * 到 Ascension 市調顯示人們已經厭煩了打打殺殺的 Kratos
-  * 被取消的《Internal-7》畫面與介紹
-* t3ssel8r
-  * [Designing a Better Aim Assist for 2D Games](https://youtu.be/yGci-Lb87zs)
-* aarthificial
-  * [Pixel Art Animation. Reinvented - Astortion Devlog #26](https://youtu.be/HsOKwUwL1bE)
-* [Blizzcon 開發影像](https://www.youtube.com/c/progammer/playlists)
-* [Moon Game Studios](https://www.youtube.com/user/MoonGameStudios/videos)
-* [What it Takes to Make a Game by Yourself](https://dillonshook.com/what-it-takes-to-make-a-game-by-yourself/)
-* [「ライブアライブ」28年前の作品をHD-2Dで蘇らせる挑戦【UNREAL FEST WEST ’22】](https://www.docswell.com/s/EpicGamesJapan/Z32GJ5-UE_UFE22W_SQEX_Historia)
-* [对话《失落迷城：群星的诅咒》制作人：在游戏中复刻快乐](http://www.chuapp.com/article/289064.html)
-* [Atlantic 41](https://stephanrewind.itch.io/atlantic-41/devlog)
-* [How we make a game called Hidden Folks](https://imgur.com/gallery/2l6af)
-* [happy cake day, 5 years of gamedev will kill you](https://imgur.com/gallery/bGLAQ)
-* [How I designed Fruit Ninja](https://www.youtube.com/watch?v=St5v2uI-Nis)
-
-# Blocktober
-* [Blocktober](Blocktober)
 
 
 # 遊戲設計
@@ -75,6 +38,7 @@
   * 機器也是執行 Python Script
 * ['Final Fantasy VII' Remake: Automating Quality Assurance and the Tools for the Future](https://youtu.be/L2bJ4E_4zN8)
 
+
 # 音效
 * ['Unpacking': The Fun Behind the Foley](https://youtu.be/mA4nZQA2wrs)
   * REAPER 音效切分、Wwise 匯入
@@ -84,10 +48,12 @@
   * Celeste FMOD 專案檔可供下載
   * [Celeste FMOD Commentary](https://www.twitch.tv/videos/248998904)
 
+
 # UI
 * Re:Dive 制作事例 ～UIを高速かつ高品質に作るためのプロトタイプ開発のススメ！
   * https://tech.cygames.co.jp/archives/3141/
   * https://jp.gamesindustry.biz/article/1808/18082801/
+
 
 # Pipeline
 * [大規模ゲーム開発における build 高速化と安定化](https://www.slideshare.net/dena_tech/build-87960933)
@@ -104,16 +70,20 @@
     * https://github.com/grpc/grpc/issues/22485#issuecomment-933666885
   * [モバイルゲームを支えるリソース管理基盤のつくりかた](https://speakerdeck.com/dena_tech/techcon2021-10)
 
+
 # Marketing
 * [The Golden Rule of Game Promotion: No One Cares About Your Game](https://www.youtube.com/watch?v=-341jEXj-iI)
 * [如何讓日本一線媒體報導你的遊戲？](https://medium.com/@sigono/%E5%A6%82%E4%BD%95%E8%AE%93%E6%97%A5%E6%9C%AC%E4%B8%80%E7%B7%9A%E5%AA%92%E9%AB%94%E5%A0%B1%E5%B0%8E%E4%BD%A0%E7%9A%84%E9%81%8A%E6%88%B2-b01f213d3954)
 
+
 # Burnout
 * [Occupational Burnout in Games: Causes, Impact, and Solutions](https://gdcvault.com/play/1029254/Occupational-Burnout-in-Games-Causes)
+
 
 # 引擎
 * [CUSTOM GAME ENGINES: A Small Study](https://gist.github.com/raysan5/909dc6cf33ed40223eb0dfe625c0de74)
 * [Tyler Glaiel - Open Source libraries I use in my game engine and really like a lot](https://twitter.com/TylerGlaiel/status/1642625030940131328)
+
 
 # Roundtable
 * [【珍贵录音】上海游戏圈老板们密谋如何教大伟哥做人](https://www.bilibili.com/video/BV1sP4y1F7xa)
@@ -132,9 +102,6 @@
   * 騰訊也怕在手機上被傳統廠降維打擊
 * [手打·米哈游员工手册](https://www.bilibili.com/read/readlist/rl572345)
 
-# Meme
-## Full Motion Video
-* [Demolition Man (3DO - 1994) Sylvester Stallone](https://twitter.com/GameAnim/status/1640322272446541825)
-* [Mortal Kombat](https://twitter.com/noobde/status/1521897781073432576)
+
 ## War story
 * [Bioshock Infinite 麵包小孩](https://twitter.com/direGoldfish/status/1490719398138630149)
