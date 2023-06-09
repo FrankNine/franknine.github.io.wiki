@@ -1,4 +1,5 @@
 * [Demolition Man (3DO - 1994) Sylvester Stallone](https://twitter.com/GameAnim/status/1640322272446541825)
+* [Aladdin (1993) for Genesis/MegaDrive](https://twitter.com/GameAnim/status/1665446237733113857)
 
 ## Mortal Kombat
 * https://twitter.com/noobde/status/1521897781073432576
