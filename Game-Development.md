@@ -21,11 +21,14 @@
   * GDC 演講：https://www.youtube.com/watch?v=pdvCO97jOQk
   * IGDSHARE 翻譯：https://igdshare.org/content/gdc2015-2d-scrolling-itay-keren
   * https://www.gamedeveloper.com/design/scroll-back-the-theory-and-practice-of-cameras-in-side-scrollers
-* 2D Platformer 動作容錯
-  * [Celeste 動作容錯系統](https://twitter.com/MaddyThorson/status/1238338574220546049)
-    * Medium 版本：[Celeste & Forgiveness](https://maddythorson.medium.com/celeste-forgiveness-31e4a40399f1)
-    * Source Code：https://github.com/NoelFB/Celeste/tree/master/Source/Player
-  * [Rusted Moss 動作容錯系統](https://twitter.com/RustedMoss/status/1643637361828397056)
+* Assist
+  * 2D Platformer 動作容錯
+    * [Celeste 動作容錯系統](https://twitter.com/MaddyThorson/status/1238338574220546049)
+      * Medium 版本：[Celeste & Forgiveness](https://maddythorson.medium.com/celeste-forgiveness-31e4a40399f1)
+      * Source Code：https://github.com/NoelFB/Celeste/tree/master/Source/Player
+    * [Rusted Moss 動作容錯系統](https://twitter.com/RustedMoss/status/1643637361828397056)
+  * 3D
+    * [God of War Ragnarök Dodge](https://twitter.com/Strong_Badam/status/1646977395130523650)
 
 
 # QA 測試
