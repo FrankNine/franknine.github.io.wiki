@@ -16,6 +16,8 @@
 ### 格鬥遊戲設計
 * [Core-A Gaming](https://www.youtube.com/c/CoreAGaming/)
 * [完全理解Frame/幀數概念](https://www.youtube.com/watch?v=UnCXPu9mRyU)
+  * [完全不理解Frame? 遊戲嘛玩就對了!! 懂Frame的價值是?](https://www.youtube.com/watch?v=z_7EpvVZsnA)
+  * [格擋小知識 知道之後...就更能體會別人多強了](https://www.youtube.com/watch?v=F_6LmJZGlgY)
 ## 機制探討
 * [Scroll Back: The Theory and Practice of Cameras in Side-Scrollers](https://docs.google.com/document/d/1iNSQIyNpVGHeak6isbP6AHdHD50gs8MNXF1GCf08efg/pub)
   * 2D Scroll 攝影機統整
