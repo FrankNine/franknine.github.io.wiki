@@ -15,6 +15,7 @@
     * [Devlog](Devlog)
     * [Blocktober](Blocktober)
     * [Motion Capture](Motion-Capture)
+    * [Pixel Art](Pixel-Art)
   * [Animation](Animation)
   * [Network](Network)
   * [Optimization](Optimization)
