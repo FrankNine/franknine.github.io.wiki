@@ -218,6 +218,9 @@
   * 但是可以寫特製的 Monad Transformer 拆開內層，外層能繼續 Generically Compose
   * 推友回覆: https://twitter.com/viktor_lin/status/1548248515838877696
 
+# Effect
+* [A Series of Unfortunate Effects](https://youtu.be/y5jZnMImbMY)
+
 # 測試
 * [Automated testing for Call of Duty](https://www.youtube.com/watch?v=6OVFbLnIFR4)
   * Per-commit build 約 30 分，會平行建置，真的塞車會 skip
