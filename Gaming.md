@@ -11,6 +11,11 @@
   * 遊戲產品歷史故事
 * [Ars Technica - War Stories](https://www.youtube.com/watch?v=VnM93LeCrL8&list=PLKBPwuu3eCYkScmqpD9xE7UZsszweVO0n)
   * 訪問做遊戲的人當年遇到什麼難題
+  * [How One Gameplay Decision Changed Diablo Forever | War Stories | Ars Technica](https://youtu.be/huPF3Gid7DE)
+    * Diablo 即時制是暴雪基於魔獸爭霸的成功建議北暴雪的，David Brevik 還抗拒了很久
+    * Diablo 來自加州地名
+  * [How The NES Conquered A Skeptical America In 1985 | War Stories | Ars Technica](https://youtu.be/Sn5v09L_uDg)
+    * 任天堂北美在推 NES 時其實非常不順利
 * [Moon Channel](https://www.youtube.com/@moon-channel)
   * 哲學、日本東亞歷史與遊戲的關係
 * [DoshDoshington](https://www.youtube.com/@DoshDoshington)
@@ -24,6 +29,12 @@
 * [Ahoy](https://www.youtube.com/@XboxAhoy)
   * 遊戲歷史
 * [Nick Robinson](https://www.youtube.com/@babylonian)
+  * [The best game Ubisoft won't let you play](https://youtu.be/RTkxzQDo0ng)
+    * [Driver San Francisco](https://www.ubisoft.com/en-gb/game/driver-san-francisco)
+    * 附身到任意車輛能力
+    * 第二人稱關卡
+  * [The Xbox's forgotten masterpiece](https://youtu.be/_BDClzHu-ho)
+    * [Phantom Dust | Xbox](https://www.xbox.com/zh-TW/games/store/phantom-dust/9pcdnbhr11mr)
 * [Internet Historian](https://www.youtube.com/@InternetHistorian)
 * [Let's Game It Out](https://www.youtube.com/@LetsGameItOut)
   * 超努力玩壞遊戲的頻道
@@ -91,18 +102,10 @@
   * 因為有學生粉絲問說是不是「最終幻想」的意思，坂口不戳破導致這個版本流傳
 
 # 遊戲
-* [The best game Ubisoft won't let you play](https://youtu.be/RTkxzQDo0ng)
-  * [Driver San Francisco](https://www.ubisoft.com/en-gb/game/driver-san-francisco)
-  * 附身到任意車輛能力
-  * 第二人稱關卡
-* [GeoGuessr by havrd in 31:31 - Summer Games Done Quick 2021 Online](https://youtu.be/fxBcdmExUyc)
-  * 以街景猜地圖位置，他半小時五個高難度地點滿分過關
-* [Very Trick a Pro GeoGuessr Player Uses to Win (ft. RAINBOLT)](https://youtu.be/QxnohEuGReE)
-* [How One Gameplay Decision Changed Diablo Forever | War Stories | Ars Technica](https://youtu.be/huPF3Gid7DE)
-  * Diablo 即時制是暴雪基於魔獸爭霸的成功建議北暴雪的，David Brevik 還抗拒了很久
-  * Diablo 來自加州地名
-* [How The NES Conquered A Skeptical America In 1985 | War Stories | Ars Technica](https://youtu.be/Sn5v09L_uDg)
-  * 任天堂北美在推 NES 時其實非常不順利
+* GeoGuessr 
+  * [GeoGuessr by havrd in 31:31 - Summer Games Done Quick 2021 Online](https://youtu.be/fxBcdmExUyc)
+    * 以街景猜地圖位置，他半小時五個高難度地點滿分過關
+  * [Very Trick a Pro GeoGuessr Player Uses to Win (ft. RAINBOLT)](https://youtu.be/QxnohEuGReE)
 * [Why video game doors are so hard to get right](https://youtu.be/AYEWsLdLmcc)
 * [Samus Aran Origins: Metroid's Influences Beyond Alien | Hardboiled History](https://youtu.be/dGwWpbHLcXU)
   * Metroid 跟 Zelda 可能也都是借鑑自其他更老的作品非原創
@@ -110,8 +113,6 @@
 * [Cruelty Squad: A Guided Tour](https://youtu.be/cI7LUbKZtfM)
   * Cruelty Squad 可能是暗指資本主義，與妄想成為神的科技 CEO 們
 * [你熟悉的彈珠台遊戲其實只是閹割版的! 真正的完整版另有其人!](https://youtu.be/Rb5RA58lPco)
-* [The Xbox's forgotten masterpiece](https://youtu.be/_BDClzHu-ho)
-  * [Phantom Dust | Xbox](https://www.xbox.com/zh-TW/games/store/phantom-dust/9pcdnbhr11mr)
 * [Game Engines, False Claims, And A GMTK Response](https://youtu.be/mRXv7Gdt67A)
 * [How Flappy Bird Ruined Its Creators Life](https://youtu.be/jD3VJ5oesEY)
 * [DOS Game: Gender Wars](https://youtu.be/Bd5m6Dwj-e4)
