@@ -30,6 +30,33 @@
 * [如何看待国产游戏《原神》PC端技术性测试被众多网友的嘲讽与批评？](https://www.zhihu.com/question/421354518/answer/1489367440)
   > 请你们认清形势，放弃幻想：“国产单机环境”早就没了，现在只剩下手游厂和小作坊了。这些厂里，想抄的抄不来，能抄的不愿抄。确实有黑神话这样逆势而为的，但他家也是小作坊啊。有些人老想着等待一个英雄，驾着七彩祥云，带他一步登天。可是你们考虑过英雄他的感受么，他容易么，你们一起喝彩，黑神话就不缺钱不缺人了？就不被反向挖墙脚了？热度一过，英雄也得吃饭啊。这时候有人投几个亿，做出一款单机元素满满的游戏，大世界啊，你们到国产游戏里找找，有过吗？这难道不是进步？往死里喷，合适么？
 
+# 遊戲
+* [The best game Ubisoft won't let you play](https://youtu.be/RTkxzQDo0ng)
+  * [Driver San Francisco](https://www.ubisoft.com/en-gb/game/driver-san-francisco)
+  * 附身到任意車輛能力
+  * 第二人稱關卡
+* [GeoGuessr by havrd in 31:31 - Summer Games Done Quick 2021 Online](https://youtu.be/fxBcdmExUyc)
+  * 以街景猜地圖位置，他半小時五個高難度地點滿分過關
+* [Very Trick a Pro GeoGuessr Player Uses to Win (ft. RAINBOLT)](https://youtu.be/QxnohEuGReE)
+* [How One Gameplay Decision Changed Diablo Forever | War Stories | Ars Technica](https://youtu.be/huPF3Gid7DE)
+  * Diablo 即時制是暴雪基於魔獸爭霸的成功建議北暴雪的，David Brevik 還抗拒了很久
+  * Diablo 來自加州地名
+* [How The NES Conquered A Skeptical America In 1985 | War Stories | Ars Technica](https://youtu.be/Sn5v09L_uDg)
+  * 任天堂北美在推 NES 時其實非常不順利
+* [Why video game doors are so hard to get right](https://youtu.be/AYEWsLdLmcc)
+* [Samus Aran Origins: Metroid's Influences Beyond Alien | Hardboiled History](https://youtu.be/dGwWpbHLcXU)
+  * Metroid 跟 Zelda 可能也都是借鑑自其他更老的作品非原創
+* [Keanu Reeves and Carrie-Anne Moss on making The Matrix Awakens with Epic Games](https://youtu.be/0OK80eljWrs)
+* [Cruelty Squad: A Guided Tour](https://youtu.be/cI7LUbKZtfM)
+  * Cruelty Squad 可能是暗指資本主義，與妄想成為神的科技 CEO 們
+* [你熟悉的彈珠台遊戲其實只是閹割版的! 真正的完整版另有其人!](https://youtu.be/Rb5RA58lPco)
+* [The Xbox's forgotten masterpiece](https://youtu.be/_BDClzHu-ho)
+  * [Phantom Dust | Xbox](https://www.xbox.com/zh-TW/games/store/phantom-dust/9pcdnbhr11mr)
+* [Game Engines, False Claims, And A GMTK Response](https://youtu.be/mRXv7Gdt67A)
+* [How Flappy Bird Ruined Its Creators Life](https://youtu.be/jD3VJ5oesEY)
+* [DOS Game: Gender Wars](https://youtu.be/Bd5m6Dwj-e4)
+* [Star Command Revolution](https://youtu.be/BPBttfLpER4)
+
 # 音樂
 * [LittleVMills](https://www.youtube.com/c/LittleVMills)
 * [Smooth McGroove](https://www.youtube.com/user/SmoothMcGroove)
