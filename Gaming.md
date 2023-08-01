@@ -43,3 +43,4 @@
   * [The Video Games of 2012](https://youtu.be/vjiHydlmL24)
   * [The Video Games of 2013](https://youtu.be/MEkjrUo0RO4)
 * [New Blood 2022](https://youtu.be/VkIavrCy4bo)
+* [Highlight Reel](https://www.youtube.com/c/highlightreel)
