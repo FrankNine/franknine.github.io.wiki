@@ -1,12 +1,69 @@
 # 遊戲評論
 * [MandaloreGaming](https://www.youtube.com/c/MandaloreGaming)
+  * 小眾遊戲、老遊戲、詭異遊戲分析介紹
 * [SsethTzeentach](https://www.youtube.com/c/SsethTzeentach)
+  * 正常遊戲精神障礙玩法、政治不正確、非洲軍閥(?
 * [videogamedunkey](https://www.youtube.com/user/videogamedunkey)
-* [DidYouKnowGaming?](https://www.youtube.com/user/DYKGaming/)
+  * 遊戲搞笑影片、年度遊戲評論、發行商
+* [Double Fine Prod](https://www.youtube.com/@DoubleFineProd)
+  * Double Fine Adventure、Double Fine PsychOdyssey 遊戲製作過程全紀錄片、內部 Game Jam 紀錄片、Dev Plays 跟開發者一起玩遊戲順便講古
+* [Gaming Historian](https://www.youtube.com/@GamingHistorian)
+  * 遊戲產品歷史故事
+* [Ars Technica - War Stories](https://www.youtube.com/watch?v=VnM93LeCrL8&list=PLKBPwuu3eCYkScmqpD9xE7UZsszweVO0n)
+  * 訪問做遊戲的人當年遇到什麼難題
+* [Moon Channel](https://www.youtube.com/@moon-channel)
+  * 哲學、日本東亞歷史與遊戲的關係
+* [DoshDoshington](https://www.youtube.com/@DoshDoshington)
+  * 超級自虐的 Factorio 玩家
+* [Core-A Gaming](https://www.youtube.com/@CoreAGaming)
+  * 格鬥遊戲分析訪問
+* [People Make Games](https://www.youtube.com/@PeopleMakeGames)
+* [Noclip](https://www.youtube.com/c/NoclipVideo)
+* [Iron Pineapple](https://www.youtube.com/@IronPineapple)
+  * 鐵鳳梨，以前是魂類搞笑，現在主打在 Steam 找類魂遊戲亂試
+* [Ahoy](https://www.youtube.com/@XboxAhoy)
+  * 遊戲歷史
+* [Nick Robinson](https://www.youtube.com/@babylonian)
+* [Internet Historian](https://www.youtube.com/@InternetHistorian)
+* [Let's Game It Out](https://www.youtube.com/@LetsGameItOut)
+  * 超努力玩壞遊戲的頻道
+* [Warlockracy](https://www.youtube.com/@Warlockracy)
+  * 美式 RPG 附 Comment Longplay
+* [Summoning Salt](https://www.youtube.com/@SummoningSalt)
+  * Speedrunning 歷史
+* [AngeTheGreat](https://www.youtube.com/@angethegreat)
+  * 汽車引擎數位模擬
+* [Coding Secrets](https://www.youtube.com/@CodingSecrets)
+  * Traveller's Tale創辦人Jon Burton的頻道，早期解析自己做過的遊戲程式，後來也會解析其他名作遊戲（都以Mega Drive遊戲為主）
+* [Displaced Gamers](https://www.youtube.com/@DisplacedGamers/videos)
+  * 解析經典遊戲背後程式做法的頻道
+* [DidYouKnowGaming?](https://www.youtube.com/user/DYKGaming)
+* [Modern Vintage Gamer](https://www.youtube.com/@ModernVintageGamer)
+  * 稀有遊戲硬體介紹
+* [GamerZakh](https://www.youtube.com/@GamerZakh)
+  * Impressions Games 類策略遊戲玩家
+* [Lowspecgamer](https://www.youtube.com/playlist?list=PLp-6MMWURCz3FMshMrq60zuAXbpP7zk6n)
+  * 挑戰能把畫質弄到多爛的頻道
+* [Devs React to Speedruns](https://www.youtube.com/playlist?list=PLraFbwCoisJA6eO7VSWtUqLaIFBQq4PCv)
+  * 給開發者觀賞 Speedrun 問他們感想的系列
 * [森纳映画](https://www.youtube.com/c/SONAR%E6%A3%AE%E7%BA%B3%E6%98%A0%E7%94%BB)
+  * 遊戲評論、軍武
 * [芒果冰OL](https://www.youtube.com/channel/UCIUYqpXe7yok4x3VkK67B3Q)
+  * 主要是看中國的遊戲歷史跟財報分析，中國以外有時會不太對
+* [用遊戲帶來歡樂的極空](https://www.youtube.com/@Jiko000)
+  * 老遊戲數值測試
 * [老孫聊遊戲](https://www.youtube.com/c/%E8%80%81%E5%AD%99%E8%81%8A%E6%B8%B8%E6%88%8F)
 * [壞孩子的角落](https://www.youtube.com/channel/UCFdbPAH4OcF4xgQ2nN6sfqg)
+* [Josh Strife Hayes](https://www.youtube.com/@JoshStrifeHayes)
+* [Giant Grant Games](https://www.youtube.com/@GiantGrantGames)
+* [Writing On Games](https://www.youtube.com/@WritingOnGames)
+* [New Frame Plus](https://www.youtube.com/@NewFramePlus)
+* [That Guy Glen](https://www.youtube.com/@ThatGuyGlen)
+* [8-bit Music Theory](https://www.youtube.com/@8bitMusicTheory)
+* [AI and Games](https://www.youtube.com/@AIandGames)
+* [Alex Moukala Music](https://www.youtube.com/@AlexMoukalaMusic)
+* [3kliksphilip](https://www.youtube.com/@3kliksphilip)
+* [gmanlives](https://www.youtube.com/@Gggmanlives/)
 
 # Twitter 帳號
 * [Can You Pet the Dog?](https://twitter.com/canyoupetthedog)
