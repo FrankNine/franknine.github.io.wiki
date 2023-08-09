@@ -35,6 +35,8 @@
 
 
 # QA 測試
+* [Automated Testing and Profiling for Call of Duty](https://www.youtube.com/watch?v=8d0wzyiikXM)
+  * Compass build server
 * [Game Automated Testing Resource Hub](https://trello.com/b/nGE5yqZk/game-automated-testing-resource-hub)
 * [Automated Testing of Gameplay Features in 'Sea of Thieves'](https://youtu.be/X673tOi8pU8)
   * 以 Unreal Actor 為單位的測試
