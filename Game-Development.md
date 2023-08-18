@@ -32,6 +32,9 @@
     * [Rusted Moss 動作容錯系統](https://twitter.com/RustedMoss/status/1643637361828397056)
   * 3D
     * [God of War Ragnarök Dodge](https://twitter.com/Strong_Badam/status/1646977395130523650)
+* Camera
+  * https://twitter.com/walaber/status/1687876174125699072  
+    Tony Hawk's Pro Skater 1 + 2 在玩家起跳的瞬間會關掉正常光源的影子，改打一個比較方便判斷落點的影子。
 
 
 # QA 測試
