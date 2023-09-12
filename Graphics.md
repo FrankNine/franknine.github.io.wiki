@@ -35,6 +35,7 @@
 * [Don’t Store That in a Float](https://randomascii.wordpress.com/2012/02/13/dont-store-that-in-a-float/)
 * [IEEE-754 Floating Point Converter](https://www.h-schmidt.net/FloatConverter/IEEE754.html)
 * [The gaps between floats](https://twitter.com/b0rk/status/1645846633240842245)
+* [Onboarding floating-point](https://www.altdevarts.com/p/onboarding-floating-point)
 * [浮點數一直兩倍到出現一分錢的誤差](https://twitter.com/DJSnM/status/1684289075682115585)
 
 # Shader
