@@ -73,6 +73,20 @@
 * [兼任でもコンバートから通しプレイまで自動化。Jenkinsを中心に構築した『Xenoblade3（ゼノブレイド3）』の自動化の取り組み](https://gamemakers.jp/article/2023_02_08_27985/)
 * Remi Quenin
   * [The Asset Build System of 'Far Cry 5'](https://www.gdcvault.com/play/1025264/The-Asset-Build-System-of)
+    * Engine(Runtime) as Service
+      * Engine(Backend) Expose API 跟 Tool(Frontend) RPC
+      * C++ Engine RPC C# Tool
+      * Engine only use binary fromat from Build System
+    * Independent Modular Tools
+    * Asset Build System
+    * Build System
+      * 將 Source asset 轉化為 Runtime 最佳化 Asset
+        Binary，沒有多餘資訊
+      * Fast load, platform specific
+        Best possible result for Runtime 
+      * Build：Set of build Actions
+        Has dependnecy, produce output
+        Graph of build action，Dependency 要先完成
   * [Fast Iteration for Far Cry 4 - Optimizing Key Parts of the Dunia Pipeline](https://www.youtube.com/watch?v=AhmlFG1u1wE)
     * Compilation Time
       * FASTBuild
