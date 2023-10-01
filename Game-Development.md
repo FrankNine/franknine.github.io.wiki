@@ -110,6 +110,9 @@
             * Hash
             * 製造 Manifest
             * 比對 Manifest，Relink Package
+            * Package 越小 Cache 歷史可以越大
+        * Stream package part in demand
+          * Virtualize File System
     * Local Change
 * 大竹 悠人
   * [Unity 2018-2019を見据えたDeNAのUnity開発のこれから](https://www.slideshare.net/dena_tech/unity-20182019denaunity-dena-techcon-2019)
