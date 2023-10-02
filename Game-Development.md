@@ -80,13 +80,34 @@
     * Independent Modular Tools
     * Asset Build System
     * Build System
-      * 將 Source asset 轉化為 Runtime 最佳化 Asset
+      * 將 Source asset 轉化為 Runtime 最佳化 Asset  
         Binary，沒有多餘資訊
-      * Fast load, platform specific
+      * Fast load, platform specific  
         Best possible result for Runtime 
-      * Build：Set of build Actions
-        Has dependnecy, produce output
+      * Build：Set of build Actions  
+        Has dependnecy, produce output  
         Graph of build action，Dependency 要先完成
+      * Dependency
+        * Parallelization
+        * Incrementity
+      * Dependency Family
+        * Compile dependency
+          * Static
+          * Dynamic 需要 Discover
+        * Runtime dependency
+          * Discover on Build, only required to run
+          * Asset Ref
+    * Builder 是獨立 Process
+      * Run non-thread safe code
+      * Run not-trusted code
+    * Input (Cache Key)
+      * Node (file) name
+      * Version of processor
+      * Settings of processor
+      * CRC of source file content
+    * Output
+      * Package
+      * Runtime dependency list
   * [Fast Iteration for Far Cry 4 - Optimizing Key Parts of the Dunia Pipeline](https://www.youtube.com/watch?v=AhmlFG1u1wE)
     * Compilation Time
       * FASTBuild
