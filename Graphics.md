@@ -133,6 +133,7 @@
   * 三角形填充法
     * 非平行：[Line Sweeping](https://github.com/ssloy/tinyrenderer/wiki/Lesson-2:-Triangle-rasterization-and-back-face-culling#old-school-method-line-sweeping)
     * 平行：[Barycentric Coordinate](https://github.com/ssloy/tinyrenderer/wiki/Lesson-2:-Triangle-rasterization-and-back-face-culling#the-method-i-adopt-for-my-code)
+* [Visualization showing how MSAA works, created using Unity ECS.](https://twitter.com/_kzr/status/1708501309245235534)
 ## Ray Tracer
 * [Ray Tracing in One Weekend](https://raytracing.github.io/books/RayTracingInOneWeekend.html)
   * https://github.com/RayTracing/raytracing.github.io/
