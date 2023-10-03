@@ -66,9 +66,12 @@
   * https://www.youtube.com/watch?v=F1RoUTl3gis
 * Days Gone
   * https://twitter.com/JakeRocket/status/1187546846115192832
-* Jedi Fallen Order
+* Jedi: Fallen Order
   * https://twitter.com/TheSwoit/status/1328035127725748230
   * https://twitter.com/jeffmagers/status/1328062446318219265
+* Jedi: Survivor
+  * https://twitter.com/LD_Sandersen/status/1708876580422828353
+  * https://twitter.com/NoGoodMonkey/status/1708893338546614455
 * Ratchet And Clank: Rift Apart
   * https://twitter.com/Zerocool1000/status/1454754830581264391
 * Enslaved - Odyssey to the West
