@@ -81,6 +81,10 @@
 * Call of Duty: Modern Warfare
   * https://twitter.com/JrBakerChee/status/1179195931448635392
   * https://twitter.com/JrBakerChee/status/1182384066881916928
+* Sniper Elite
+  * https://twitter.com/matt_cane_/status/1709135890826608648
+* Pscyhonauts 2
+  * https://twitter.com/asifsiddiky/status/1709027587173822543
 * Halo
   * https://twitter.com/bacon_sanwich/status/1181242193056600068
   * https://twitter.com/kolbepayne/status/1568821707741478914
