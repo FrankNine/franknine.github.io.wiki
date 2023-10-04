@@ -61,6 +61,8 @@
   * https://twitter.com/JosueNBenavidez/status/1053058288546471936
   * https://twitter.com/shanemccloskey_/status/1053380872034934784
   * https://twitter.com/shanemccloskey_/status/1052663133469200384
+* Cyberpunk 2077: Phantom Liberty
+  * https://twitter.com/MaxPears/status/1709481634569879642
 * Control
   * https://twitter.com/bacon_sanwich/status/1572329874915721219
   * https://www.youtube.com/watch?v=F1RoUTl3gis
