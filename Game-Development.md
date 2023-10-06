@@ -110,7 +110,7 @@
       * Runtime dependency list
   * [Fast Iteration for Far Cry 4 - Optimizing Key Parts of the Dunia Pipeline](https://www.youtube.com/watch?v=AhmlFG1u1wE)
     * Compilation Time
-      * FASTBuild
+      * [FASTBuild](https://www.fastbuild.org/docs/home.html)
         * Parallelization
           * 只有 Linked library 對接有 Dependency
           * 避免太多 Process (超過 CPU Core) 相互 Trashing context
