@@ -124,6 +124,9 @@
 * [NITW](https://twitter.com/desplesda/status/752320174691233792)
 * [Elringus / SpriteDicing](https://github.com/Elringus/SpriteDicing)
 
+# Smearing
+* [how Overwatch broke everything to animate its characters](https://www.youtube.com/watch?v=CQ0YSQFDLLw)
+
 # Optimization
 * [Branching on a GPU](https://medium.com/@jasonbooth_86226/branching-on-a-gpu-18bfc83694f2)
 
