@@ -39,6 +39,10 @@
 * [What Every Programmer Should Know About Floating-Point Arithmetic](https://floating-point-gui.de/)
 * [浮點數一直兩倍到出現一分錢的誤差](https://twitter.com/DJSnM/status/1684289075682115585)
 
+# Z-Buffer
+* [Depth Precision Visualized](https://developer.nvidia.com/content/depth-precision-visualized)
+* [Learning to Love your Z-buffer.](https://www.sjbaker.org/steve/omniv/love_your_z_buffer.html)
+
 # Shader
 * [The Book of Shaders](https://thebookofshaders.com/)
 * [The Illusion of Motion: Making Magic with Textures in the Vertex Shader](https://youtu.be/EUTE1SoOGrk)
