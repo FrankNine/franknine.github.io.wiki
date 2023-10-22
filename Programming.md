@@ -159,6 +159,7 @@
 # 名人對談（戰）
 * [Is TDD Dead? - DHH vs Kent Beck - TDD or not](https://martinfowler.com/articles/is-tdd-dead/)
 * ["Clean" Code, Horrible Performance - Casey Muratori vs Uncle Bob - Is clean code bad](https://github.com/cmuratori/misc/blob/main/cleancodeqa.md)
+* [Uncle Bob vs Casey](https://github.com/unclebob/cmuratori-discussion/tree/main)
 
 # 語言
 * [On rebooting: the unreasonable effectiveness of turning computers off and on again](https://keunwoo.com/notes/rebooting/)
@@ -223,6 +224,7 @@
 * [Monad for Free](https://skillsmatter.com/skillscasts/4430-monads-for-free#video)
 * [如何评价Freer Monads, More Extensible Effects？](https://www.zhihu.com/question/277815383/answer/396229187)
 * [What are freer monads?](https://stackoverflow.com/questions/57758951/what-are-freer-monads)
+* [Play with free monad](https://javran.github.io/posts/2014-03-03-play-with-free-monad.html)
 
 # Effect
 * [A Series of Unfortunate Effects](https://youtu.be/y5jZnMImbMY)
