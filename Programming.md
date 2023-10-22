@@ -218,6 +218,12 @@
   * 但是可以寫特製的 Monad Transformer 拆開內層，外層能繼續 Generically Compose
   * 推友回覆: https://twitter.com/viktor_lin/status/1548248515838877696
 
+# Free Monad
+* [如何理解 Free Monad？](https://www.zhihu.com/question/30642659)
+* [Monad for Free](https://skillsmatter.com/skillscasts/4430-monads-for-free#video)
+* [如何评价Freer Monads, More Extensible Effects？](https://www.zhihu.com/question/277815383/answer/396229187)
+* [What are freer monads?](https://stackoverflow.com/questions/57758951/what-are-freer-monads)
+
 # Effect
 * [A Series of Unfortunate Effects](https://youtu.be/y5jZnMImbMY)
 
