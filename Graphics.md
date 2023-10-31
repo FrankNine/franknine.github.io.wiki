@@ -77,6 +77,7 @@
 * [Geometric Algebra in 2D - Two Reflections is a Rotation](https://youtu.be/Hy2gbdbrJZ8)
 * [BiVector.net: Geometric Algebra Resources](https://bivector.net/)
 * [Practical Projective Geometric Algebra](https://terathon.com/gdc23_lengyel.pdf)
+* [Why can't you multiply vectors?](https://www.youtube.com/watch?v=htYh-Tq7ZBI)
 
 ## Quaternion
 * [Visualizing quaternions (4d numbers) with stereographic projection](https://youtu.be/d4EgbgTm0Bg)
