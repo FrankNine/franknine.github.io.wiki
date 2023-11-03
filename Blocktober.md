@@ -143,6 +143,7 @@
   * https://twitter.com/_Troglobytes_/status/1453686735976677384
 * COCOON
   * https://twitter.com/carlsengames/status/1720415777134711037
+  * https://www.gamedeveloper.com/design/mental-staircases-and-paradoxical-suitcases-crafting-the-world-hopping-puzzles-of-cocoon
 * Frozen Synapse
   * https://twitter.com/mode7games/status/1572328758576812032
 * Dreams
