@@ -61,6 +61,10 @@
 ## 線性代數
 * [Essence of linear algebra](https://www.youtube.com/watch?v=fNk_zzaMoSs&list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab)
 * [immersive linear algebra](http://immersivemath.com/ila/index.html)
+
+### Homogeneous Coordinate
+* [Projective geometry](https://www.youtube.com/watch?v=NYK0GBQVngs)
+* [M435 Ep 3 of 8 The Projective Plane RP2 Topology](https://www.youtube.com/watch?v=dBH-Id8VC3U)
 * [Introduction to Projective Geometry via Tic-Tac-Toe Grids](https://youtu.be/mTw3o8-xMIo)
   * Projective Transformation
   * Cross-ratio
