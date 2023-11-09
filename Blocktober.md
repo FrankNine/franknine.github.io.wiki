@@ -38,6 +38,9 @@
   * https://twitter.com/ozswald1/status/1050454017980026880
   * https://twitter.com/CheetoBandeeto/status/1053029778276540416
   * https://twitter.com/illermil/status/1050926665524637696
+  * [God of War – Midgard Mishaps](https://www.youtube.com/watch?v=H_gvG6fxnCo)
+* God of War Ragnarök
+  * [God of War Ragnarök - Midgard Mishaps 2](https://www.youtube.com/watch?v=RrNx3f0Lu-Y)
 * The Witness
   * https://twitter.com/Orsi_Spanyol/status/915264334917287937
 * DmC
