@@ -148,5 +148,7 @@
   * https://twitter.com/mode7games/status/1572328758576812032
 * Dreams
   * https://twitter.com/marcoshealey/status/1719813992984555613
+* Lords of the Fallen
+  * https://twitter.com/DarekZabrocki/status/1721972531354087707
 * 關卡創作
   * https://twitter.com/StefanStorhus/status/1453391045127933956
