@@ -59,8 +59,9 @@
   * Celeste FMOD 專案檔可供下載
   * [Celeste FMOD Commentary](https://www.twitch.tv/videos/248998904)
 
-
-# UI
+# 美術
+* ​[​美術名人堂](https://www.migemadesign.com/famousmen)
+## UI
 * Re:Dive 制作事例 ～UIを高速かつ高品質に作るためのプロトタイプ開発のススメ！
   * https://tech.cygames.co.jp/archives/3141/
   * https://jp.gamesindustry.biz/article/1808/18082801/
