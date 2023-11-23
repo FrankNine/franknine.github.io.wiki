@@ -61,6 +61,7 @@
 
 # 美術
 * ​[​美術名人堂](https://www.migemadesign.com/famousmen)
+* [Overwatch Character Creation Pipeline](https://www.youtube.com/watch?v=FRZtVXpAokc)
 ## UI
 * Re:Dive 制作事例 ～UIを高速かつ高品質に作るためのプロトタイプ開発のススメ！
   * https://tech.cygames.co.jp/archives/3141/
