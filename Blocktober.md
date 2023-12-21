@@ -155,5 +155,7 @@
   * https://twitter.com/marcoshealey/status/1719813992984555613
 * Lords of the Fallen
   * https://twitter.com/DarekZabrocki/status/1721972531354087707
+* Citrus Shore
+  * https://twitter.com/Cornf_Blue/status/1736070411194953758
 * 關卡創作
   * https://twitter.com/StefanStorhus/status/1453391045127933956
