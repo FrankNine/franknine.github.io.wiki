@@ -208,6 +208,7 @@
   * 是真的做贏還是只是熟悉中國市場與用戶的紅利？
   * 騰訊也怕在手機上被傳統廠降維打擊
 * [手打·米哈游员工手册](https://www.bilibili.com/read/readlist/rl572345)
+* [特写 | 米哈游十二年：少年创造奇迹](https://mp.weixin.qq.com/s/pVbDYotB3hijKMQV3NIrDg)
 
 
 ## War story
