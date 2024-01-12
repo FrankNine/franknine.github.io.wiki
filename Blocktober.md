@@ -153,6 +153,8 @@
   * https://twitter.com/mode7games/status/1572328758576812032
 * Dreams
   * https://twitter.com/marcoshealey/status/1719813992984555613
+* 原神
+  * https://www.youtube.com/watch?v=FSwWDP9aPzw
 * Lords of the Fallen
   * https://twitter.com/DarekZabrocki/status/1721972531354087707
 * Citrus Shore
