@@ -33,6 +33,7 @@
 * [How we make a game called Hidden Folks](https://imgur.com/gallery/2l6af)
 * [happy cake day, 5 years of gamedev will kill you](https://imgur.com/gallery/bGLAQ)
 * [How I designed Fruit Ninja](https://www.youtube.com/watch?v=St5v2uI-Nis)
+* [3日後に命運が決まる、パルワールドという偶然の物語](https://note.com/pocketpair/n/n54f674cccc40)
 * Hayaku https://twitter.com/Elk_sign/status/1614011906846789633
 * Hi-Fi RUSH
   * [『Hi-Fi RUSH』のリズムアクションはどうやって生まれたのか！？ | UNREAL FEST 2023 TOKYO](https://www.youtube.com/watch?v=seX058XBh-w)
