@@ -178,7 +178,8 @@
 * [Make and release lots of small games before making a big one](https://tylerglaiel.substack.com/p/make-and-release-lots-of-small-games)
 
 # Burnout
-* [Occupational Burnout in Games: Causes, Impact, and Solutions](https://gdcvault.com/play/1029254/Occupational-Burnout-in-Games-Causes)
+* [Occupational Burnout in Games: Causes, Impact, and Solutions](https://www.youtube.com/watch?v=xvAS6Req0q8)
+* [Occupational Burnout in Games 2024: Causes, Impact, and Solutions](https://gdcvault.com/play/1034252/Occupational-Burnout-in-Games-2024)
 
 
 # 引擎
