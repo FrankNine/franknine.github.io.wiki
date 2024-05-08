@@ -265,6 +265,7 @@
 * [What is functional programming](https://github.com/enricopolanski/functional-programming)
 * [John Carmack on Functional Programming in C++](http://www.sevangelatos.com/john-carmack-on/)
 * [Write code that is easy to delete, not easy to extend.](https://programmingisterrible.com/post/139222674273/write-code-that-is-easy-to-delete-not-easy-to)
+* [Higher Kinds in C# with language-ext](https://paullouth.com/higher-kinds-in-csharp-with-language-ext-part-8-monads-continued/)
 
 # 演算法
 * [Big O myths busted! (Time complexity is complicated)](https://www.youtube.com/watch?v=7VHG6Y2QmtM)
