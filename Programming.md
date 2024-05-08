@@ -262,6 +262,7 @@
 * [Legacy • Chad Fowler](https://youtu.be/YruzQgWdv48)
 
 # Functional
+* [What is functional programming](https://github.com/enricopolanski/functional-programming)
 * [John Carmack on Functional Programming in C++](http://www.sevangelatos.com/john-carmack-on/)
 * [Write code that is easy to delete, not easy to extend.](https://programmingisterrible.com/post/139222674273/write-code-that-is-easy-to-delete-not-easy-to)
 
