@@ -216,6 +216,9 @@
 # Optimization
 * [Practical Optimizations - Jason Booth](https://www.youtube.com/watch?v=NAVbI1HIzCE)
 
+# Fold
+* [Folds and Infinite Lists](https://argumatronic.com/posts/2016-09-17-infinite-folds.html)
+
 # Monad
 * [I would complement it with](https://news.ycombinator.com/item?id=28941127)
 * [Monad transformers down to earth by Gabriele Petronella](https://www.youtube.com/watch?v=jd5e71nFEZM)
@@ -223,7 +226,7 @@
   * 但是可以寫特製的 Monad Transformer 拆開內層，外層能繼續 Generically Compose
   * 推友回覆: https://twitter.com/viktor_lin/status/1548248515838877696
 
-# Free Monad
+## Free Monad
 * [如何理解 Free Monad？](https://www.zhihu.com/question/30642659)
 * [Monad for Free](https://skillsmatter.com/skillscasts/4430-monads-for-free#video)
 * [如何评价Freer Monads, More Extensible Effects？](https://www.zhihu.com/question/277815383/answer/396229187)
