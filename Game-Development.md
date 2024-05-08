@@ -10,8 +10,8 @@
 # 遊戲設計
 ## YouTube 頻道
 ### 通用設計
-* [Mental Checkpoint](https://www.youtube.com/c/MentalCheckpoint)
 * [Game Maker's Toolkit](https://www.youtube.com/c/MarkBrownGMT)
+* [Mental Checkpoint](https://www.youtube.com/c/MentalCheckpoint)
 * [Extra Credits](https://www.youtube.com/extracredits)
 ### 格鬥遊戲設計
 * [Core-A Gaming](https://www.youtube.com/c/CoreAGaming/)
@@ -191,6 +191,10 @@
 * [Fix Your Timestep!](https://gafferongames.com/post/fix_your_timestep/)
 * [How to make your game run at 60fps](https://medium.com/@tglaiel/how-to-make-your-game-run-at-60fps-24c61210fe75)
 * [Smash Ultimate Input Lag Analysis (Button2Pixel)](https://www.youtube.com/watch?v=FWqSODoookc)
+
+# Rust
+* [Leaving Rust gamedev after 3 years](https://loglog.games/blog/leaving-rust-gamedev/)
+* https://news.ycombinator.com/item?id=40172033
 
 
 # Roundtable
