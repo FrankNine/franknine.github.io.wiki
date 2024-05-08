@@ -261,6 +261,10 @@
   * > [Twitter](https://twitter.com/aaefiikmnnnr/status/1451920480139575299)：處理器跟記憶體的速度落差越來越大，已經是以前的 400 倍差距。當初覺得 Random Access Object 造成 Cache miss 是可接受的妥協，現在是無比的浪費。後面也拋出由語言做 AoS 變 SoA 的可能
 * [Legacy • Chad Fowler](https://youtu.be/YruzQgWdv48)
 
+# Functional
+* [John Carmack on Functional Programming in C++](http://www.sevangelatos.com/john-carmack-on/)
+* [Write code that is easy to delete, not easy to extend.](https://programmingisterrible.com/post/139222674273/write-code-that-is-easy-to-delete-not-easy-to)
+
 # 演算法
 * [Big O myths busted! (Time complexity is complicated)](https://www.youtube.com/watch?v=7VHG6Y2QmtM)
   * Time complexity != time
