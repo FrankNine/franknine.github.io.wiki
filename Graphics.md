@@ -57,6 +57,7 @@
 * [The Continuity of Splines](https://www.youtube.com/watch?v=jvPPXbo87ds)
   * 影片收益：https://twitter.com/FreyaHolmer/status/1625187065548750852
 * [Curves and Surfaces](https://ciechanow.ski/curves-and-surfaces/)
+* [sin approximation](https://twitter.com/sebaaltonen/status/1790822571937562744)
 
 ## 線性代數
 * [Essence of linear algebra](https://www.youtube.com/watch?v=fNk_zzaMoSs&list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab)
