@@ -51,6 +51,7 @@
 * [「龍が如く」も「スーパーモンキーボール」も自動化！](https://speakerdeck.com/segadevtech/long-garu-ku-mo-supamonkiboru-mozi-dong-hua-kuoriteienziniaringutimuniyorumarutigemuenzindui-ying-dejin-hua-sita-long-garu-kusutazio-notesutozi-dong-hua-huan-jing-nituite)
 * [AIがテスト工数約53%削減。モバイルゲームに適したUnityプラグイン「Playable!Mobile」](https://gamemakers.jp/article/2024_08_22_77114/)
   * LLM 操作遊戲
+* [Automated Testing Rollerdrome](https://trello.com/c/29lC43Wj/136-dodging-bullets-lightweight-automated-testing-in-rollerdrome-andrew-fray-develop-2023)
 
 
 # 音效
