@@ -48,6 +48,9 @@
   * Compass CI server，Python 撰寫
   * 機器也是執行 Python Script
 * ['Final Fantasy VII' Remake: Automating Quality Assurance and the Tools for the Future](https://youtu.be/L2bJ4E_4zN8)
+* [「龍が如く」も「スーパーモンキーボール」も自動化！](https://speakerdeck.com/segadevtech/long-garu-ku-mo-supamonkiboru-mozi-dong-hua-kuoriteienziniaringutimuniyorumarutigemuenzindui-ying-dejin-hua-sita-long-garu-kusutazio-notesutozi-dong-hua-huan-jing-nituite)
+* [AIがテスト工数約53%削減。モバイルゲームに適したUnityプラグイン「Playable!Mobile」](https://gamemakers.jp/article/2024_08_22_77114/)
+  * LLM 操作遊戲
 
 
 # 音效
