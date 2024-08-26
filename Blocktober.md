@@ -162,5 +162,7 @@
   * https://twitter.com/jadel4w/status/1814653040261021995
 * Balatro
   * https://twitter.com/LocalThunk/status/1811781611542687859
+* Deadlock
+  * https://twitter.com/pDylan002/status/1827838856768491719
 * 關卡創作
   * https://twitter.com/StefanStorhus/status/1453391045127933956
