@@ -49,6 +49,7 @@
   * 機器也是執行 Python Script
 * ['Final Fantasy VII' Remake: Automating Quality Assurance and the Tools for the Future](https://youtu.be/L2bJ4E_4zN8)
 * [「龍が如く」も「スーパーモンキーボール」も自動化！](https://speakerdeck.com/segadevtech/long-garu-ku-mo-supamonkiboru-mozi-dong-hua-kuoriteienziniaringutimuniyorumarutigemuenzindui-ying-dejin-hua-sita-long-garu-kusutazio-notesutozi-dong-hua-huan-jing-nituite)
+* [クオリティエンジニアってどんな仕事？―ゲームの開発もQAも横断して自動化するプロジェクト専任エンジニア誕生の軌跡―](https://techblog.sega.jp/entry/sega_qe_work_202408)
 * [AIがテスト工数約53%削減。モバイルゲームに適したUnityプラグイン「Playable!Mobile」](https://gamemakers.jp/article/2024_08_22_77114/)
   * LLM 操作遊戲
 * [Automated Testing Rollerdrome](https://trello.com/c/29lC43Wj/136-dodging-bullets-lightweight-automated-testing-in-rollerdrome-andrew-fray-develop-2023)
