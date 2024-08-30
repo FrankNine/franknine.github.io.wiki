@@ -232,3 +232,6 @@
 
 ## War story
 * [Bioshock Infinite 麵包小孩](https://twitter.com/direGoldfish/status/1490719398138630149)
+
+## 投影片
+* [CEDEC 講演資料](https://www.siliconstudio.co.jp/rd/presentations/)
