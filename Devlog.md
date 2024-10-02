@@ -14,6 +14,10 @@
   * [Xbox Pioneers: Creativity & Innovation — Past, Present & Future](https://youtu.be/tadtqchbbh0)
   * [Power On: The Story of Xbox](https://www.youtube.com/watch?v=AJYsA1jXf60&list=PL0il2l-B_WwadxfTkK3-NLoYNcQEHdBGO)
     * 有中文字幕
+* Half-Life
+  * [Half-Life: 25th Anniversary Documentary](https://www.youtube.com/watch?v=TbZ3HzvFEto)
+    * silo
+    * [The Early Days of Valve from a Woman Inside](https://medium.com/@monicah428/the-early-days-of-valve-from-a-woman-inside-bf80c6b47961)
 * Riot
   * [The Legends of Runeterra CI/CD Pipeline](https://technology.riotgames.com/news/legends-runeterra-cicd-pipeline)
 * [God of War | Raising Kratos | "Making Of" Documentary](https://youtu.be/ra_R-K_IoUc)
