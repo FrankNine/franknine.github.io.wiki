@@ -215,6 +215,7 @@
 * [Making Crash Bandicoot – GOOL – part 9](https://all-things-andy-gavin.com/2011/03/12/making-crash-bandicoot-gool-part-9/)
   * [Crash Bandicoot Co-Creator Andy Gavin: Extended Interview | Ars Technica](https://youtu.be/pSHj5UKSylk?t=5892)
   * [Postmortem: Naughty Dog's Jak and Daxter: the Precursor Legacy](https://www.gamedeveloper.com/design/postmortem-naughty-dog-s-i-jak-and-daxter-the-precursor-legacy-i-)
+  * [OpenGOAL](https://opengoal.dev/docs/reference/language_basics)
 * [State-Based Scripting in Uncharted 2: Among Thieves](https://www.slideshare.net/slideshow/statebased-scripting-in-uncharted-2-among-thieves/7093984)
 * [dc-disassemble.py](https://gist.github.com/aerosoul94/3a2da3cdbef11f4031f19b2a6feaeb5c)
 
