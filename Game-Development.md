@@ -208,8 +208,12 @@
 
 # Rust
 * [Leaving Rust gamedev after 3 years](https://loglog.games/blog/leaving-rust-gamedev/)
-* https://news.ycombinator.com/item?id=40172033
+  * https://news.ycombinator.com/item?id=40172033
 
+# Lisp
+* [Lisp based scripting in Unity 3D](https://docs.google.com/document/u/0/d/13kocjneV_tprPBXm6q63QQnCqmofRMBCJ8qjzHmxvgk/pub)
+* [Making Crash Bandicoot – GOOL – part 9](https://all-things-andy-gavin.com/2011/03/12/making-crash-bandicoot-gool-part-9/)
+* [dc-disassemble.py](https://gist.github.com/aerosoul94/3a2da3cdbef11f4031f19b2a6feaeb5c)
 
 # Roundtable
 * [【珍贵录音】上海游戏圈老板们密谋如何教大伟哥做人](https://www.bilibili.com/video/BV1sP4y1F7xa)
