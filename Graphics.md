@@ -30,6 +30,8 @@
   * [Floating Point Leviathan](https://twitter.com/floatingpointl1/status/1344978040732971009)
     * 刻意製造喪失精度視覺效果的遊戲
   * [曠野之息喪失精度案例](https://twitter.com/old_sound/status/1036515934540771328)
+  * https://twitter.com/AlanZucconi/status/1295302970536603648
+  * https://twitter.com/CiroContns/status/1843945859907821657
 * [動態網格視覺化](https://twitter.com/D_M_Gregory/status/1044008750162604032)
 * [靜態網格視覺化](https://twitter.com/_AlecJacobson/status/1339666344061628432)
 * [Don’t Store That in a Float](https://randomascii.wordpress.com/2012/02/13/dont-store-that-in-a-float/)
