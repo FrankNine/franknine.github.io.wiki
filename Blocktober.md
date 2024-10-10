@@ -41,6 +41,9 @@
   * [God of War – Midgard Mishaps](https://www.youtube.com/watch?v=H_gvG6fxnCo)
 * God of War Ragnarök
   * [God of War Ragnarök - Midgard Mishaps 2](https://www.youtube.com/watch?v=RrNx3f0Lu-Y)
+  * https://twitter.com/jonmichael/status/1844099353310527599
+  * https://twitter.com/jonmichael/status/1844107440578756692
+  * https://twitter.com/dajoule/status/1844099337732964546
 * The Witness
   * https://twitter.com/Orsi_Spanyol/status/915264334917287937
 * DmC
@@ -66,6 +69,7 @@
   * https://twitter.com/shanemccloskey_/status/1052663133469200384
 * Cyberpunk 2077: Phantom Liberty
   * https://twitter.com/MaxPears/status/1709481634569879642
+  * https://twitter.com/CyberpunkGame/status/1843971081016610960
 * Control
   * https://twitter.com/bacon_sanwich/status/1572329874915721219
   * https://www.youtube.com/watch?v=F1RoUTl3gis
@@ -100,8 +104,11 @@
   * https://twitter.com/TheHorseMangler/status/1234986544609419266
   * https://twitter.com/RodneyReece7/status/1179563503838887936
   * https://twitter.com/Alex_Graner/status/1181624865259839489
+  * https://twitter.com/AaronWStump/status/1842662710233760117
 * Titanfall 2
   * https://twitter.com/chucknology_/status/915260703291748352
+* Halo
+  * https://twitter.com/blackpicture13/status/1714704548621939112
 * Overwatch
   * https://twitter.com/DaveMAdams/status/915684159552577536
 * Gears of War 4
