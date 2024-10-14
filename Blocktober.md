@@ -69,6 +69,7 @@
   * https://twitter.com/shanemccloskey_/status/1052663133469200384
 * Gotham Knights
   * https://twitter.com/PatrickHaslow/status/1719235161877881231
+  * https://twitter.com/PatrickHaslow/status/1719235301019668801
 * Cyberpunk 2077: Phantom Liberty
   * https://twitter.com/MaxPears/status/1709481634569879642
   * https://twitter.com/CyberpunkGame/status/1843971081016610960
