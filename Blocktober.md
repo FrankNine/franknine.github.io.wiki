@@ -173,5 +173,9 @@
   * https://twitter.com/pDylan002/status/1827838856768491719
 * NEVA
   * https://twitter.com/ConradRoset/status/1842181422448062913
+* Psycho of finger
+  * https://twitter.com/PSYCH0FINGER/status/1845509811175072071
+* Caravan Sand Witch
+  * https://twitter.com/SandWitchDev/status/1845618798528758189
 * 關卡創作
   * https://twitter.com/StefanStorhus/status/1453391045127933956
