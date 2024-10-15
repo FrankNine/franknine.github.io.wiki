@@ -187,6 +187,8 @@
 * https://twitter.com/bgolus/status/1425002125046673411
 ## Super Mario Odyssey
 * https://twitter.com/chriswade__/status/924061000919285761
+## Metaphor ReFantazio
+* https://vkguide.dev/docs/extra-chapter/graphics_analysis_metafor/
 
 # 雜項
 ## Dragon Ball Z-Fighting
