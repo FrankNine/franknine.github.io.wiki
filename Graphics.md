@@ -196,5 +196,6 @@
 * https://twitter.com/aras_p/status/1524017264529399810
 ## 黑洞成像（1978）
 * https://twitter.com/br00t4lism/status/1481667163031277571
-## VFX Frame Time
-* 變形金剛 288 小時 https://twitter.com/RassoulEdji/status/1846189795187335499
+## VFX
+* 變形金剛 288 小時 per frame https://twitter.com/RassoulEdji/status/1846189795187335499
+  * Rigging https://twitter.com/Shawnimator/status/1846241959415091572
