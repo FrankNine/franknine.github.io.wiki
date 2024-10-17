@@ -43,7 +43,9 @@
   * [God of War Ragnarök - Midgard Mishaps 2](https://www.youtube.com/watch?v=RrNx3f0Lu-Y)
   * https://twitter.com/jonmichael/status/1844099353310527599
   * https://twitter.com/jonmichael/status/1844107440578756692
+  * https://twitter.com/jonmichael/status/1846657717508907016
   * https://twitter.com/dajoule/status/1844099337732964546
+  * https://twitter.com/dajoule/status/1846657525112099223
 * The Witness
   * https://twitter.com/Orsi_Spanyol/status/915264334917287937
 * DmC
@@ -192,6 +194,16 @@
   * https://twitter.com/PSYCH0FINGER/status/1845509811175072071
   * https://twitter.com/13z_game/status/1846409995065446788
   * https://twitter.com/BeautifulLght/status/1846290474631348631
+  * https://twitter.com/byteparrot/status/1846537773160730777
+  * https://twitter.com/BigMoodStudios/status/1846524818805428716
+  * https://twitter.com/dannygaray60/status/1846640546225574070
+  * https://twitter.com/JP_Pandamonium/status/1846653585393963119
+  * https://twitter.com/DemNikoArt/status/1846507996110618831
+  * https://twitter.com/poohcom1/status/1846567326927437968
+  * https://twitter.com/JussiKemppainen/status/1846662740003508313
+  * https://twitter.com/DreamedAwayRPG/status/1846314040525721770
+  * https://twitter.com/noio_games/status/1846456675592520039
+  * https://twitter.com/signyandmino/status/1846282789911769265
 * 關卡創作
   * https://twitter.com/StefanStorhus/status/1453391045127933956
 * Blockout vs Final render
