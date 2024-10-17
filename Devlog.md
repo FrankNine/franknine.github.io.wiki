@@ -46,3 +46,4 @@
 * [The Origins of Braid](https://www.youtube.com/watch?v=E7QRedzRE9E)
 * [Heavens Vault](https://twitter.com/inkleStudios/status/1780147292617465883)
 * [SIGNALIS](https://x.com/laststarfarer/status/1798791066222797187)
+* [Legendary Games Chronicle: Final Fantasy](https://www3.nhk.or.jp/nhkworld/en/shows/3025132/)
