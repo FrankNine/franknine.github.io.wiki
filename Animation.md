@@ -6,3 +6,7 @@
 * https://twitter.com/Tonymation/status/1633239873992953856
 * https://twitter.com/TweetyBOI15/status/1846188059957907820
 * https://twitter.com/croa_san/status/1846175286670311858
+
+# TA
+* Toy Story
+  * https://x.com/RassoulEdji/status/1847276092756726109
