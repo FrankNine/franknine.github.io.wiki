@@ -19,6 +19,11 @@
     * silo
     * [The Early Days of Valve from a Woman Inside](https://medium.com/@monicah428/the-early-days-of-valve-from-a-woman-inside-bf80c6b47961)
 * [War Game: The Making of S.T.A.L.K.E.R. 2 Documentary](https://www.youtube.com/watch?v=28CITqxwNz0)
+* 國津神
+  * [Making of Kunitsu-Gami: Path of the Goddess - #1 Setting](https://www.youtube.com/watch?v=guYEYRLGtuc)
+  * [Making of Kunitsu-Gami: Path of the Goddess - #2 Characters](https://www.youtube.com/watch?v=f4o1kZoWSlM)
+  * [Making of Kunitsu-Gami: Path of the Goddess - #3 Music](https://www.youtube.com/watch?v=9fNigm077C0)
+  * [Making of Kunitsu-Gami: Path of the Goddess - #4 Sweets](https://www.youtube.com/watch?v=O1G915XNQ7U)
 * Riot
   * [The Legends of Runeterra CI/CD Pipeline](https://technology.riotgames.com/news/legends-runeterra-cicd-pipeline)
 * [God of War | Raising Kratos | "Making Of" Documentary](https://youtu.be/ra_R-K_IoUc)
