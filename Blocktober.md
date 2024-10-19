@@ -75,6 +75,9 @@
 * Cyberpunk 2077: Phantom Liberty
   * https://twitter.com/MaxPears/status/1709481634569879642
   * https://twitter.com/CyberpunkGame/status/1843971081016610960
+  * https://store.steampowered.com/news/app/1091500/view/4656249643697737535
+  * https://store.steampowered.com/news/app/1091500/view/6565776610565625347
+  * https://store.steampowered.com/news/app/1091500/view/4532401922165419080
 * Control
   * https://twitter.com/bacon_sanwich/status/1572329874915721219
   * https://www.youtube.com/watch?v=F1RoUTl3gis
@@ -218,6 +221,12 @@
   * https://twitter.com/blargisdev/status/1846664133074207196
   * https://twitter.com/CollaborationG7/status/1846957057477419463
   * https://twitter.com/lentsius_bark/status/1846915066433593654
+  * https://twitter.com/Nana_Kiryu7/status/1847621971779211735
+  * https://twitter.com/cursebane_/status/1845767892572491849
+  * https://twitter.com/pjt_BS/status/1847578440071074303
+  * https://twitter.com/GuedinGames/status/1847431505657638992
+  * https://twitter.com/playspine/status/1847309905927000101
+  * https://twitter.com/TailsofFate/status/1847382148480946319
 * 關卡創作
   * https://twitter.com/StefanStorhus/status/1453391045127933956
 * Blockout vs Final render
