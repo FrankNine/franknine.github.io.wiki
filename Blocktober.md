@@ -227,6 +227,8 @@
   * https://twitter.com/GuedinGames/status/1847431505657638992
   * https://twitter.com/playspine/status/1847309905927000101
   * https://twitter.com/TailsofFate/status/1847382148480946319
+  * https://twitter.com/namatakahashi/status/1847712682046345529
+  * https://twitter.com/GreenCaladrius/status/1847655161377808864
 * 關卡創作
   * https://twitter.com/StefanStorhus/status/1453391045127933956
 * Blockout vs Final render
