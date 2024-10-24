@@ -200,8 +200,11 @@
 ## Timestep
 * [Fix Your Timestep!](https://gafferongames.com/post/fix_your_timestep/)
 * [How to make your game run at 60fps](https://medium.com/@tglaiel/how-to-make-your-game-run-at-60fps-24c61210fe75)
-* [Myths and Misconceptions of Frame Pacing](https://www.youtube.com/watch?v=_zpS1p0_L_o)
-* [Advanced Graphics Techniques Tutorial: The Elusive Frame Timing: A Case Study for Smoothness Over Speed](https://gdcvault.com/play/1025031/Advanced-Graphics-Techniques-Tutorial-The)
+* [DeltaTime is a frame behind](https://theorangeduck.com/page/delta-time-frame-behind)
+* [Fixing Time.deltaTime in Unity 2020.2 for smoother gameplay: What did it take?](https://unity.com/blog/engine-platform/fixing-time-deltatime-in-unity-2020-2-for-smoother-gameplay)
+* [The Elusive Frame Timing](https://medium.com/@alen.ladavac/the-elusive-frame-timing-168f899aec92)
+  * [Myths and Misconceptions of Frame Pacing](https://www.youtube.com/watch?v=_zpS1p0_L_o)
+  * [Advanced Graphics Techniques Tutorial: The Elusive Frame Timing: A Case Study for Smoothness Over Speed](https://gdcvault.com/play/1025031/Advanced-Graphics-Techniques-Tutorial-The)
 * [Smash Ultimate Input Lag Analysis (Button2Pixel)](https://www.youtube.com/watch?v=FWqSODoookc)
 ## Allocator
 * [Memory Allocation Strategies](https://www.gingerbill.org/series/memory-allocation-strategies/)
