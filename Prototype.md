@@ -1,4 +1,5 @@
-# How it started vs. How it's going 
+# How it started vs. How it's going
+* https://twitter.com/SandWitchDev/status/1845618798528758189
 * https://twitter.com/YellowBrick_Qc/status/1846202228052279517
 * https://twitter.com/MythicOwlGames/status/1846121201090830778
 * https://twitter.com/Fajrul97/status/1846257000466051079
@@ -44,3 +45,5 @@
 * https://twitter.com/TailsofFate/status/1847382148480946319
 * https://twitter.com/namatakahashi/status/1847712682046345529
 * https://twitter.com/GreenCaladrius/status/1847655161377808864
+* https://twitter.com/EvaBalikova/status/1848020693335568550
+* https://twitter.com/pochipochi_land/status/1847978117111156739
