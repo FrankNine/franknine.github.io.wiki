@@ -145,6 +145,10 @@
 # Optimization
 * [Branching on a GPU](https://medium.com/@jasonbooth_86226/branching-on-a-gpu-18bfc83694f2)
 
+# Radiance Cascades
+* [Fundamentals of Radiance Cascades](https://m4xc.dev/articles/fundamental-rc/)
+* [Exploring a New Approach to Realistic Lighting: Radiance Cascades](https://www.youtube.com/watch?v=3so7xdZHKxw)
+
 # 手作
 ## Rasterizer
 * [Tiny Renderer or how OpenGL works](https://github.com/ssloy/tinyrenderer/wiki/Lesson-0:-getting-started)
