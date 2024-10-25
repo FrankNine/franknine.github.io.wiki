@@ -117,9 +117,11 @@
 
 # Font Rendering
 * [Slug Font Rendering Library](http://sluglibrary.com/)
+  * [Optimizing Glyphs for Real-Time Vector Rendering](https://terathon.com/optimizing_glyphs_lengyel.pdf)
   * GPU Font Renderer
   * 作者表示無法只做成 Unity Plugin，需要 Unity 願意改動引擎本體：  
     https://twitter.com/EricLengyel/status/963237915097628672
+* [Coding Adventure: Rendering Text](https://www.youtube.com/watch?v=SO83KQuuZvg)
 
 # 2D Sprite Filtering
 * [Tim Soret 評八方旅人](https://twitter.com/timsoret/status/1017673147590561793)
@@ -196,13 +198,3 @@
 * https://twitter.com/aras_p/status/1524017264529399810
 ## 黑洞成像（1978）
 * https://twitter.com/br00t4lism/status/1481667163031277571
-## VFX
-* Transformers
-  * 288 小時 per frame https://twitter.com/RassoulEdji/status/1846189795187335499
-  * Rigging https://twitter.com/Shawnimator/status/1846241959415091572
-  * [Why did Transformers Look SO Realistic?](https://www.youtube.com/watch?v=l8uKd1BOgg8)
-  * [Transformers: The Movie - Character Transformations](https://www.youtube.com/watch?v=YeDfRvvLaFE)
-  * [Transformers: The Movie - Production Technique](https://www.youtube.com/watch?v=2LSgv41oXc4)
-  * [ILM - Bringing the Transformers to Life](https://www.youtube.com/watch?v=RMoChbnx-LE)
-  * [The Visual Effects of "Transformers: Dark of the Moon" Part 1](https://www.youtube.com/watch?v=HgoqPd9PeFg)
-  * [The Visual Effects of "Transformers: Dark of the Moon" Part 2](https://www.youtube.com/watch?v=L7r5mz9aTlA)
