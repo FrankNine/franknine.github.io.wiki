@@ -15,6 +15,7 @@
     * [Animation](Animation)
   * [Game Development](Game-Development)
     * [Devlog](Devlog)
+    * [Prototype](Prototype)
     * [Blocktober](Blocktober)
     * [Motion Capture](Motion-Capture)
     * [Pixel Art](Pixel-Art)
