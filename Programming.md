@@ -212,6 +212,7 @@
 * [27 Unhelpful Facts About Category Theory](https://youtu.be/H0Ek86IH-3Y)
   * [A Sensible Introduction to Category Theory](https://youtu.be/yAi3XWCBkDo)
 * [The Mathematician's Weapon](https://www.youtube.com/watch?v=FQYOpD7tv30)
+* [Pragmatic Category Theory](https://dev.to/chshersh/pragmatic-category-theory-part-1-semigroup-intro-1ign)
 
 # Optimization
 * [Practical Optimizations - Jason Booth](https://www.youtube.com/watch?v=NAVbI1HIzCE)
