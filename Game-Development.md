@@ -249,3 +249,8 @@
 
 ## 投影片
 * [CEDEC 講演資料](https://www.siliconstudio.co.jp/rd/presentations/)
+
+## Architecture
+* [Alexey Merzlikin - Architecture Behind Our Most Popular Unity Games](https://www.youtube.com/watch?v=-TlQAm8IZp4)
+  * 類似 Rayark 的 Generator Pattern
+  * [gamedev.center](https://gamedev.center/)
