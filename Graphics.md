@@ -111,6 +111,9 @@
 * [Inigo Quilez](https://iquilezles.org/articles/premultipliedalpha/)
 * [Tom Forsyth](https://tomforsyth1000.github.io/blog.wiki.html)
 
+# Order-Independent Transparency
+* [Implementing Order-Independent Transparency](https://osor.io/OIT)
+
 # Universal Scene Description
 * [What is USD?](https://www.youtube.com/watch?v=JixC53cQn5U)
 * [Book of USD](https://remedy-entertainment.github.io/USDBook/index.html)
