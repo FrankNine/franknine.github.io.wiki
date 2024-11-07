@@ -199,6 +199,9 @@
 ## Metaphor ReFantazio
 * https://vkguide.dev/docs/extra-chapter/graphics_analysis_metafor/
 
+# 舊系統
+* [Sony Playsation と SEGA Saturn のポリゴン描画の違い](https://www.youtube.com/watch?v=qnGgmlUpwgs)
+
 # 雜項
 ## Dragon Ball Z-Fighting
 * https://twitter.com/Snapman_I_Am/status/800567120765616128
