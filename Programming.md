@@ -203,8 +203,13 @@
 ## Python
 * [Python Tutor code visualizer](https://pythontutor.com/visualize.html)
 
+## Kotlin
+* [Kotlin DSL: A smart way to describe](https://engineering.linecorp.com/zh-hant/blog/kotlin-dsl-at-jcconf-2022)
+* [Type-safe builders﻿](https://kotlinlang.org/docs/type-safe-builders.html)
+
 ## Unicode
 * [The Absolute Minimum Every Software Developer Must Know About Unicode in 2023](https://tonsky.me/blog/unicode/)
+* [I Can Text You A Pile of Poo, But I Can’t Write My Name](https://modelviewculture.com/pieces/i-can-text-you-a-pile-of-poo-but-i-cant-write-my-name)
 
 # Category Theory
 * [Category Theory by Bartosz Milewski](https://www.youtube.com/watch?v=I8LbkfSSR58&list=PLbgaMIhjbmEnaH_LTkxLI7FMa2HsnawM_)
