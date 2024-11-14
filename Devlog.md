@@ -53,3 +53,4 @@
 * [SIGNALIS](https://x.com/laststarfarer/status/1798791066222797187)
 * [Legendary Games Chronicle: Final Fantasy](https://www3.nhk.or.jp/nhkworld/en/shows/3025132/)
 * [Making Neva | Behind the Schemes with Nomada](https://youtu.be/lpwoc1bqN3U?si=AS4_xuEXSGiqSSQg)
+* [Critter Crosser](https://www.youtube.com/@RujiKtheComatose/videos)
