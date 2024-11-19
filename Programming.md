@@ -216,6 +216,7 @@
   * [Category Theory for Programmers](https://bartoszmilewski.com/2014/10/28/category-theory-for-programmers-the-preface/)
 * [27 Unhelpful Facts About Category Theory](https://youtu.be/H0Ek86IH-3Y)
   * [A Sensible Introduction to Category Theory](https://youtu.be/yAi3XWCBkDo)
+* [What is category theory?](https://www.youtube.com/watch?v=eXBwU9ieLL0)
 * [The Mathematician's Weapon](https://www.youtube.com/watch?v=FQYOpD7tv30)
 * [Pragmatic Category Theory](https://dev.to/chshersh/pragmatic-category-theory-part-1-semigroup-intro-1ign)
 
