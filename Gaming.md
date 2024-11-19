@@ -117,6 +117,7 @@
 * [How Flappy Bird Ruined Its Creators Life](https://youtu.be/jD3VJ5oesEY)
 * [DOS Game: Gender Wars](https://youtu.be/Bd5m6Dwj-e4)
 * [Star Command Revolution](https://youtu.be/BPBttfLpER4)
+* [Kojima and The Real Metal Gear Solid](https://www.youtube.com/watch?v=KuCRvr6R8Lc)
 
 # 音樂
 * [LittleVMills](https://www.youtube.com/c/LittleVMills)
