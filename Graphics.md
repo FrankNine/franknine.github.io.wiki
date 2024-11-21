@@ -119,6 +119,9 @@
 * [What is USD?](https://www.youtube.com/watch?v=JixC53cQn5U)
 * [Book of USD](https://remedy-entertainment.github.io/USDBook/index.html)
 
+# Anti-Aliasing
+* [AAA - Analytical Anti-Aliasing](https://blog.frost.kiwi/analytical-anti-aliasing/)
+
 # Font Rendering
 * [Slug Font Rendering Library](http://sluglibrary.com/)
   * [Optimizing Glyphs for Real-Time Vector Rendering](https://terathon.com/optimizing_glyphs_lengyel.pdf)
