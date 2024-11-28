@@ -187,6 +187,7 @@
 * [Behind the Pretty Frames: Resident Evil](https://mamoniem.com/behind-the-pretty-frames-resident-evil/)
 * [Behind the Pretty Frames: Elden Ring](https://mamoniem.com/behind-the-pretty-frames-elden-ring/)
 * [Behind the Pretty Frames: God of War](https://mamoniem.com/behind-the-pretty-frames-god-of-war/)
+* [Behind the Pretty Frames: Detroit Become Human](https://mamoniem.com/behind-the-pretty-frames-detroit-become-human/)
 ## Adrian Courrèges
 * [Graphics Studies Compilation](https://www.adriancourreges.com/blog/2020/12/29/graphics-studies-compilation/)
 * [Metal Gear Solid V - Graphics Study](https://www.adriancourreges.com/blog/2017/12/15/mgs-v-graphics-study/)
