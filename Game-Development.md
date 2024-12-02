@@ -70,6 +70,7 @@
 * ​[​美術名人堂](https://www.migemadesign.com/famousmen)
 * [Overwatch Character Creation Pipeline](https://www.youtube.com/watch?v=FRZtVXpAokc)
 * [胡灵运游戏动画](https://www.youtube.com/@lingyunhu4604)
+* [3D Game Shaders For Beginners](https://lettier.github.io/3d-game-shaders-for-beginners/index.html)
 ## UI
 * Re:Dive 制作事例 ～UIを高速かつ高品質に作るためのプロトタイプ開発のススメ！
   * https://tech.cygames.co.jp/archives/3141/
