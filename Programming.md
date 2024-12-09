@@ -199,6 +199,7 @@
 ## JavaScript
 * [React.js: The Documentary](https://www.youtube.com/watch?v=8pDqJVdNa44)
 * [react.gg](https://react.gg/visualized)
+* [Jake Archibald on the web browser event loop, setTimeout, micro tasks, requestAnimationFrame, ...](https://www.youtube.com/watch?v=cCOL7MC4Pl0)
 
 ## Python
 * [Python Tutor code visualizer](https://pythontutor.com/visualize.html)
