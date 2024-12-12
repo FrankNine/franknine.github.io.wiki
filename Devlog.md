@@ -55,3 +55,4 @@
 * [Legendary Games Chronicle: Final Fantasy](https://www3.nhk.or.jp/nhkworld/en/shows/3025132/)
 * [Making Neva | Behind the Schemes with Nomada](https://youtu.be/lpwoc1bqN3U?si=AS4_xuEXSGiqSSQg)
 * [Critter Crosser](https://www.youtube.com/@RujiKtheComatose/videos)
+* [What it's like to release a game on Steam](https://www.youtube.com/watch?v=5ycSvC0ZM0k)
