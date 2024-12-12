@@ -56,3 +56,4 @@
 * [Making Neva | Behind the Schemes with Nomada](https://youtu.be/lpwoc1bqN3U?si=AS4_xuEXSGiqSSQg)
 * [Critter Crosser](https://www.youtube.com/@RujiKtheComatose/videos)
 * [What it's like to release a game on Steam](https://www.youtube.com/watch?v=5ycSvC0ZM0k)
+* [Project Feline Devlog](https://www.youtube.com/watch?v=e54VbphftBM)
