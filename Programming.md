@@ -214,6 +214,9 @@
 ## UML
 * [Evolution of software architecture with the co-creator of UML (Grady Booch)](https://www.youtube.com/watch?v=u7WaC429YcU)
 
+## RPC
+[Mythbusting Remote Procedure Calls](https://www.youtube.com/watch?v=so6fNXLFixg)
+
 ## Unicode
 * [The Absolute Minimum Every Software Developer Must Know About Unicode in 2023](https://tonsky.me/blog/unicode/)
 * [I Can Text You A Pile of Poo, But I Can’t Write My Name](https://modelviewculture.com/pieces/i-can-text-you-a-pile-of-poo-but-i-cant-write-my-name)
