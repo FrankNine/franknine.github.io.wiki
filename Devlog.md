@@ -57,3 +57,4 @@
 * [Critter Crosser](https://www.youtube.com/@RujiKtheComatose/videos)
 * [What it's like to release a game on Steam](https://www.youtube.com/watch?v=5ycSvC0ZM0k)
 * [Project Feline Devlog](https://www.youtube.com/watch?v=e54VbphftBM)
+* [how does an indie game get made?](https://www.youtube.com/watch?v=69Ukg2BqIk0)
