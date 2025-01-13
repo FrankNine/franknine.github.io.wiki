@@ -130,6 +130,9 @@
     https://twitter.com/EricLengyel/status/963237915097628672
 * [Coding Adventure: Rendering Text](https://www.youtube.com/watch?v=SO83KQuuZvg)
 
+# Image Display
+* [Viewing images](https://wolf.nereid.pl/posts/image-viewer/)
+
 # 2D Sprite Filtering
 * [Tim Soret 評八方旅人](https://twitter.com/timsoret/status/1017673147590561793)
   * [Tim Soret 實作示範](https://twitter.com/timsoret/status/1017676352726687744)
