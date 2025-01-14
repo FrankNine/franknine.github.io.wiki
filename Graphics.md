@@ -106,6 +106,7 @@
 * [Mixbox - Practical Pigment Mixing for Digital Painting](https://scrtwpns.com/mixbox/)
   * 改良的顏料混色模擬
 * [Okay, Color Spaces](https://ericportis.com/posts/2024/okay-color-spaces/)
+* [From Texture to Display: The Color Pipeline of a Pixel in Unreal Engine](https://www.youtube.com/watch?v=II_rnWU7Uq8)
 
 # Premultiplied Alpha
 * [CD / The Horrors of the Alpha Channel](https://www.youtube.com/watch?v=XobSAXZaKJ8)
