@@ -7,6 +7,9 @@
 * [Unite 2016 - Tools, Tricks and Technologies for Reaching Stutter Free 60 FPS in INSIDE](https://youtu.be/mQ2KTRn4BMI)
 * [Bringing Call of Duty to mobile - Unite Copenhagen](https://youtu.be/r-kICWS-XWI)
 * [Ori And The Will of the Wisps Switch Analysis: Inside An 'Impossible' Port](https://youtu.be/kH6wTpIObxE)
+* Book
+  * [Optimize your game performance for consoles and PCs in Unity](https://unity.com/resources/console-pc-game-performance-optimization-unity-6)
+  * [Unity Performance Tuning Bible](https://github.com/CyberAgentGameEntertainment/UnityPerformanceTuningBible)
 
 # ECS
 * [Bob Nystrom - Is There More to Game Architecture than ECS?](https://youtu.be/JxI3Eu5DPwE)
