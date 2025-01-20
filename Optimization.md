@@ -11,10 +11,13 @@
   * [Optimize your game performance for consoles and PCs in Unity](https://unity.com/resources/console-pc-game-performance-optimization-unity-6)
   * [Unity Performance Tuning Bible](https://github.com/CyberAgentGameEntertainment/UnityPerformanceTuningBible)
 
+# Shader
+* [The Hidden Cost of Shader Instructions](https://interplayoflight.wordpress.com/2025/01/19/the-hidden-cost-of-shader-instructions/)
+  * [不使用 atan2 Snap 45 度](https://twitter.com/iquilezles/status/1878967410272965053)
+
 # ECS
 * [Bob Nystrom - Is There More to Game Architecture than ECS?](https://youtu.be/JxI3Eu5DPwE)
 * [Understanding data-oriented design for entity component systems](https://youtu.be/0_Byw9UMn9g)
 
-
-
+# Cache
 * [Cold, Hard Cache Insomniacs Cache Simulator](https://youtu.be/SZOr0m-K5PQ)
