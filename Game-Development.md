@@ -225,6 +225,7 @@
   * [OpenGOAL](https://opengoal.dev/docs/reference/language_basics)
 * [State-Based Scripting in Uncharted 2: Among Thieves](https://www.slideshare.net/slideshow/statebased-scripting-in-uncharted-2-among-thieves/7093984)
 * [dc-disassemble.py](https://gist.github.com/aerosoul94/3a2da3cdbef11f4031f19b2a6feaeb5c)
+* [Unsynced: The Last of Us Melee System](https://youtu.be/Ox2H3kUQByo?t=2126)
 
 # Roundtable
 * [【珍贵录音】上海游戏圈老板们密谋如何教大伟哥做人](https://www.bilibili.com/video/BV1sP4y1F7xa)
