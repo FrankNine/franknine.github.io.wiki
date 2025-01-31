@@ -25,6 +25,7 @@
     * [Toolsmith](Toolsmith)
   * [Gaming](Gaming)
     * [Retro](Retro)
+  * [AI](AI)
   * [管理](管理)
   * [Business](Business)
   * [雜項](雜項)
