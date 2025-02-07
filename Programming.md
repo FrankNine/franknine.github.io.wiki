@@ -306,3 +306,4 @@
   * [From ACK to ZOI](https://www.youtube.com/playlist?list=PLw0jj21rhfkMizvCNeY3YOHZwGSEPeMZy)
 * https://www.youtube.com/playlist?list=PLw0jj21rhfkMizvCNeY3YOHZwGSEPeMZy
 * [Programming as Theory Building](https://gist.github.com/onlurking/fc5c81d18cfce9ff81bc968a7f342fb1)
+  * [Programming as Theory Building by Peter Naur](https://futureofcoding.org/episodes/061.html)
