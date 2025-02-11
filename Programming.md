@@ -208,6 +208,9 @@
 * [Kotlin DSL: A smart way to describe](https://engineering.linecorp.com/zh-hant/blog/kotlin-dsl-at-jcconf-2022)
 * [Type-safe builders﻿](https://kotlinlang.org/docs/type-safe-builders.html)
 
+## C
+* [How I program C](https://www.youtube.com/watch?v=443UNeGrFoM)
+
 ## Go
 * [Lies we tell ourselves to keep using Golang](https://fasterthanli.me/articles/lies-we-tell-ourselves-to-keep-using-golang)
 
