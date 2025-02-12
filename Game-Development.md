@@ -261,3 +261,6 @@
 ### Dreams
 * [This Game Did Everything. What Happened?](https://www.youtube.com/watch?v=AVaj_3134zU)
 * [Dreams PS4 Logic Tutorials](https://www.youtube.com/playlist?list=PL5bX-HrO4u4kqzlin012HRUrgSsgYgDBC)
+
+## Unreal
+* [Unreal Engine powers Marvel Rivals to create a new multiverse of Marvel Heroes](https://www.unrealengine.com/en-US/developer-interviews/unreal-engine-powers-marvel-rivals-to-create-a-new-multiverse-of-marvel-heroes)
