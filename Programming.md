@@ -271,6 +271,7 @@
   * 未知有分 **已知的未知** 跟 **未知的未知**，使用新技術容易在 **未知的未知** 上出意外
   * 將採用新技術當作消費創新代幣，限制你專案的代幣用量
   * 總成本 = 維護成本 - 加速的效益，一切還是求利大於弊
+  * [Boring tech is mature, not old](https://rubenerd.com/boring-tech-is-mature-not-old/)
 * [一窩蜂驅動開發](https://franknine.github.io/posts/hype-driven-development/)
   * 潮流未必可信
   * 投資報酬率，還是求 Z > B
