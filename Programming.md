@@ -290,6 +290,9 @@
 * [Write code that is easy to delete, not easy to extend.](https://programmingisterrible.com/post/139222674273/write-code-that-is-easy-to-delete-not-easy-to)
 * [Higher Kinds in C# with language-ext](https://paullouth.com/higher-kinds-in-csharp-with-language-ext-part-8-monads-continued/)
 
+# OAuth
+* [OAuth from First Principles](https://stack-auth.com/blog/oauth-from-first-principles)
+
 # 演算法
 * [Big O myths busted! (Time complexity is complicated)](https://www.youtube.com/watch?v=7VHG6Y2QmtM)
   * Time complexity != time
