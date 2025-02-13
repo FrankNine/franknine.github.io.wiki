@@ -293,6 +293,9 @@
 # OAuth
 * [OAuth from First Principles](https://stack-auth.com/blog/oauth-from-first-principles)
 
+# Backend API
+* [Problem Details (RFC 9457): Doing API Errors Well](https://swagger.io/blog/problem-details-rfc9457-doing-api-errors-well)
+
 # 演算法
 * [Big O myths busted! (Time complexity is complicated)](https://www.youtube.com/watch?v=7VHG6Y2QmtM)
   * Time complexity != time
