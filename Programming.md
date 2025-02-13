@@ -295,6 +295,7 @@
 
 # Backend API
 * [Problem Details (RFC 9457): Doing API Errors Well](https://swagger.io/blog/problem-details-rfc9457-doing-api-errors-well)
+* [Problem Details (RFC 9457): Getting Hands-On with API Error Handling](https://swagger.io/blog/problem-details-rfc9457-api-error-handling/)
 
 # 演算法
 * [Big O myths busted! (Time complexity is complicated)](https://www.youtube.com/watch?v=7VHG6Y2QmtM)
