@@ -18,6 +18,9 @@
 # ECS
 * [Bob Nystrom - Is There More to Game Architecture than ECS?](https://youtu.be/JxI3Eu5DPwE)
 * [Understanding data-oriented design for entity component systems](https://youtu.be/0_Byw9UMn9g)
+* [DOTS Samples](https://github.com/Unity-Technologies/EntityComponentSystemSamples)
+  * [Misconceptions about DOTS and Entities](https://docs.google.com/document/d/18hFIQipNxTsKsWk9eRroRwkGgswWs6m40X8N4Kkjhy4)
+  * [Performance checklist](https://docs.google.com/document/d/1QQZz6xzmWpe6NMdL3t2o7RXmya6UFyl_Xgo3KPfGxzQ)
 
 # Cache
 * [Cold, Hard Cache Insomniacs Cache Simulator](https://youtu.be/SZOr0m-K5PQ)
