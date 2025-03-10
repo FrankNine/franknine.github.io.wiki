@@ -33,9 +33,10 @@
     * [The Misunderstood Genius of Super Mario Bros.](https://www.youtube.com/watch?v=flaEOp5cago)
   * 3D
     * [God of War Ragnarök Dodge](https://twitter.com/Strong_Badam/status/1646977395130523650)
-* Camera
+* Shadow
   * https://twitter.com/walaber/status/1687876174125699072  
     Tony Hawk's Pro Skater 1 + 2 在玩家起跳的瞬間會關掉正常光源的影子，改打一個比較方便判斷落點的影子。
+  * [Infinity Nikki: Mysterious Shadow Drop](https://simonschreibt.de/gat/infinity-nikki-shadow/)
 
 
 # QA 測試
