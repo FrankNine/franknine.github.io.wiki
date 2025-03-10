@@ -9,8 +9,6 @@
   * 中文翻譯：[[教程汇总+持续更新]Unity从入门到入坟——收藏这一篇就够了](https://zhuanlan.zhihu.com/p/151238164)
 * [Red Blob Games](https://www.redblobgames.com/)
 * [Song Ho OpenGL](http://www.songho.ca/opengl/index.html)
-* [Three.js Journey](https://threejs-journey.com/)
-  * 待確認
 
 # 光學
 * [Lights and Shadows](https://ciechanow.ski/lights-and-shadows/)
