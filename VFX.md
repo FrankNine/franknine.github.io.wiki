@@ -7,3 +7,4 @@
   * [ILM - Bringing the Transformers to Life](https://www.youtube.com/watch?v=RMoChbnx-LE)
   * [The Visual Effects of "Transformers: Dark of the Moon" Part 1](https://www.youtube.com/watch?v=HgoqPd9PeFg)
   * [The Visual Effects of "Transformers: Dark of the Moon" Part 2](https://www.youtube.com/watch?v=L7r5mz9aTlA)
+* [Walt Disney's MultiPlane Camera](https://www.youtube.com/watch?v=3YIR39KeJMk)
