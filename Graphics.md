@@ -90,6 +90,8 @@
 * [Quaternions and 3d rotation, explained interactively](https://youtu.be/zjMuIxRvygQ)
   * [Visualizing Quaternions An explorable video series](https://eater.net/quaternions)
   * 內插踩到 Gimble Lock 範例：[Most realistic graphics ever in Fifa history](https://www.reddit.com/r/FIFA/comments/9gms3n/most_realistic_graphics_ever_in_fifa_history/)
+* [Rediscovering Quaternions](https://jasonfantl.com/posts/Space-of-3D-Rotations/)
+  * [The Projective Plane RP2 Topology](https://www.youtube.com/watch?v=dBH-Id8VC3U)
 
 ## 其他
 * [THE SIMPLE YET POWERFUL MATH WE DON'T TALK ABOUT - a talk by FREYA HOLMER](https://youtu.be/R6UB7mVO3fY)
