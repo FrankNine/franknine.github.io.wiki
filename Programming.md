@@ -321,3 +321,14 @@
 * https://www.youtube.com/playlist?list=PLw0jj21rhfkMizvCNeY3YOHZwGSEPeMZy
 * [Programming as Theory Building](https://gist.github.com/onlurking/fc5c81d18cfce9ff81bc968a7f342fb1)
   * [Programming as Theory Building by Peter Naur](https://futureofcoding.org/episodes/061.html)
+
+# 工程
+* [Developer Experience at Uber with Gautam Korlam](https://www.youtube.com/watch?v=BSrx9y7npyg)
+  * Monorepo
+    * 對 Main 頻繁 Merge 的解法：[Submit Queue](https://www.uber.com/en-TW/blog/bypassing-large-diffs-in-submitqueue/)（Gitlab [Merge trains](https://docs.gitlab.com/ci/pipelines/merge_trains/)）
+  * 對內部使用者像外部用戶 Analytics，分析檔案編輯模式，檔案 bug 密度，開發者等待 Task 的時間長度等
+  * Survey 內部工程師量化分數
+  * Dev Pod，開發環境放入容器
+    * 開發機 Setup 腳本難以維護
+    * 容器內有 Code index cache/warmup
+  * 開 Office hour 給其他開發者
