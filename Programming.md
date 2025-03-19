@@ -331,4 +331,4 @@
   * Dev Pod，開發環境放入容器
     * 開發機 Setup 腳本難以維護
     * 容器內有 Code index cache/warmup
-  * 開 Office hour 給其他開發者
+  * 開 Office hour 給其他開發者，On-call 輪值
