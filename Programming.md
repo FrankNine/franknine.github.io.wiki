@@ -318,11 +318,12 @@
 # 歷史
 * [The Art of Code - Dylan Beattie](https://www.youtube.com/watch?v=6avJHaC3C2U)
   * [From ACK to ZOI](https://www.youtube.com/playlist?list=PLw0jj21rhfkMizvCNeY3YOHZwGSEPeMZy)
-* https://www.youtube.com/playlist?list=PLw0jj21rhfkMizvCNeY3YOHZwGSEPeMZy
-* [Programming as Theory Building](https://gist.github.com/onlurking/fc5c81d18cfce9ff81bc968a7f342fb1)
-  * [Programming as Theory Building by Peter Naur](https://futureofcoding.org/episodes/061.html)
 
 # 工程
+* [Programming as Theory Building](https://gist.github.com/onlurking/fc5c81d18cfce9ff81bc968a7f342fb1)
+  * [Programming as Theory Building by Peter Naur](https://futureofcoding.org/episodes/061.html)
+  * 程式周遭的知識為 Theory
+  * Theory 難以言傳或是用文件交辦，損失當初生產的團隊就損失 Theory 使得程式難以維護、擴充
 * [Developer Experience at Uber with Gautam Korlam](https://www.youtube.com/watch?v=BSrx9y7npyg)
   * Monorepo
     * 對 Main 頻繁 Merge 的解法：[Submit Queue](https://www.uber.com/en-TW/blog/bypassing-large-diffs-in-submitqueue/)（Gitlab [Merge trains](https://docs.gitlab.com/ci/pipelines/merge_trains/)）
@@ -332,3 +333,4 @@
     * 開發機 Setup 腳本難以維護
     * 容器內有 Code index cache/warmup
   * 開 Office hour 給其他開發者，On-call 輪值
+  * 當自己 Vender for Company，把內部工具當 Product 維護
