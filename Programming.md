@@ -305,7 +305,10 @@
     * Slope
     * Constant
   * O of line count or file size are different
-* https://twitter.com/BruceDawson0xB/status/1120381406700429312
+* https://web.archive.org/web/20210924101740/https://twitter.com/BruceDawson0xB/status/1120381406700429312
+  * > O(n^2) is the sweet spot of badly scaling algorithms: fast enough to make it into production, but slow enough to make things fall down once it gets there
+    * [How I cut GTA Online loading times by 70%](https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/)
+      * JSON parser 時間複雜度隨著遊戲營運，物品增加開始非線性成長
 
 # 紀錄片
 * [React.js: The Documentary](https://www.youtube.com/watch?v=8pDqJVdNa44)
