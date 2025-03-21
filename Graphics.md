@@ -221,3 +221,5 @@
 * https://twitter.com/aras_p/status/1524017264529399810
 ## 黑洞成像（1978）
 * https://twitter.com/br00t4lism/status/1481667163031277571
+## 定價
+* [For-Profit (Creative) Software](https://www.youtube.com/watch?v=I4mdMMu-3fc)
