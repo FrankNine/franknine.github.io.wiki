@@ -142,6 +142,7 @@
 * [The Only Unbreakable Law](https://youtu.be/5IUj1EZwpJY)
   * Conway's Law
   * 軟體架構會長得像公司人事組織架構，加上 Leagcy Code 帶進來的過往人事架構
+  * You ship your org chart to user
 * ["Clean" Code, Horrible Performance](https://www.youtube.com/watch?v=tD5NrevFtbU)
   * [Response to a Reporter Regarding "Clean Code, Horrible Performance"](https://www.computerenhance.com/p/response-to-a-reporter-regarding)
 * [Performance Excuses Debunked](https://www.youtube.com/watch?v=x2EOOJg8FkA)
