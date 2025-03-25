@@ -30,9 +30,10 @@
 ## CRT
 * [How a TV Works in Slow Motion - The Slow Mo Guys](https://youtu.be/3BJU2drrtCM?t=105)
 ## 晶片
-* [](https://twitter.com/russelbuck/status/1474108824961363971)
+* https://twitter.com/russelbuck/status/1474108824961363971
   * Decap 拆除晶片封裝，用顯微鏡觀察晶片以獲得模擬用資訊的示範
   * 找到硬體彩蛋
+* [So powerful, it's kind of ridiculous](https://www.abortretry.fail/p/so-powerful-its-kind-of-ridiculous)
 ## Input
 * [Smash Ultimate Input Lag Analysis (Button2Pixel)](https://youtu.be/FWqSODoookc)
 
