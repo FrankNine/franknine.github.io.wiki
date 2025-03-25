@@ -338,3 +338,6 @@
     * 容器內有 Code index cache/warmup
   * 開 Office hour 給其他開發者，On-call 輪值
   * 當自己 Vender for Company，把內部工具當 Product 維護
+
+# UI
+* [How Clay's UI Layout Algorithm Works](https://www.youtube.com/watch?v=by9lQvpvMIc)
