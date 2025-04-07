@@ -141,7 +141,7 @@
   * https://twitter.com/skateEA/status/1542539425405493248
 * This War of Mine
   * https://twitter.com/11bitstudios/status/1572603447802724353
-* Frontpunk
+* Frostpunk
   * https://twitter.com/11bitstudios/status/1572591665009012736
 * Firewatch
   * https://twitter.com/camposanto/status/920519186996170752
