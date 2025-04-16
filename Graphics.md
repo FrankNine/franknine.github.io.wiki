@@ -43,6 +43,7 @@
 # Z-Buffer
 * [Depth Precision Visualized](https://developer.nvidia.com/content/depth-precision-visualized)
 * [Learning to Love your Z-buffer.](https://www.sjbaker.org/steve/omniv/love_your_z_buffer.html)
+* [To Early-Z, or Not To Early-Z](https://therealmjp.github.io/posts/to-earlyz-or-not-to-earlyz/)
 
 # Shader
 * [The Book of Shaders](https://thebookofshaders.com/)
