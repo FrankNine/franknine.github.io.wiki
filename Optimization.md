@@ -15,6 +15,9 @@
 * [The Hidden Cost of Shader Instructions](https://interplayoflight.wordpress.com/2025/01/19/the-hidden-cost-of-shader-instructions/)
   * [不使用 atan2 Snap 45 度](https://twitter.com/iquilezles/status/1878967410272965053)
 
+# Pipeline
+* [GPU Gems Chapter 28. Graphics Pipeline Performance](https://developer.nvidia.com/gpugems/gpugems/part-v-performance-and-practicalities/chapter-28-graphics-pipeline-performance)
+
 # ECS
 * [Bob Nystrom - Is There More to Game Architecture than ECS?](https://youtu.be/JxI3Eu5DPwE)
 * [Understanding data-oriented design for entity component systems](https://youtu.be/0_Byw9UMn9g)
