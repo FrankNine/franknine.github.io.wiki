@@ -49,3 +49,5 @@
 * https://twitter.com/pochipochi_land/status/1847978117111156739
 * Balatro
   * https://twitter.com/LocalThunk/status/1811781611542687859
+* Expedition 33
+  * https://www.reddit.com/r/expedition33/comments/1kk6pbg/early_draft_trailer_for_the_game/
