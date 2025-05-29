@@ -168,6 +168,7 @@
         * Apply changes
         * All input = Compile Dep.
     * Commit precheck 有 10 ~ 15 min Build to 驗證時間
+* [Scaling Tools for Millions of Assets for 'Horizon Forbidden West'](https://gdcvault.com/play/1029305/Scaling-Tools-for-Millions-of)
 * 大竹 悠人
   * [Unity 2018-2019を見据えたDeNAのUnity開発のこれから](https://www.slideshare.net/dena_tech/unity-20182019denaunity-dena-techcon-2019)
     * https://www.youtube.com/watch?v=gCFmNZiOv9A
