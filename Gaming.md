@@ -31,8 +31,8 @@
 * [Nick Robinson](https://www.youtube.com/@babylonian)
   * [The best game Ubisoft won't let you play](https://youtu.be/RTkxzQDo0ng)
     * [Driver San Francisco](https://www.ubisoft.com/en-gb/game/driver-san-francisco)
-    * 附身到任意車輛能力
-    * 第二人稱關卡
+      * 附身到任意車輛能力
+      * 第二人稱關卡
   * [The Xbox's forgotten masterpiece](https://youtu.be/_BDClzHu-ho)
     * [Phantom Dust | Xbox](https://www.xbox.com/zh-TW/games/store/phantom-dust/9pcdnbhr11mr)
 * [Internet Historian](https://www.youtube.com/@InternetHistorian)
@@ -45,7 +45,7 @@
 * [AngeTheGreat](https://www.youtube.com/@angethegreat)
   * 汽車引擎數位模擬
 * [Coding Secrets](https://www.youtube.com/@CodingSecrets)
-  * Traveller's Tale創辦人Jon Burton的頻道，早期解析自己做過的遊戲程式，後來也會解析其他名作遊戲（都以Mega Drive遊戲為主）
+  * Traveller's Tale 創辦人Jon Burton的頻道，早期解析自己做過的遊戲程式，後來也會解析其他名作遊戲（都以Mega Drive遊戲為主）
 * [Displaced Gamers](https://www.youtube.com/@DisplacedGamers/videos)
   * 解析經典遊戲背後程式做法的頻道
 * [DidYouKnowGaming?](https://www.youtube.com/user/DYKGaming)
