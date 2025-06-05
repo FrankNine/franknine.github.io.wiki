@@ -342,6 +342,7 @@
   * O(repo) 的 Source Control (市面上所有的 Source Control) 都不適合管理 Monorepo，要是 O(change)
   * Target Determinator
   * 減少語言數量
+  * [Merge Queue](https://github.blog/news-insights/product-news/github-merge-queue-is-generally-available/)
 * [4x Code Performance with SIMD](https://youtu.be/Imj4ROIiMw0)
   * `-march`
   *  Array of Structure vs Structure of Array
