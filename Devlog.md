@@ -89,6 +89,7 @@
 * Hayaku 
   * https://twitter.com/Elk_sign/status/1614011906846789633
 * [The Origins of Braid](https://youtu.be/E7QRedzRE9E)
+* [Kenshi - Meet the Makers](https://youtu.be/ymYcXCl43-s)
 * [Heavens Vault](https://twitter.com/inkleStudios/status/1780147292617465883)
 * [SIGNALIS](https://twitter.com/laststarfarer/status/1798791066222797187)
 * [Legendary Games Chronicle: Final Fantasy](https://www3.nhk.or.jp/nhkworld/en/shows/3025132/)
