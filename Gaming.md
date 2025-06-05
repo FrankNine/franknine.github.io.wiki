@@ -120,6 +120,7 @@
 * [Cruelty Squad: A Guided Tour](https://youtu.be/cI7LUbKZtfM)
   * Cruelty Squad 可能是暗指資本主義，與妄想成為神的科技 CEO 們
 * [你熟悉的彈珠台遊戲其實只是閹割版的! 真正的完整版另有其人!](https://youtu.be/Rb5RA58lPco)
+  * [Why was Pinball removed from Windows Vista?](https://devblogs.microsoft.com/oldnewthing/20121218-00/?p=5803)
 * [Game Engines, False Claims, And A GMTK Response](https://youtu.be/mRXv7Gdt67A)
   * 遊戲引擎跟遊戲品質有沒有關係的討論
 * [How Flappy Bird Ruined Its Creators Life](https://youtu.be/jD3VJ5oesEY)
