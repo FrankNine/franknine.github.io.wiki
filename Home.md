@@ -19,7 +19,6 @@
     * [Blocktober](Blocktober)
     * [Motion Capture](Motion-Capture)
     * [Pixel Art](Pixel-Art)
-    * [Network](Network)
     * [Optimization](Optimization)
     * [Toolsmith](Toolsmith)
   * [Gaming](Gaming)
