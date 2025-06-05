@@ -43,6 +43,9 @@
   * https://twitter.com/walaber/status/1687876174125699072  
     Tony Hawk's Pro Skater 1 + 2 在玩家起跳的瞬間會關掉正常光源的影子，改打一個比較方便判斷落點的影子。
   * [Infinity Nikki: Mysterious Shadow Drop](https://simonschreibt.de/gat/infinity-nikki-shadow/)
+## 關卡設計
+* [The Hows and Whys of Level Design](http://www.hourences.com/product/the-hows-and-whys-of-level-design-2/)
+* [The Level Design Book](https://book.leveldesignbook.com/)
 
 
 # 自動化測試
