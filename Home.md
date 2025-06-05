@@ -11,8 +11,8 @@
 * 書籤
   * [Programming](Programming)
   * [Graphics](Graphics)
-    * [VFX](VFX)
     * [Animation](Animation)
+    * [VFX](VFX)
   * [Game Development](Game-Development)
     * [Devlog](Devlog)
     * [Prototype](Prototype)
@@ -26,8 +26,9 @@
   * [Gaming](Gaming)
     * [Retro](Retro)
   * [AI](AI)
-  * [管理](管理)
-  * [Business](Business)
+  * 商業
+    * [管理](管理)
+    * [Business](Business)
   * [雜項](雜項)
     * [核能](核能)
   * [寫作筆記](寫作筆記)
