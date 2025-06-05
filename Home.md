@@ -21,7 +21,6 @@
     * [Pixel Art](Pixel-Art)
     * [Network](Network)
     * [Optimization](Optimization)
-    * [Procedure](Procedure)
     * [Toolsmith](Toolsmith)
   * [Gaming](Gaming)
     * [Retro](Retro)
