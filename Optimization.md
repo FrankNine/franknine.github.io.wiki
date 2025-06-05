@@ -7,6 +7,18 @@
 * [Unite 2016 - Tools, Tricks and Technologies for Reaching Stutter Free 60 FPS in INSIDE](https://youtu.be/mQ2KTRn4BMI)
 * [Bringing Call of Duty to mobile - Unite Copenhagen](https://youtu.be/r-kICWS-XWI)
 * [Ori And The Will of the Wisps Switch Analysis: Inside An 'Impossible' Port](https://youtu.be/kH6wTpIObxE)
+* [Analyzing your application’s physical memory footprint using Memory Profiler](https://blog.unity.com/engine-platform/analyzing-physical-memory-footprint-using-memory-profiler)
+  * Memory State
+    * Committed：OS 派發了 Virtual Memory，但不一定有使用到 Physical Memory，沒有 Assignment 就 Lazily
+    * Resident: Access Virtual Memeory -> Page Fault -> 作業系統配給 Physical Memory
+    * Swap: 降低 Resident，移到 Page File 或是 Compressed Memory Storage
+    * Physical memory footprint = Application resident memory + Application compressed memory pages
+  * Memory Type
+    * Managed memory: C#
+    * Graphics memory (estimated): 從圖的長寬與壓縮格式推估
+    * Untracked: OS reported 但 Unity 沒有資訊，像是 Native Plugin
+    * Native memory -> Reserved memory: allocated by Unity Memory Manager but not used by any Unity object during capture
+* [Memory allocator customization](https://docs.unity3d.com/Manual/memory-allocator-customization.html)
 * Book
   * [Optimize your game performance for consoles and PCs in Unity](https://unity.com/resources/console-pc-game-performance-optimization-unity-6)
   * [Unity Performance Tuning Bible](https://github.com/CyberAgentGameEntertainment/UnityPerformanceTuningBible)
@@ -28,3 +40,6 @@
 
 # Cache
 * [Cold, Hard Cache Insomniacs Cache Simulator](https://youtu.be/SZOr0m-K5PQ)
+
+
+* [going fast is about doing less](https://youtu.be/5rb0vvJ7NCY)
