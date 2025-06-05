@@ -176,11 +176,11 @@
 * [Untangling Lifetimes: The Arena Allocator](https://www.rfleury.com/p/untangling-lifetimes-the-arena-allocator)
 * [Enter The Arena (Talk)](https://www.rfleury.com/p/enter-the-arena-talk)
 * [glibc malloc原理简析](https://www.openeuler.org/zh/blog/wangshuo/Glibc%20Malloc%20Principle/Glibc_Malloc_Principle.html)
-
 ## ECS
 * Sebastian Aaltonen https://twitter.com/sebaaltonen/status/1917457192027918356
 ## Unreal
 * [Unreal Engine powers Marvel Rivals to create a new multiverse of Marvel Heroes](https://www.unrealengine.com/en-US/developer-interviews/unreal-engine-powers-marvel-rivals-to-create-a-new-multiverse-of-marvel-heroes)
+* [On ABZÛ we ripped out multiplayer and lots of other cruft from AActor and UPrimitiveComponent](https://news.ycombinator.com/item?id=43618250)
 
 
 # 語言
