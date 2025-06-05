@@ -81,6 +81,7 @@
 
 
 # Pipeline
+* [The Legends of Runeterra CI/CD Pipeline](https://technology.riotgames.com/news/legends-runeterra-cicd-pipeline)
 * [Build systems a la carte: theory and practice](https://www.microsoft.com/en-us/research/publication/build-systems-a-la-carte/)
 * [大規模ゲーム開発における build 高速化と安定化](https://www.slideshare.net/dena_tech/build-87960933)
 * [Making Tools for Big Games](https://www.guerrilla-games.com/read/making-tools-for-big-games)
