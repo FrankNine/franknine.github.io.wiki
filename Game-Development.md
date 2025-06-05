@@ -1,5 +1,6 @@
 # 電子報
 * [Yucchiy's Note](https://blog.yucchiy.com/)
+  * Unity 技術週報
 
 
 # 課程
