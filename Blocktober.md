@@ -13,14 +13,11 @@
   * https://twitter.com/kurtmargenau/status/915653024214691841
   * https://twitter.com/nicholaslance/status/915343044236345344
   * https://twitter.com/thegreatbluebit/status/914579449038872576
-  * https://twitter.com/lizfiacco/status/915271588571865088
 * Uncharted: The Lost Legacy
   * https://twitter.com/PopRelics/status/1047929193525211136
 * Uncharted 3
   * https://twitter.com/thegreatbluebit/status/916334403638370304
   * https://twitter.com/thegreatbluebit/status/915108804567564289
-* The Last of Us Part I
-  * https://www.artstation.com/edgar_a_martinez
 * The Last of Us Part II
   * https://twitter.com/arnaldo42/status/1579537265927540736
   * https://medium.com/@arnaldo42/the-escape-brewery-1690f81ff1e
@@ -30,15 +27,10 @@
   * http://www.mikebarclay.co.uk/blocktober-2020/
   * https://twitter.com/PeteEllisGames/status/1319118465777557504
   * https://twitter.com/PeteEllisGames/status/1320224757955006467
+* The Last of Us Part I
+  * https://www.artstation.com/edgar_a_martinez
 * The Last of Us
   * https://twitter.com/Peter__Field/status/1052617388921942016
-* God of War
-  * https://twitter.com/cianmaher0/status/1572247496692477954
-  * https://twitter.com/CheetoBandeeto/status/1054426280920211456
-  * https://twitter.com/ozswald1/status/1050454017980026880
-  * https://twitter.com/CheetoBandeeto/status/1053029778276540416
-  * https://twitter.com/illermil/status/1050926665524637696
-  * [God of War – Midgard Mishaps](https://www.youtube.com/watch?v=H_gvG6fxnCo)
 * God of War Ragnarök
   * [God of War Ragnarök - Midgard Mishaps 2](https://www.youtube.com/watch?v=RrNx3f0Lu-Y)
   * https://twitter.com/jonmichael/status/1844099353310527599
@@ -46,6 +38,13 @@
   * https://twitter.com/jonmichael/status/1846657717508907016
   * https://twitter.com/dajoule/status/1844099337732964546
   * https://twitter.com/dajoule/status/1846657525112099223
+* God of War
+  * https://twitter.com/cianmaher0/status/1572247496692477954
+  * https://twitter.com/CheetoBandeeto/status/1054426280920211456
+  * https://twitter.com/ozswald1/status/1050454017980026880
+  * https://twitter.com/CheetoBandeeto/status/1053029778276540416
+  * https://twitter.com/illermil/status/1050926665524637696
+  * [God of War – Midgard Mishaps](https://www.youtube.com/watch?v=H_gvG6fxnCo)
 * The Witness
   * https://twitter.com/Orsi_Spanyol/status/915264334917287937
 * DmC
