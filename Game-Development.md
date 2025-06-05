@@ -94,43 +94,16 @@
 
 # Pipeline
 * [The Legends of Runeterra CI/CD Pipeline](https://technology.riotgames.com/news/legends-runeterra-cicd-pipeline)
-* [The Asset Build System of 'Far Cry 5'](https://www.gdcvault.com/play/1025264/The-Asset-Build-System-of)
-  * 
-    * Engine(Runtime) as Service
-      * Engine(Backend) Expose API 跟 Tool(Frontend) RPC
-      * C++ Engine RPC C# Tool
-      * Engine only use binary fromat from Build System
-    * Independent Modular Tools
+  * [Artifactory](https://jfrog.com/artifactory/) LFS
+* Dunia
+  * [The Asset Build System of 'Far Cry 5'](https://www.gdcvault.com/play/1025264/The-Asset-Build-System-of)
+    * Tool Engine decoupling
+      * Engine as a Service: Engine + Build Tool(Backend) Expose API ，和 Tool(Frontend) 間 Process RPC
+      * Engine 只用 Build Tool 產生的 Binary Format
     * Asset Build System
-    * Build System
-      * 將 Source asset 轉化為 Runtime 最佳化 Asset  
-        Binary，沒有多餘資訊
-      * Fast load, platform specific  
-        Best possible result for Runtime 
-      * Build：Set of build Actions  
-        Has dependnecy, produce output  
-        Graph of build action，Dependency 要先完成
-      * Dependency
+      * Dependency: Graph of Build Action，會決定 Build 的速度
         * Parallelization
-        * Incrementity
-      * Dependency Family
-        * Compile dependency
-          * Static
-          * Dynamic 需要 Discover
-        * Runtime dependency
-          * Discover on Build, only required to run
-          * Asset Ref
-    * Builder 是獨立 Process
-      * Run non-thread safe code
-      * Run not-trusted code
-    * Input (Cache Key)
-      * Node (file) name
-      * Version of processor
-      * Settings of processor
-      * CRC of source file content
-    * Output
-      * Package
-      * Runtime dependency list
+        * Incrementality
   * [Fast Iteration for Far Cry 4 - Optimizing Key Parts of the Dunia Pipeline](https://www.youtube.com/watch?v=AhmlFG1u1wE)
     * Compilation Time
       * [FASTBuild](https://www.fastbuild.org/docs/home.html)
