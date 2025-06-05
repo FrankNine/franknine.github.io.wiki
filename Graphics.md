@@ -27,6 +27,9 @@
   * 有中文字幕 by Owen
 * [A trip through the Graphics Pipeline 2011](https://fgiesen.wordpress.com/2011/07/09/a-trip-through-the-graphics-pipeline-2011-index/)
 * [Adreno™ Hardware Tutorial 1: Graphics Pipeline Overview](https://youtu.be/ynm0_EFYVhc)
+* [Optimizing Triangles for a Full-screen Pass](https://wallisc.github.io/rendering/2021/04/18/Fullscreen-Pass.html)
+  * Quad vs 超過螢幕的 Triangle
+  * Fragment Shader 2x2 單位啟動造成的消耗
 
 
 # IEEE 754 浮點數
