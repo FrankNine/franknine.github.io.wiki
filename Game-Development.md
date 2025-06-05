@@ -105,53 +105,8 @@
         * Parallelization
         * Incrementality
   * [Fast Iteration for Far Cry 4 - Optimizing Key Parts of the Dunia Pipeline](https://www.youtube.com/watch?v=AhmlFG1u1wE)
-    * Compilation Time
-      * [FASTBuild](https://www.fastbuild.org/docs/home.html)
-        * Parallelization
-          * 只有 Linked library 對接有 Dependency
-          * 避免太多 Process (超過 CPU Core) 相互 Trashing context
-        * Caching
-          * 消滅重複 Build Object file 的浪費
-        * Blobbing
-          * 將 `.cpp` 合併起來 Build 比單獨 Build 更快
-        * Distribution
-          * Preprocess 後送到其他機器
-      * Link Dependencies (Handled by FASTBuild，如果沒有改變 API)
-      * Batching Build 多平台
-      * Edit & Continue 被放棄，改用 DLL Hot Reload
-      * Incremental Linking 實驗中
-    * Nightly Build (Data Build)
-      * Profiling (Understanding)
-        * Multi-process (Process isolation) Multi-machine profiling
-        * Remote Profiling (Instrument all sub-process)
-      * Resource Caching (全團隊分享)
-        * Nightly Build 每天 Flush Cahce 一次作為標準
-        * Editor JIT access Built binary
-    * Package System
-        * RTPAL
-          * Steam Pipe 
-            * Differential Uploads
-            * Sliced ISO
-          * 有自己檔案格式知識能做到更好
-            * 檔案邊界
-            * 資源重複位置
-            * 改動清單
-          * 解方
-            * 切割大檔案
-            * Hash
-            * 製造 Manifest
-            * 比對 Manifest，Relink Package
-            * Package 越小 Cache 歷史可以越大
-        * Stream package part in demand
-          * Virtualize File System
-        * RedHat Gluster
-    * Local Change
-      * Patching workflow
-        * Detect changes
-        * Packaging changes
-        * Apply changes
-        * All input = Compile Dep.
-    * Commit precheck 有 10 ~ 15 min Build to 驗證時間
+    * Compilation Time: [FASTBuild](https://www.fastbuild.org/docs/home.html)
+    * RTPAL : Manifest Syncing File System
 * Decima
   * [Scaling Tools for Millions of Assets for 'Horizon Forbidden West'](https://gdcvault.com/play/1029305/Scaling-Tools-for-Millions-of)
     * Asset Database
