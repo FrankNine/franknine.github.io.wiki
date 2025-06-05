@@ -346,6 +346,7 @@
 * [4x Code Performance with SIMD](https://youtu.be/Imj4ROIiMw0)
   * `-march`
   *  Array of Structure vs Structure of Array
+* GTA 開發沒有 Code Review https://twitter.com/bmcnett/status/1904519591633584168
 
 # UI Layout
 * [How Clay's UI Layout Algorithm Works](https://youtu.be/by9lQvpvMIc)
