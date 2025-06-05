@@ -94,8 +94,6 @@
 
 # Pipeline
 * [The Legends of Runeterra CI/CD Pipeline](https://technology.riotgames.com/news/legends-runeterra-cicd-pipeline)
-
-* [Making Tools for Big Games](https://www.guerrilla-games.com/read/making-tools-for-big-games)
 * [The Asset Build System of 'Far Cry 5'](https://www.gdcvault.com/play/1025264/The-Asset-Build-System-of)
   * 
     * Engine(Runtime) as Service
@@ -181,6 +179,7 @@
         * Apply changes
         * All input = Compile Dep.
     * Commit precheck 有 10 ~ 15 min Build to 驗證時間
+* [Making Tools for Big Games](https://www.guerrilla-games.com/read/making-tools-for-big-games)
 * [Scaling Tools for Millions of Assets for 'Horizon Forbidden West'](https://gdcvault.com/play/1029305/Scaling-Tools-for-Millions-of)
   * Asset Database
     * Query `.CoreText` Metadata 的樹狀結構
