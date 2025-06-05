@@ -19,6 +19,7 @@
     * Untracked: OS reported 但 Unity 沒有資訊，像是 Native Plugin
     * Native memory -> Reserved memory: allocated by Unity Memory Manager but not used by any Unity object during capture
 * [Memory allocator customization](https://docs.unity3d.com/Manual/memory-allocator-customization.html)
+* [Unity Developer Summit: Performance Tips & Tricks from a Unity Consultant](https://gdcvault.com/play/1035397/Unity-Developer-Summit-Performance-Tips)
 * Book
   * [Optimize your game performance for consoles and PCs in Unity](https://unity.com/resources/console-pc-game-performance-optimization-unity-6)
   * [Unity Performance Tuning Bible](https://github.com/CyberAgentGameEntertainment/UnityPerformanceTuningBible)
