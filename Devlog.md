@@ -5,11 +5,16 @@
   * [Mars After Midnight](https://dukope.itch.io/mars-after-midnight/devlog/506740/sound-design)
 * [Topic: Leilani's Island](https://forums.tigsource.com/index.php?topic=46289.0)
   * 神級 2D Platformer Devlog
-* [Chicory](https://threadreaderapp.com/thread/1404509340569006081.html)
 * Sebastian Lague's Tiny Geography Game
   * [I Tried Creating a Game Using Real-World Geographic Data](https://youtu.be/sLqXFF8mlEU)
   * [Trying to Improve My Geography Game with More Real-World Data](https://youtu.be/UXD97l7ZT0w)
   * [Polishing and Releasing My Tiny Geography Game](https://youtu.be/pNp4ug5F6To)
+* Luke Muscat
+  * [How I designed Fruit Ninja](https://youtu.be/St5v2uI-Nis)
+  * [How I designed Jetpack Joyride](https://youtu.be/mxHkXADm3gU)
+* Double Fine
+  * [Double Fine Adventure!](https://www.youtube.com/playlist?list=PLIhLvue17Sd7F6pU2ByRRb0igiI-WKk3D)
+  * [PsychOdyssey](https://www.youtube.com/playlist?list=PLIhLvue17Sd70y34zh2erWWpMyOnh4UN_)
 * Xbox
   * [Xbox Pioneers: Creativity & Innovation — Past, Present & Future](https://youtu.be/tadtqchbbh0)
   * [Power On: The Story of Xbox](https://www.youtube.com/watch?v=AJYsA1jXf60&list=PL0il2l-B_WwadxfTkK3-NLoYNcQEHdBGO)
@@ -34,11 +39,18 @@
   * [PS4『God of War』戰神再起紀錄片(繁體中文字幕版)](https://youtu.be/SxgIFnD3b6w)
   * 到 Ascension 市調顯示人們已經厭煩了打打殺殺的 Kratos
   * 被取消的《Internal-7》畫面與介紹
+* Hi-Fi RUSH
+  * [『Hi-Fi RUSH』のリズムアクションはどうやって生まれたのか！？ | UNREAL FEST 2023 TOKYO](https://youtu.be/seX058XBh-w)
+  * [『Hi-Fi RUSH』開発事例 グラフィックスと最適化紹介 | UNREAL FEST 2023 TOKYO](https://youtu.be/gb7qXLnlaB4)
+* [happy cake day, 5 years of gamedev will kill you](https://imgur.com/gallery/bGLAQ)
+  * [All Systems No: Learning from the Doomed Launch of Brigador](https://youtu.be/qUsuusNLxik)
+  * [Brigador Review](https://youtu.be/5bp3ivWv7Vs)
 * [t3ssel8r](https://www.youtube.com/@t3ssel8r)
   * [Designing a Better Aim Assist for 2D Games](https://youtu.be/yGci-Lb87zs)
 * [aarthificial](https://www.youtube.com/@aarthificial)
   * [Pixel Art Animation. Reinvented - Astortion Devlog #26](https://youtu.be/HsOKwUwL1bE)
-* [Blizzcon 開發影像](https://www.youtube.com/c/progammer)
+* GMTK
+  * [What it's like to release a game on Steam](https://youtu.be/5ycSvC0ZM0k)
 * [Moon Game Studios](https://www.youtube.com/user/MoonGameStudios)
   * Ori、No Rest for the Wicked
 * [What it Takes to Make a Game by Yourself](https://dillonshook.com/what-it-takes-to-make-a-game-by-yourself/)
@@ -49,26 +61,18 @@
 * [对话《失落迷城：群星的诅咒》制作人：在游戏中复刻快乐](http://www.chuapp.com/article/289064.html)
 * [Atlantic 41](https://stephanrewind.itch.io/atlantic-41/devlog)
 * [How we make a game called Hidden Folks](https://imgur.com/gallery/2l6af)
-* [happy cake day, 5 years of gamedev will kill you](https://imgur.com/gallery/bGLAQ)
-  * [All Systems No: Learning from the Doomed Launch of Brigador](https://youtu.be/qUsuusNLxik)
-  * [Brigador](https://store.steampowered.com/app/274500)
-  * [Brigador Review](https://youtu.be/5bp3ivWv7Vs)
-* Luke Muscat
-  * [How I designed Fruit Ninja](https://youtu.be/St5v2uI-Nis)
-  * [How I designed Jetpack Joyride](https://youtu.be/mxHkXADm3gU)
-* [3日後に命運が決まる、パルワールドという偶然の物語](https://note.com/pocketpair/n/n54f674cccc40)
-  * Palworld
-* Hayaku https://twitter.com/Elk_sign/status/1614011906846789633
-* Hi-Fi RUSH
-  * [『Hi-Fi RUSH』のリズムアクションはどうやって生まれたのか！？ | UNREAL FEST 2023 TOKYO](https://youtu.be/seX058XBh-w)
-  * [『Hi-Fi RUSH』開発事例 グラフィックスと最適化紹介 | UNREAL FEST 2023 TOKYO](https://youtu.be/gb7qXLnlaB4)
+* [Chicory](https://threadreaderapp.com/thread/1404509340569006081.html)
+* Palworld
+  * [3日後に命運が決まる、パルワールドという偶然の物語](https://note.com/pocketpair/n/n54f674cccc40)
+    * [3天后决定命运，一个名为 Palworld（幻兽帕鲁）的偶然故事](https://zhuanlan.zhihu.com/p/679611282)
+* Hayaku 
+  * https://twitter.com/Elk_sign/status/1614011906846789633
 * [The Origins of Braid](https://youtu.be/E7QRedzRE9E)
 * [Heavens Vault](https://twitter.com/inkleStudios/status/1780147292617465883)
 * [SIGNALIS](https://twitter.com/laststarfarer/status/1798791066222797187)
 * [Legendary Games Chronicle: Final Fantasy](https://www3.nhk.or.jp/nhkworld/en/shows/3025132/)
 * [Making Neva | Behind the Schemes with Nomada](https://youtu.be/lpwoc1bqN3U)
 * [Critter Crosser](https://www.youtube.com/@RujiKtheComatose/videos)
-* GMTK
-  * [What it's like to release a game on Steam](https://youtu.be/5ycSvC0ZM0k)
 * [Project Feline Devlog](https://youtu.be/e54VbphftBM)
-* [how does an indie game get made?](https://youtu.be/v=69Ukg2BqIk0)
+* [how does an indie game get made?](https://youtu.be/69Ukg2BqIk0)
+* [Blizzcon 開發影像](https://www.youtube.com/c/progammer)
