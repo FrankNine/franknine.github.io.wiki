@@ -49,6 +49,9 @@
   * [Designing a Better Aim Assist for 2D Games](https://youtu.be/yGci-Lb87zs)
 * [aarthificial](https://www.youtube.com/@aarthificial)
   * [Pixel Art Animation. Reinvented - Astortion Devlog #26](https://youtu.be/HsOKwUwL1bE)
+* Splitter Critters 
+  * https://twitter.com/jesseringrose/status/839284344879366145
+  * https://twitter.com/jesseringrose/status/829525328393416704
 * GMTK
   * [What it's like to release a game on Steam](https://youtu.be/5ycSvC0ZM0k)
 * [Moon Game Studios](https://www.youtube.com/user/MoonGameStudios)
