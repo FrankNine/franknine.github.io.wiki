@@ -182,6 +182,15 @@
         * All input = Compile Dep.
     * Commit precheck 有 10 ~ 15 min Build to 驗證時間
 * [Scaling Tools for Millions of Assets for 'Horizon Forbidden West'](https://gdcvault.com/play/1029305/Scaling-Tools-for-Millions-of)
+  * Asset Database
+    * Query `.CoreText` Metadata 的樹狀結構
+    * 自製 Database 取代 SQLite 儲存 Serialize 成 Binary 的樹狀結構
+  * Content Loading
+    * Global Store: 高速全公司共用的 In-memory key-value store
+    * Asset Partial Deterministic Build
+  * 協同
+    * Global Store Server 更新 Asset Database
+    * Asset Streaming by Asset Database Index
 * DeNA
   * [大規模ゲーム開発における build 高速化と安定化](https://www.slideshare.net/dena_tech/build-87960933)
     * git 歷史推導 AssetBundle Rebuild 範圍
@@ -197,11 +206,13 @@
 * [The Golden Rule of Game Promotion: No One Cares About Your Game](https://www.youtube.com/watch?v=-341jEXj-iI)
 * [如何讓日本一線媒體報導你的遊戲？](https://medium.com/@sigono/%E5%A6%82%E4%BD%95%E8%AE%93%E6%97%A5%E6%9C%AC%E4%B8%80%E7%B7%9A%E5%AA%92%E9%AB%94%E5%A0%B1%E5%B0%8E%E4%BD%A0%E7%9A%84%E9%81%8A%E6%88%B2-b01f213d3954)
 
-# 入門
+
+# 行業入門
 * [Make and release lots of small games before making a big one](https://tylerglaiel.substack.com/p/make-and-release-lots-of-small-games)
 
+
 # Burnout
-* [Occupational Burnout in Games: Causes, Impact, and Solutions](https://www.youtube.com/watch?v=xvAS6Req0q8)
+* [Occupational Burnout in Games: Causes, Impact, and Solutions](https://youtu.be/xvAS6Req0q8)
 * [Occupational Burnout in Games 2024: Causes, Impact, and Solutions](https://gdcvault.com/play/1034252/Occupational-Burnout-in-Games-2024)
 
 
@@ -229,11 +240,12 @@
 ## Unreal
 * [Unreal Engine powers Marvel Rivals to create a new multiverse of Marvel Heroes](https://www.unrealengine.com/en-US/developer-interviews/unreal-engine-powers-marvel-rivals-to-create-a-new-multiverse-of-marvel-heroes)
 
-# Rust
+
+# 語言
+## Rust
 * [Leaving Rust gamedev after 3 years](https://loglog.games/blog/leaving-rust-gamedev/)
   * https://news.ycombinator.com/item?id=40172033
-
-# Lisp
+## Lisp
 * [Lisp based scripting in Unity 3D](https://docs.google.com/document/u/0/d/13kocjneV_tprPBXm6q63QQnCqmofRMBCJ8qjzHmxvgk/pub)
 * [Making Crash Bandicoot – GOOL – part 9](https://all-things-andy-gavin.com/2011/03/12/making-crash-bandicoot-gool-part-9/)
   * [Crash Bandicoot Co-Creator Andy Gavin: Extended Interview | Ars Technica](https://youtu.be/pSHj5UKSylk?t=5892)
@@ -242,6 +254,7 @@
 * [State-Based Scripting in Uncharted 2: Among Thieves](https://www.slideshare.net/slideshow/statebased-scripting-in-uncharted-2-among-thieves/7093984)
 * [dc-disassemble.py](https://gist.github.com/aerosoul94/3a2da3cdbef11f4031f19b2a6feaeb5c)
 * [Unsynced: The Last of Us Melee System](https://youtu.be/Ox2H3kUQByo?t=2126)
+
 
 # Roundtable
 * [【珍贵录音】上海游戏圈老板们密谋如何教大伟哥做人](https://www.bilibili.com/video/BV1sP4y1F7xa)
@@ -267,15 +280,18 @@
 * [Kingdom Come: Deliverance II NPC 撿拾行為](https://twitter.com/BlueX_ow/status/1890444455028600836)
   * [玩家實驗《天國降臨：救贖2》NPC身份地位有行為差別，貴族不屑便宜貨，乞丐什麼都撿](https://www.4gamers.com.tw/news/detail/70232/-kingdom-come-deliverance-2-showing-npcs-scavenging-and-a-dev-explaining)
 
+
 # Architecture
 * [Alexey Merzlikin - Architecture Behind Our Most Popular Unity Games](https://www.youtube.com/watch?v=-TlQAm8IZp4)
   * 類似 Rayark 的 Generator Pattern
   * [gamedev.center](https://gamedev.center/)
 
+
 # Wave Function Collapse
 * [How Townscaper Works: A Story Four Games in the Making | AI and Games](https://youtu.be/_1fvJ5sHh6A)
   * 文字版：[How Townscaper Works: A Story Four Games in the Making](https://www.gamedeveloper.com/blogs/how-townscaper-works-a-story-four-games-in-the-making)
 * [Oskar Stalberg - Wave Function Collapse in Bad North](https://youtu.be/0bcZb-SsnrA)
+
 
 # UGC
 ## Dreams
