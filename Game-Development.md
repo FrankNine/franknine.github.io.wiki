@@ -61,7 +61,7 @@
 
 # 音效
 * ['Unpacking': The Fun Behind the Foley](https://youtu.be/mA4nZQA2wrs)
-  * REAPER 音效切分、Wwise 匯入
+  * [REAPER](https://www.reaper.fm/) 音效切分、Wwise 匯入
   * Google Sheet 標記、Unity 匯入 CSV、Editor 驗證
   * 家族事業
 * [FMOD Celeste](https://www.fmod.com/docs/2.02/studio/appendix-a-celeste.html)
