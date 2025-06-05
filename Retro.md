@@ -60,3 +60,4 @@
 * [The History of Super Mario Bros Warpless World Records](https://youtu.be/JCRKUuhGC1A)
 * [Super Mario Bros: The Human Limit](https://youtu.be/7rIJNT7dCmE)
 * [TASBot plays Brain Age by micro500, xy2_ in 20:06 - Awesome Games Done Quick 2016](https://youtu.be/mSFHKAvTGNk?t=1008)
+  * 腦鍛筆觸偵測演算法解釋：[Brain Age Train Your Brain In Minutes ADay](https://tasvideos.org/GameResources/DS/BrainAgeTrainYourBrainInMinutesADay)
