@@ -120,6 +120,10 @@
       * Asset Streaming by Asset Database Index
   * [UIPainter: Tile-Based Rendering in One Draw Call](https://youtu.be/U_MnhTuT_l8)
   * [Making Tools for Big Games](https://www.guerrilla-games.com/read/making-tools-for-big-games)
+* [The Data Building Pipeline of 'Overwatch'](https://gdcvault.com/play/1024019/The-Data-Building-Pipeline-of)
+  * Deterministic Build
+  * > Today our average "get new build" is around 2.5 minutes, and our "full/everything build" is minimum 20m.
+    https://twitter.com/DaytimeCoder/status/1185270427410583553
 * DeNA
   * [大規模ゲーム開発における build 高速化と安定化](https://www.slideshare.net/dena_tech/build-87960933)
     * git 歷史推導 AssetBundle Rebuild 範圍
