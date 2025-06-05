@@ -12,6 +12,9 @@
 * [Red Blob Games](https://www.redblobgames.com/)
 * [Song Ho OpenGL](http://www.songho.ca/opengl/index.html)
 
+# 教學作家
+* [Bartosz Ciechanowski](https://ciechanow.ski/)
+* [Sebastian Lague](https://www.youtube.com/@SebastianLague)
 
 # 光學
 * [Lights and Shadows](https://ciechanow.ski/lights-and-shadows/)
