@@ -45,6 +45,8 @@
 * [happy cake day, 5 years of gamedev will kill you](https://imgur.com/gallery/bGLAQ)
   * [All Systems No: Learning from the Doomed Launch of Brigador](https://youtu.be/qUsuusNLxik)
   * [Brigador Review](https://youtu.be/5bp3ivWv7Vs)
+* Bionic Bay
+  * [Bionic Bay 銷售數據資料](https://www.notion.so/Bionic-Bay-1fcc394fe22080b885f1c9111fd3dfcc)
 * [t3ssel8r](https://www.youtube.com/@t3ssel8r)
   * [Designing a Better Aim Assist for 2D Games](https://youtu.be/yGci-Lb87zs)
 * [aarthificial](https://www.youtube.com/@aarthificial)
