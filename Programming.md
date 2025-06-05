@@ -1,5 +1,5 @@
 # 講者推薦
-## 一切的根源：SICP
+## Structure and Interpretation of Computer Programs
 * [SICP 中文字幕（1986）](https://www.youtube.com/watch?v=IcZSFewqr9k&list=PLkEwH_Z2WOlppy8oUfrGwFVlOuKyo3RO_)
   * [《计算机程序的结构和解释》公开课 翻译项目](https://github.com/DeathKing/Learning-SICP)
 * [Structure and Interpretation of Computer Programs](https://web.mit.edu/6.001/6.037/sicp.pdf)
@@ -141,11 +141,11 @@
     > * 文件記錄做過的事，而非訂死要做的事
 * [The Only Unbreakable Law](https://youtu.be/5IUj1EZwpJY)
   * Conway's Law
-  * 軟體架構會長得像公司人事組織架構，加上 Leagcy Code 帶進來的過往人事架構
+  * 軟體架構會長得像公司人事組織架構，加上 Legacy Code 帶進來的過往人事架構
   * You ship your org chart to user
-* ["Clean" Code, Horrible Performance](https://www.youtube.com/watch?v=tD5NrevFtbU)
+* ["Clean" Code, Horrible Performance](https://youtu.be/tD5NrevFtbU)
   * [Response to a Reporter Regarding "Clean Code, Horrible Performance"](https://www.computerenhance.com/p/response-to-a-reporter-regarding)
-* [Performance Excuses Debunked](https://www.youtube.com/watch?v=x2EOOJg8FkA)
+* [Performance Excuses Debunked](https://youtu.be/watch?v=x2EOOJg8FkA)
   * 以 Facebook 為例
   * 雖然 Facebook 持續 Rewrite 求效能，但是不是也是低效能的東西先讓他們出 Feature 活下來才有後面的求效能？
 * [Twenty Minutes of Reasons to Use the RemedyBG Debugger](https://youtu.be/r9eQth4Q5jg)
@@ -166,7 +166,7 @@
 * [On rebooting: the unreasonable effectiveness of turning computers off and on again](https://keunwoo.com/notes/rebooting/)
   * 當程式進入 "不預期" 的錯誤狀態，程式設計師沒有準備相應的錯誤處理程序時，唯一合理的行為就是洗掉狀態重來
   * "不預期" 與 "Jazz" 的類比，Jazz 有指定要即興發揮的橋段  
-    "Play whatever you want" from [Genesis Noir: Bringing Jazz Improvisation To Gaming](https://www.youtube.com/watch?v=enccMn3LObU)  
+    "Play whatever you want" from [Genesis Noir: Bringing Jazz Improvisation To Gaming](https://youtu.be/enccMn3LObU)  
     [[https://user-images.githubusercontent.com/1787738/180506016-1b147779-9143-4be6-8596-6bf61128c041.png|width=500px]]
   * 但是即興是不合理的行為（例如 Unity 吃到 Managed Exception 還會繼續跑）
   * 重啟有粒度之分，當 Function local state 爛掉重新呼叫即可、Global state 爛掉重啟程式就好、OS 狀態壞掉要重開機、傷到開機區就要重灌了，有這種粒度之分
@@ -312,10 +312,10 @@
       * JSON parser 時間複雜度隨著遊戲營運，物品增加開始非線性成長
 
 # 紀錄片
-* [React.js: The Documentary](https://www.youtube.com/watch?v=8pDqJVdNa44)
+* [React.js: The Documentary](https://youtu.be/8pDqJVdNa44)
   * https://twitter.com/aaefiikmnnnr/status/1644345389204795398  
     React 的訪談紀錄片，算是蠻完整記錄一個新的 Library 如何在公司體系存活下來、由少量的先行者說服公司投資人力、在 Library 之外完善 Documentation 以求 Buy-in、撐過公司使用既有技術的人的阻力、開源（不太順利）、最後到慢慢改變與外界互動方式建立起社群的過程。
-* [Kubernetes: The Documentary](https://www.youtube.com/watch?v=BE77h7dmoQU) [Part 2](https://www.youtube.com/watch?v=318elIq37PE)
+* [Kubernetes: The Documentary](https://youtu.be/BE77h7dmoQU) [Part 2](https://youtu.be/318elIq37PE)
   * 最接近使用者的 Orchestration 介面最有價值
   * 成立 Cloud Native 基金會避免原來條款寫要給 Google Re-license 權利造成 Contributor 遲疑
 
@@ -338,6 +338,13 @@
     * 容器內有 Code index cache/warmup
   * 開 Office hour 給其他開發者，On-call 輪值
   * 當自己 Vender for Company，把內部工具當 Product 維護
+* [The Ingredients of a Productive Monorepo](https://blog.swgillespie.me/posts/monorepo-ingredients/)
+  * O(repo) 的 Source Control (市面上所有的 Source Control) 都不適合管理 Monorepo，要是 O(change)
+  * Target Determinator
+  * 減少語言數量
+* [4x Code Performance with SIMD](https://youtu.be/Imj4ROIiMw0)
+  * `-march`
+  *  Array of Structure vs Structure of Array
 
-# UI
-* [How Clay's UI Layout Algorithm Works](https://www.youtube.com/watch?v=by9lQvpvMIc)
+# UI Layout
+* [How Clay's UI Layout Algorithm Works](https://youtu.be/by9lQvpvMIc)
