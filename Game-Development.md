@@ -58,6 +58,12 @@
   * LLM 操作遊戲
 * [Dodging Bullets: Lightweight Automated Testing in Rollerdrome](https://youtu.be/e9dsX_VEz28)
   * [Automated Testing Rollerdrome](https://trello.com/c/29lC43Wj/136-dodging-bullets-lightweight-automated-testing-in-rollerdrome-andrew-fray-develop-2023)
+* [兼任でもコンバートから通しプレイまで自動化。Jenkinsを中心に構築した『Xenoblade3（ゼノブレイド3）』の自動化の取り組み](https://gamemakers.jp/article/2023_02_08_27985/)
+  * Log 視覺化，Elasticsearch
+  * Python MsgPack RPC 操作遊戲本體
+* [リアルタイムリモートデバッグ環境によるゲーム開発イテレーションの高速化](https://www.slideshare.net/dena_tech/real-time-remote-debugging)
+  * gRPC 控制安裝在手機上的 Build
+  * Unity gRPC Build Patch: https://github.com/grpc/grpc/issues/22485#issuecomment-933666885
 
 
 # 音效
@@ -83,14 +89,10 @@
 
 # Pipeline
 * [The Legends of Runeterra CI/CD Pipeline](https://technology.riotgames.com/news/legends-runeterra-cicd-pipeline)
-* [大規模ゲーム開発における build 高速化と安定化](https://www.slideshare.net/dena_tech/build-87960933)
-  * git 歷史推導 AssetBundle Rebuild 範圍
+
 * [Making Tools for Big Games](https://www.guerrilla-games.com/read/making-tools-for-big-games)
-* [兼任でもコンバートから通しプレイまで自動化。Jenkinsを中心に構築した『Xenoblade3（ゼノブレイド3）』の自動化の取り組み](https://gamemakers.jp/article/2023_02_08_27985/)
-  * Log 視覺化，Elasticsearch
-  * Python MsgPack RPC 操作遊戲本體
-* Remi Quenin
-  * [The Asset Build System of 'Far Cry 5'](https://www.gdcvault.com/play/1025264/The-Asset-Build-System-of)
+* [The Asset Build System of 'Far Cry 5'](https://www.gdcvault.com/play/1025264/The-Asset-Build-System-of)
+  * 
     * Engine(Runtime) as Service
       * Engine(Backend) Expose API 跟 Tool(Frontend) RPC
       * C++ Engine RPC C# Tool
@@ -175,15 +177,14 @@
         * All input = Compile Dep.
     * Commit precheck 有 10 ~ 15 min Build to 驗證時間
 * [Scaling Tools for Millions of Assets for 'Horizon Forbidden West'](https://gdcvault.com/play/1029305/Scaling-Tools-for-Millions-of)
-* 大竹 悠人
+* DeNA
+  * [大規模ゲーム開発における build 高速化と安定化](https://www.slideshare.net/dena_tech/build-87960933)
+    * git 歷史推導 AssetBundle Rebuild 範圍
   * [Unity 2018-2019を見据えたDeNAのUnity開発のこれから](https://www.slideshare.net/dena_tech/unity-20182019denaunity-dena-techcon-2019)
-    * https://www.youtube.com/watch?v=gCFmNZiOv9A
-    * AssetBundle 依照 git 歷史部分建置
-  * [Deep-Dive into Scriptable Build Pipeline](https://www.youtube.com/watch?v=iCrgOOFobng)
+    * https://youtu.be/gCFmNZiOv9A
+  * [Deep-Dive into Scriptable Build Pipeline](https://youtu.be/iCrgOOFobng)
   * [PCにあるアセットを 実機からホットリロードする](https://speakerdeck.com/dena_tech/pcniaruasetutowo-shi-ji-karahotutorirodosuru)
-  * [リアルタイムリモートデバッグ環境によるゲーム開発イテレーションの高速化](https://www.slideshare.net/dena_tech/real-time-remote-debugging)
-    * gRPC 控制安裝在手機上的 Build
-    * https://github.com/grpc/grpc/issues/22485#issuecomment-933666885
+    * Aladin / Abdool
   * [モバイルゲームを支えるリソース管理基盤のつくりかた](https://speakerdeck.com/dena_tech/techcon2021-10)
 
 
