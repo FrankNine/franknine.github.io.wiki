@@ -208,9 +208,9 @@
 # 引擎
 * [CUSTOM GAME ENGINES: A Small Study](https://gist.github.com/raysan5/909dc6cf33ed40223eb0dfe625c0de74)
 * [Tyler Glaiel - Open Source libraries I use in my game engine and really like a lot](https://twitter.com/TylerGlaiel/status/1642625030940131328)
-* [Game Development Post-Unity](https://www.computerenhance.com/p/game-development-post-unity)
 * [flibit_unreal_unity](https://gist.github.com/flibitijibibo/035087d8736441786b10e8c3879d50dd)
-* [Port a Unity Game to Your Own Engine](https://www.altdevarts.com/p/port-a-unity-game-to-your-own-engine)
+* Casey Muratori: [Game Development Post-Unity](https://www.computerenhance.com/p/game-development-post-unity)
+* Mike Acton: [Port a Unity Game to Your Own Engine](https://www.altdevarts.com/p/port-a-unity-game-to-your-own-engine)
 * [On Evaluating Godot](https://caseyyano.com/on-evaluating-godot-b35ea86e8cf4)
 ## Timestep
 * [Fix Your Timestep!](https://gafferongames.com/post/fix_your_timestep/)
