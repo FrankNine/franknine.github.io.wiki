@@ -82,10 +82,12 @@
 
 # Pipeline
 * [The Legends of Runeterra CI/CD Pipeline](https://technology.riotgames.com/news/legends-runeterra-cicd-pipeline)
-* [Build systems a la carte: theory and practice](https://www.microsoft.com/en-us/research/publication/build-systems-a-la-carte/)
 * [大規模ゲーム開発における build 高速化と安定化](https://www.slideshare.net/dena_tech/build-87960933)
+  * git 歷史推導 AssetBundle Rebuild 範圍
 * [Making Tools for Big Games](https://www.guerrilla-games.com/read/making-tools-for-big-games)
 * [兼任でもコンバートから通しプレイまで自動化。Jenkinsを中心に構築した『Xenoblade3（ゼノブレイド3）』の自動化の取り組み](https://gamemakers.jp/article/2023_02_08_27985/)
+  * Log 視覺化，Elasticsearch
+  * Python MsgPack RPC 操作遊戲本體
 * Remi Quenin
   * [The Asset Build System of 'Far Cry 5'](https://www.gdcvault.com/play/1025264/The-Asset-Build-System-of)
     * Engine(Runtime) as Service
