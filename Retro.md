@@ -1,5 +1,6 @@
 # General
 * [The 8-Bit Guy](https://www.youtube.com/c/The8BitGuy)
+  * [How Old School Computers and Games Work, The 8-Bit Guy](https://www.youtube.com/playlist?list=PLfABUWdDse7bfBp4HvkN_RSKdXygMO71Z)
 * [LGR](https://www.youtube.com/user/phreakindee)
 * [GameHut](https://www.youtube.com/c/GameHut)
 * [Modern Vintage Gamer](https://www.youtube.com/c/ModernVintageGamer)
@@ -12,6 +13,7 @@
   * 如何在有限的計算力下做魂斗羅的彈幕碰撞偵測
   * 如何得到亂數
 * [Displaced Gamers](https://www.youtube.com/c/DisplacedGamers)
+  * 解析經典遊戲背後程式做法的頻道
 * [Retro Game Mechanics Explained](https://www.youtube.com/c/RetroGameMechanicsExplained)
 * [stacksmashing](https://www.youtube.com/c/stacksmashing)
 * [我為什麼要把《惡魔城X：月下夜想曲》逆移植到世嘉MD？我是怎么做的？](https://youtu.be/28D0c56oBKE)
@@ -21,22 +23,24 @@
 
 # Graphics
 * [電玩畫質簡史 (一)：像素先驅 - Ahoy 系列](https://youtu.be/QlOOYAMoNz8)
-* [How Old School Computers and Games Work, The 8-Bit Guy](https://www.youtube.com/playlist?list=PLfABUWdDse7bfBp4HvkN_RSKdXygMO71Z)
 * [SuperRT - Realtime raytracing on the SNES](https://youtu.be/VeFF344NbZ4)
+  * 超任用外掛 Ray Tracing 晶片
 * [【レトロゲーム再現】スーパーファミコンの疑似3D 【ゲーム・プログラミング】](https://youtu.be/mt4woV9fiDI)
 
 
 # 硬體
 ## CRT
 * [How a TV Works in Slow Motion - The Slow Mo Guys](https://youtu.be/3BJU2drrtCM?t=105)
+  * CRT 螢幕掃描線在高速攝影機下捕捉到的動作
 ## 晶片
 * https://twitter.com/russelbuck/status/1474108824961363971
   * Decap 拆除晶片封裝，用顯微鏡觀察晶片以獲得模擬用資訊的示範
   * 找到硬體彩蛋
 * [So powerful, it's kind of ridiculous](https://www.abortretry.fail/p/so-powerful-its-kind-of-ridiculous)
+  * 3dfx 歷史
 ## Input
 * [Smash Ultimate Input Lag Analysis (Button2Pixel)](https://youtu.be/FWqSODoookc)
-
+  * Input Lag 分析方法
 
 # Credits Warp
 * [Super Mario World Credits Warp Explained](https://youtu.be/vAHXK2wut_I)
@@ -45,10 +49,12 @@
 # Sprite
 * [Sprite Analysis | Street Fighter Alpha: A Study of Character Stylization](https://youtu.be/bLdbMxZn7Ec)
 
+
 # Game
 * [Dangerous Dave In Copyright Infringement](https://youtu.be/cj4HJkeQSg0)
 * [The making of Streets of Rage 2](https://youtu.be/Yb3TEywgwMU)
 * [Fin Fin, the 1996 Voice-Activated Virtual Pet for PCs](https://youtu.be/U0vm-BOKzlI)
+
 
 # Speed Run
 * [The History of Super Mario Bros Warpless World Records](https://youtu.be/JCRKUuhGC1A)
