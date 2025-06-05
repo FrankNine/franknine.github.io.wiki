@@ -46,8 +46,6 @@
   * 汽車引擎數位模擬
 * [Coding Secrets](https://www.youtube.com/@CodingSecrets)
   * Traveller's Tale 創辦人Jon Burton的頻道，早期解析自己做過的遊戲程式，後來也會解析其他名作遊戲（都以Mega Drive遊戲為主）
-* [Displaced Gamers](https://www.youtube.com/@DisplacedGamers/videos)
-  * 解析經典遊戲背後程式做法的頻道
 * [DidYouKnowGaming?](https://www.youtube.com/user/DYKGaming)
 * [Modern Vintage Gamer](https://www.youtube.com/@ModernVintageGamer)
   * 稀有遊戲硬體介紹
