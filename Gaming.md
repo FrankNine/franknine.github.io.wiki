@@ -105,9 +105,9 @@
 * [The Game Designer Playing Through His Own Psyche](https://www.newyorker.com/culture/persons-of-interest/the-game-designer-playing-through-his-own-psyche)
   * [Archive](https://archive.is/NuEsS)
   * The Stanley Parable 作者 William Pugh 的訪談
-  * “Somehow I kept thinking that, like, one day this will make sense to me, and I’ll just be able to live like a normal person.” 
-  * “an art form in which by far the most ubiquitous form of expression is that of firing a gun.”
-  * “a culture where violence is understood and implied to be the central means of problem-solving.”
+  * > “Somehow I kept thinking that, like, one day this will make sense to me, and I’ll just be able to live like a normal person.” 
+  * > “an art form in which by far the most ubiquitous form of expression is that of firing a gun.”
+  * > “a culture where violence is understood and implied to be the central means of problem-solving.”
   * [Wanderstop](https://store.steampowered.com/app/1299460) 
 
 # 特定主題
