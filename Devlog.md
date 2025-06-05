@@ -49,6 +49,18 @@
 * [happy cake day, 5 years of gamedev will kill you](https://imgur.com/gallery/bGLAQ)
   * [All Systems No: Learning from the Doomed Launch of Brigador](https://youtu.be/qUsuusNLxik)
   * [Brigador Review](https://youtu.be/5bp3ivWv7Vs)
+* Making Crysis
+  * [Making Crysis — Part 1](https://www.linkedin.com/posts/michael-khaimzon-b81b37_gdc-london-crysis-development-breaks-tahitian-activity-7326557271537160192-cErd)
+  * [Making Crysis - part 2](https://www.linkedin.com/posts/michael-khaimzon-b81b37_making-crysis-part-2-before-crysis-far-activity-7327605429297954816-sBFP)
+  * [FarCry normal map story](https://www.linkedin.com/posts/michael-khaimzon-b81b37_i-promised-a-farcry-normal-map-story-before-activity-7327963857480470529-Ms6H)
+  * [Making Crysis - part 3](https://www.linkedin.com/posts/michael-khaimzon-b81b37_making-crysis-part-3-a-single-image-that-activity-7328325618771615745-ycO2)
+  * [A Far Cry from FARCRY](https://www.linkedin.com/posts/michael-khaimzon-b81b37_a-far-cry-from-farcry-it-all-started-as-activity-7328701608203075586-CTVv)
+  * [Making Crysis – part 4](https://www.linkedin.com/posts/michael-khaimzon-b81b37_making-crysis-part-4-boy-have-you-all-activity-7329055029003206659-KvXl)
+  * [Normal maps are great](https://www.linkedin.com/posts/michael-khaimzon-b81b37_a-great-question-from-justin-wallace-deserves-activity-7330117573767794688-wFIr)
+  * [Making Crysis – Part 5](https://www.linkedin.com/posts/michael-khaimzon-b81b37_making-crysis-part-5-crytek-was-and-still-activity-7330490153720872964-KDoe)
+  * [Making Crysis - part 6](https://www.linkedin.com/posts/michael-khaimzon-b81b37_making-crysis-part-6-once-we-found-the-activity-7330861914073313280-RGUU/)
+  * [Making Crysis - part 7](https://www.linkedin.com/posts/michael-khaimzon-b81b37_making-crysis-part-7-when-crysis-development-activity-7333034534994624512-N5q2)
+  * [Making Crysis – Part 8](https://www.linkedin.com/posts/michael-khaimzon-b81b37_making-crysis-part-8-stay-with-me-guysthis-activity-7333437900681834496-b4P9)
 * Bionic Bay
   * [Bionic Bay 銷售數據資料](https://www.notion.so/Bionic-Bay-1fcc394fe22080b885f1c9111fd3dfcc)
 * [t3ssel8r](https://www.youtube.com/@t3ssel8r)
