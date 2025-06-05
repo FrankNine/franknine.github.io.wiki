@@ -1,6 +1,6 @@
-## 演講錄影、投影片
+# 演講錄影、投影片
 * [GDC Vault](https://gdcvault.com/)
-* [CEDEC 講演資料](https://www.siliconstudio.co.jp/rd/presentations/)
+* [CEDEC 講演資料](https://cedil.cesa.or.jp/)
 
 
 # 電子報
