@@ -47,6 +47,9 @@
 * https://twitter.com/GreenCaladrius/status/1847655161377808864
 * https://twitter.com/EvaBalikova/status/1848020693335568550
 * https://twitter.com/pochipochi_land/status/1847978117111156739
+
+
+# 個別遊戲
 * Balatro
   * https://twitter.com/LocalThunk/status/1811781611542687859
 * Expedition 33
