@@ -2,6 +2,7 @@
 * [Technically Art](https://halisavakis.com/category/technically-art/)
 * [Graphics Programming weekly](https://www.jendrikillner.com/tags/weekly/)
 
+
 # 課程
 * [Udacity CS291](https://classroom.udacity.com/courses/cs291)
   * 使用 [Three.js](https://threejs.org/) 的基礎圖學課程，雖然老但講得好
@@ -11,16 +12,19 @@
 * [Red Blob Games](https://www.redblobgames.com/)
 * [Song Ho OpenGL](http://www.songho.ca/opengl/index.html)
 
+
 # 光學
 * [Lights and Shadows](https://ciechanow.ski/lights-and-shadows/)
   * 互動式光的數學式教學
 * [Ray Optics Simulation](https://ricktu288.github.io/ray-optics/)
+
 
 # GPU
 * [Arm Mali GPU Training Series](https://www.youtube.com/watch?v=tnR4mExVClY&list=PLKjl7IFAwc4QUTejaX2vpIwXstbgf8Ik7)
   * 有中文字幕 by Owen
 * [A trip through the Graphics Pipeline 2011](https://fgiesen.wordpress.com/2011/07/09/a-trip-through-the-graphics-pipeline-2011-index/)
 * [Adreno™ Hardware Tutorial 1: Graphics Pipeline Overview](https://youtu.be/ynm0_EFYVhc)
+
 
 # IEEE 754 浮點數
 * [Floating Point Visually Explained](https://fabiensanglard.net/floating_point_visually_explained/)
@@ -39,11 +43,14 @@
 * [Onboarding floating-point](https://www.altdevarts.com/p/onboarding-floating-point)
 * [What Every Programmer Should Know About Floating-Point Arithmetic](https://floating-point-gui.de/)
 * [浮點數一直兩倍到出現一分錢的誤差](https://twitter.com/DJSnM/status/1684289075682115585)
+* [The Secrets of Floating-Point Numbers](https://asawicki.info/articles/secrets_of_floating_point_numbers_en.php)
+
 
 # Z-Buffer
 * [Depth Precision Visualized](https://developer.nvidia.com/content/depth-precision-visualized)
 * [Learning to Love your Z-buffer.](https://www.sjbaker.org/steve/omniv/love_your_z_buffer.html)
 * [To Early-Z, or Not To Early-Z](https://therealmjp.github.io/posts/to-earlyz-or-not-to-earlyz/)
+
 
 # Shader
 * [The Book of Shaders](https://thebookofshaders.com/)
@@ -52,18 +59,19 @@
 * [Removing Banding in Linelight](https://pixelmager.github.io/linelight/banding)
   * 蓄意加入 Noise
 
+
 # 數學
 * [3D Math Primer for Graphics and Game Development](https://gamemath.com/book/intro.html)
 
 ## Curve
-* [The Continuity of Splines](https://www.youtube.com/watch?v=jvPPXbo87ds)
+* [The Continuity of Splines](https://youtu.be/jvPPXbo87ds)
   * 影片收益：https://twitter.com/FreyaHolmer/status/1625187065548750852
 * [Curves and Surfaces](https://ciechanow.ski/curves-and-surfaces/)
-* [sin approximation](https://twitter.com/sebaaltonen/status/1790822571937562744)
+* [Sin approximation](https://twitter.com/sebaaltonen/status/1790822571937562744)
 
 ## 線性代數
 * [Essence of linear algebra](https://www.youtube.com/watch?v=fNk_zzaMoSs&list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab)
-* [immersive linear algebra](http://immersivemath.com/ila/index.html)
+* [Immersive linear algebra](http://immersivemath.com/ila/index.html)
 
 ### Homogeneous Coordinate
 * [Projective geometry](https://www.youtube.com/watch?v=NYK0GBQVngs)
@@ -83,7 +91,7 @@
 * [Geometric Algebra in 2D - Two Reflections is a Rotation](https://youtu.be/Hy2gbdbrJZ8)
 * [BiVector.net: Geometric Algebra Resources](https://bivector.net/)
 * [Practical Projective Geometric Algebra](https://terathon.com/gdc23_lengyel.pdf)
-* [Why can't you multiply vectors?](https://www.youtube.com/watch?v=htYh-Tq7ZBI)
+* [Why can't you multiply vectors?](https://youtu.be/htYh-Tq7ZBI)
 * [Exponentially Better Rotations](https://thenumb.at/Exponential-Rotations/)
 * [Geometry and Motion in Projective Exterior and Geometric Algebras](https://terathon.com/vtmath_lengyel.pdf)
 
@@ -93,10 +101,11 @@
   * [Visualizing Quaternions An explorable video series](https://eater.net/quaternions)
   * 內插踩到 Gimble Lock 範例：[Most realistic graphics ever in Fifa history](https://www.reddit.com/r/FIFA/comments/9gms3n/most_realistic_graphics_ever_in_fifa_history/)
 * [Rediscovering Quaternions](https://jasonfantl.com/posts/Space-of-3D-Rotations/)
-  * [The Projective Plane RP2 Topology](https://www.youtube.com/watch?v=dBH-Id8VC3U)
+  * [The Projective Plane RP2 Topology](https://youtu.be/dBH-Id8VC3U)
 
 ## 其他
 * [THE SIMPLE YET POWERFUL MATH WE DON'T TALK ABOUT - a talk by FREYA HOLMER](https://youtu.be/R6UB7mVO3fY)
+
 
 # Color Space
 * [Computer Color is Broken](https://youtu.be/LKnqECcg6Gw)
@@ -108,23 +117,27 @@
 * [Mixbox - Practical Pigment Mixing for Digital Painting](https://scrtwpns.com/mixbox/)
   * 改良的顏料混色模擬
 * [Okay, Color Spaces](https://ericportis.com/posts/2024/okay-color-spaces/)
-* [From Texture to Display: The Color Pipeline of a Pixel in Unreal Engine](https://www.youtube.com/watch?v=II_rnWU7Uq8)
-* [Viewing images](https://wolf.nereid.pl/posts/image-viewer)
+* [From Texture to Display: The Color Pipeline of a Pixel in Unreal Engine](https://youtu.be/II_rnWU7Uq8)
+
 
 # Premultiplied Alpha
-* [CD / The Horrors of the Alpha Channel](https://www.youtube.com/watch?v=XobSAXZaKJ8)
+* [CD / The Horrors of the Alpha Channel](https://youtu.be/XobSAXZaKJ8)
 * [Inigo Quilez](https://iquilezles.org/articles/premultipliedalpha/)
 * [Tom Forsyth](https://tomforsyth1000.github.io/blog.wiki.html)
 
+
 # Order-Independent Transparency
 * [Implementing Order-Independent Transparency](https://osor.io/OIT)
+
 
 # Universal Scene Description
 * [What is USD?](https://www.youtube.com/watch?v=JixC53cQn5U)
 * [Book of USD](https://remedy-entertainment.github.io/USDBook/index.html)
 
+
 # Anti-Aliasing
 * [AAA - Analytical Anti-Aliasing](https://blog.frost.kiwi/analytical-anti-aliasing/)
+
 
 # Font Rendering
 * [Slug Font Rendering Library](http://sluglibrary.com/)
@@ -132,7 +145,7 @@
   * GPU Font Renderer
   * 作者表示無法只做成 Unity Plugin，需要 Unity 願意改動引擎本體：  
     https://twitter.com/EricLengyel/status/963237915097628672
-* [Coding Adventure: Rendering Text](https://www.youtube.com/watch?v=SO83KQuuZvg)
+* [Coding Adventure: Rendering Text](https://youtu.be/SO83KQuuZvg)
 
 # Image Display
 * [Viewing images](https://wolf.nereid.pl/posts/image-viewer/)
@@ -144,27 +157,34 @@
 * [Ben Golus Pixel Art Filtering Comparison](https://www.shadertoy.com/view/ltBfRD)
 * [Achieving Artifact-Free Pixel Art Rendering](https://www.youtube.com/watch?v=d6tp43wZqps)
 
+
 # Outline
 * [Mars First Logistics](https://twitter.com/ianmaclarty/status/1499494878908403712)
 * [Dungeons of Hinterberg](https://twitter.com/PhilippSeifried/status/1362466015976783872)
 * [Ben Golus](https://twitter.com/bgolus/status/1532830971573129216)
 
+
 # Sprite Dicing
 * [NITW](https://twitter.com/desplesda/status/752320174691233792)
 * [Elringus / SpriteDicing](https://github.com/Elringus/SpriteDicing)
 
+
 # Smearing
 * [how Overwatch broke everything to animate its characters](https://www.youtube.com/watch?v=CQ0YSQFDLLw)
 
+
 # Optimization
 * [Branching on a GPU](https://medium.com/@jasonbooth_86226/branching-on-a-gpu-18bfc83694f2)
+
 
 # Radiance Cascades
 * [Fundamentals of Radiance Cascades](https://m4xc.dev/articles/fundamental-rc/)
 * [Exploring a New Approach to Realistic Lighting: Radiance Cascades](https://www.youtube.com/watch?v=3so7xdZHKxw)
 
+
 # Raymarching
 [Raymarching The Gunk](https://jarllarsson.github.io/gen/gunkraymarcher.html)
+
 
 # 手作
 ## Rasterizer
@@ -172,22 +192,26 @@
   * 三角形填充法
     * 非平行：[Line Sweeping](https://github.com/ssloy/tinyrenderer/wiki/Lesson-2:-Triangle-rasterization-and-back-face-culling#old-school-method-line-sweeping)
     * 平行：[Barycentric Coordinate](https://github.com/ssloy/tinyrenderer/wiki/Lesson-2:-Triangle-rasterization-and-back-face-culling#the-method-i-adopt-for-my-code)
+* [Coding Adventure: Software Rasterizer](https://youtu.be/yyJ-hdISgnw)
 * [Visualization showing how MSAA works, created using Unity ECS.](https://twitter.com/_kzr/status/1708501309245235534)
 ## Ray Tracer
 * [Ray Tracing in One Weekend](https://raytracing.github.io/books/RayTracingInOneWeekend.html)
   * https://github.com/RayTracing/raytracing.github.io/
   * 可免費閱讀
 * [The Ray Tracer Challenge](http://raytracerchallenge.com/)
+* [Coding Adventure: Ray Tracing](https://youtu.be/Qz0KTGYJtUk)
+* [Coding Adventure: More Ray Tracing!](https://youtu.be/C1H4zIiCOaI)
+
 
 # 個別遊戲
 ## 米哈遊
 * [From mobile to high-end PC: Achieving high quality anime style rendering on Unity (崩壞 3)](https://youtu.be/egHSE0dpWRw)
 * [「原神」におけるコンソールプラットフォーム開発](https://youtu.be/St1VqOctvnY)
-# 其他動畫風格
+## 其他動畫風格
 * [〈七つの大罪〉をゲームで！高品質グラフィックを具現化するための技法と開発最適化のご紹介](https://youtu.be/8iKWEYvozws)
 * [アニメ作品の世界にいるかのようなグラフィックスが魅力のファンタジーアートRPG『二ノ国: Cross Worlds』](https://cgworld.jp/feature/202109-2worlds-2.html)
 * [Splatoon and Splatoon 2: How to Invent a Stylish Franchise with Global Appeal](https://youtu.be/2VwTVIEge1g)
-# 其他
+## 其他
 * [The Real-time VFX of Spellsouls](https://youtu.be/YZWKdw03Gls)
 * [Creating Portals in Unreal for Psychonauts 2](https://youtu.be/w-Z1Fx0LvDc)
   * 最詳盡的傳送門實作教學
@@ -223,5 +247,5 @@
 * https://twitter.com/aras_p/status/1524017264529399810
 ## 黑洞成像（1978）
 * https://twitter.com/br00t4lism/status/1481667163031277571
-## 定價
+## 創意軟體定價
 * [For-Profit (Creative) Software](https://www.youtube.com/watch?v=I4mdMMu-3fc)
