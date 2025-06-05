@@ -1,5 +1,9 @@
-* [What goes into making an animated film?](https://www.disneyanimation.com/process/)
-* [Pixar in a Box](https://www.khanacademy.org/computing/pixar)
+# 課程
+* Pixar: [Pixar in a Box](https://www.khanacademy.org/computing/pixar)
+* Disney: [What goes into making an animated film?](https://www.disneyanimation.com/process/)
+* Sony Pictures Animation: [This is Animation](https://www.yellowbrick.co/sony)
+
+# USD
 * [Moana Island Scene](https://disneyanimation.com/resources/moana-island-scene/)
 
 # Rigging
@@ -9,4 +13,4 @@
 
 # TA
 * Toy Story 4 AI spiders
-  * https://x.com/RassoulEdji/status/1847276092756726109
+  * https://twitter.com/RassoulEdji/status/1847276092756726109
