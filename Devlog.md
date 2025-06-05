@@ -27,8 +27,6 @@
   * [Making of Kunitsu-Gami: Path of the Goddess - #2 Characters](https://www.youtube.com/watch?v=f4o1kZoWSlM)
   * [Making of Kunitsu-Gami: Path of the Goddess - #3 Music](https://www.youtube.com/watch?v=9fNigm077C0)
   * [Making of Kunitsu-Gami: Path of the Goddess - #4 Sweets](https://www.youtube.com/watch?v=O1G915XNQ7U)
-* Riot
-  * [The Legends of Runeterra CI/CD Pipeline](https://technology.riotgames.com/news/legends-runeterra-cicd-pipeline)
 * [God of War | Raising Kratos | "Making Of" Documentary](https://youtu.be/ra_R-K_IoUc)
   * [PS4『God of War』戰神再起紀錄片(繁體中文字幕版)](https://youtu.be/SxgIFnD3b6w)
   * 到 Ascension 市調顯示人們已經厭煩了打打殺殺的 Kratos
