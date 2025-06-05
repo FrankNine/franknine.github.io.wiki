@@ -1,3 +1,8 @@
+## 演講錄影、投影片
+* [GDC Vault](https://gdcvault.com/)
+* [CEDEC 講演資料](https://www.siliconstudio.co.jp/rd/presentations/)
+
+
 # 電子報
 * [Yucchiy's Note](https://blog.yucchiy.com/)
   * Unity 技術週報
@@ -221,6 +226,8 @@
 * [Untangling Lifetimes: The Arena Allocator](https://www.rfleury.com/p/untangling-lifetimes-the-arena-allocator)
 * [Enter The Arena (Talk)](https://www.rfleury.com/p/enter-the-arena-talk)
 * [glibc malloc原理简析](https://www.openeuler.org/zh/blog/wangshuo/Glibc%20Malloc%20Principle/Glibc_Malloc_Principle.html)
+## Unreal
+* [Unreal Engine powers Marvel Rivals to create a new multiverse of Marvel Heroes](https://www.unrealengine.com/en-US/developer-interviews/unreal-engine-powers-marvel-rivals-to-create-a-new-multiverse-of-marvel-heroes)
 
 # Rust
 * [Leaving Rust gamedev after 3 years](https://loglog.games/blog/leaving-rust-gamedev/)
@@ -255,24 +262,22 @@
 * [特写 | 米哈游十二年：少年创造奇迹](https://mp.weixin.qq.com/s/pVbDYotB3hijKMQV3NIrDg)
 
 
-## War story
+# War story
 * [Bioshock Infinite 麵包小孩](https://twitter.com/direGoldfish/status/1490719398138630149)
 * [Kingdom Come: Deliverance II NPC 撿拾行為](https://twitter.com/BlueX_ow/status/1890444455028600836)
   * [玩家實驗《天國降臨：救贖2》NPC身份地位有行為差別，貴族不屑便宜貨，乞丐什麼都撿](https://www.4gamers.com.tw/news/detail/70232/-kingdom-come-deliverance-2-showing-npcs-scavenging-and-a-dev-explaining)
 
-## 演講錄影、投影片
-* [GDC Vault](https://gdcvault.com/)
-* [CEDEC 講演資料](https://www.siliconstudio.co.jp/rd/presentations/)
-
-## Architecture
+# Architecture
 * [Alexey Merzlikin - Architecture Behind Our Most Popular Unity Games](https://www.youtube.com/watch?v=-TlQAm8IZp4)
   * 類似 Rayark 的 Generator Pattern
   * [gamedev.center](https://gamedev.center/)
 
-## UGC
-### Dreams
+# Wave Function Collapse
+* [How Townscaper Works: A Story Four Games in the Making | AI and Games](https://youtu.be/_1fvJ5sHh6A)
+  * 文字版：[How Townscaper Works: A Story Four Games in the Making](https://www.gamedeveloper.com/blogs/how-townscaper-works-a-story-four-games-in-the-making)
+* [Oskar Stalberg - Wave Function Collapse in Bad North](https://youtu.be/0bcZb-SsnrA)
+
+# UGC
+## Dreams
 * [This Game Did Everything. What Happened?](https://www.youtube.com/watch?v=AVaj_3134zU)
 * [Dreams PS4 Logic Tutorials](https://www.youtube.com/playlist?list=PL5bX-HrO4u4kqzlin012HRUrgSsgYgDBC)
-
-## Unreal
-* [Unreal Engine powers Marvel Rivals to create a new multiverse of Marvel Heroes](https://www.unrealengine.com/en-US/developer-interviews/unreal-engine-powers-marvel-rivals-to-create-a-new-multiverse-of-marvel-heroes)
