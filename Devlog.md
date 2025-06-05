@@ -16,10 +16,12 @@
     * 有中文字幕
 * Half-Life
   * [Half-Life: 25th Anniversary Documentary](https://www.youtube.com/watch?v=TbZ3HzvFEto)
-    * silo
+    * [Silo 效應](https://wiki.mbalib.com/zh-tw/%E8%B0%B7%E4%BB%93%E6%95%88%E5%BA%94) 導致遊戲無法整合
     * [The Early Days of Valve from a Woman Inside](https://medium.com/@monicah428/the-early-days-of-valve-from-a-woman-inside-bf80c6b47961)
+      * Valve 共同創辦人 Mike Harrington 太太角度的 Valve 創辦故事
   * [Half-Life 2: 20th Anniversary Documentary](https://www.youtube.com/watch?v=YCjNT9qGjh4)
 * [War Game: The Making of S.T.A.L.K.E.R. 2 Documentary](https://www.youtube.com/watch?v=28CITqxwNz0)
+  * 在烏克蘭戰爭中的開發故事
 * 國津神
   * [Making of Kunitsu-Gami: Path of the Goddess - #1 Setting](https://www.youtube.com/watch?v=guYEYRLGtuc)
   * [Making of Kunitsu-Gami: Path of the Goddess - #2 Characters](https://www.youtube.com/watch?v=f4o1kZoWSlM)
