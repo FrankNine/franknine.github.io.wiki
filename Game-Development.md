@@ -179,17 +179,19 @@
         * Apply changes
         * All input = Compile Dep.
     * Commit precheck 有 10 ~ 15 min Build to 驗證時間
-* [Making Tools for Big Games](https://www.guerrilla-games.com/read/making-tools-for-big-games)
-* [Scaling Tools for Millions of Assets for 'Horizon Forbidden West'](https://gdcvault.com/play/1029305/Scaling-Tools-for-Millions-of)
-  * Asset Database
-    * Query `.CoreText` Metadata 的樹狀結構
-    * 自製 Database 取代 SQLite 儲存 Serialize 成 Binary 的樹狀結構
-  * Content Loading
-    * Global Store: 高速全公司共用的 In-memory key-value store
-    * Asset Partial Deterministic Build
-  * 協同
-    * Global Store Server 更新 Asset Database
-    * Asset Streaming by Asset Database Index
+* Decima
+  * [Scaling Tools for Millions of Assets for 'Horizon Forbidden West'](https://gdcvault.com/play/1029305/Scaling-Tools-for-Millions-of)
+    * Asset Database
+      * Query `.CoreText` Metadata 的樹狀結構
+      * 自製 Database 取代 SQLite 儲存 Serialize 成 Binary 的樹狀結構
+    * Content Loading
+      * Global Store: 高速全公司共用的 In-memory key-value store
+      * Asset Partial Deterministic Build
+    * 協同
+      * Global Store Server 更新 Asset Database
+      * Asset Streaming by Asset Database Index
+  * [UIPainter: Tile-Based Rendering in One Draw Call](https://youtu.be/U_MnhTuT_l8)
+  * [Making Tools for Big Games](https://www.guerrilla-games.com/read/making-tools-for-big-games)
 * DeNA
   * [大規模ゲーム開発における build 高速化と安定化](https://www.slideshare.net/dena_tech/build-87960933)
     * git 歷史推導 AssetBundle Rebuild 範圍
