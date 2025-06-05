@@ -1,4 +1,4 @@
-# 遊戲評論
+# 遊戲 Youtube 頻道
 * [MandaloreGaming](https://www.youtube.com/c/MandaloreGaming)
   * 小眾遊戲、老遊戲、詭異遊戲分析介紹
 * [SsethTzeentach](https://www.youtube.com/c/SsethTzeentach)
@@ -69,6 +69,7 @@
 * [Giant Grant Games](https://www.youtube.com/@GiantGrantGames)
 * [Writing On Games](https://www.youtube.com/@WritingOnGames)
 * [New Frame Plus](https://www.youtube.com/@NewFramePlus)
+  * Dan Floyd 的遊戲動畫分析頻道
 * [That Guy Glen](https://www.youtube.com/@ThatGuyGlen)
 * [8-bit Music Theory](https://www.youtube.com/@8bitMusicTheory)
 * [AI and Games](https://www.youtube.com/@AIandGames)
@@ -76,7 +77,7 @@
 * [3kliksphilip](https://www.youtube.com/@3kliksphilip)
 * [gmanlives](https://www.youtube.com/@Gggmanlives/)
 
-# Twitter 帳號
+# 遊戲 Twitter 帳號
 * [Can You Pet the Dog?](https://twitter.com/canyoupetthedog)
   * 摸狗
 * [Obscure Game Aesthetics](https://twitter.com/game_obscure)
@@ -95,17 +96,25 @@
   * 簡體中文翻譯：[最危险的游戏开发者：对话 Jonathan Blow](https://indienova.com/indie-game-news/the-most-dangerous-gamer/)  
     > 探索之路把你带离了人群，在这条路上走得越远，你与他人之间的距离就愈发遥远，世间就越不能理解你的所想所为。当你终于意识到真相时才发现，真相就是你所寻求的东西带来了毁灭性的后果，它们像原子弹一样，彻底毁了你的人生。
 * [Masters of Doom](https://en.wikipedia.org/wiki/Masters_of_Doom)
+  * id Software 的故事
 * [如何看待国产游戏《原神》PC端技术性测试被众多网友的嘲讽与批评？](https://www.zhihu.com/question/421354518/answer/1489367440)
   > 请你们认清形势，放弃幻想：“国产单机环境”早就没了，现在只剩下手游厂和小作坊了。这些厂里，想抄的抄不来，能抄的不愿抄。确实有黑神话这样逆势而为的，但他家也是小作坊啊。有些人老想着等待一个英雄，驾着七彩祥云，带他一步登天。可是你们考虑过英雄他的感受么，他容易么，你们一起喝彩，黑神话就不缺钱不缺人了？就不被反向挖墙脚了？热度一过，英雄也得吃饭啊。这时候有人投几个亿，做出一款单机元素满满的游戏，大世界啊，你们到国产游戏里找找，有过吗？这难道不是进步？往死里喷，合适么？
 * [Final Fantasy 35 週年訪談](https://www.youtube.com/watch?v=HgngEQOFcWs)
   * 坂口確認了 Final Fantasy 是先想好要 FF 的縮寫（模仿 DQ）然後湊字出來的，本來想用 Fighting Fantasy 但已經被 [占用](https://en.wikipedia.org/wiki/Fighting_Fantasy)。最後想不出來採用 Final Fantasy。
   * 因為有學生粉絲問說是不是「最終幻想」的意思，坂口不戳破導致這個版本流傳
+* [The Game Designer Playing Through His Own Psyche](https://www.newyorker.com/culture/persons-of-interest/the-game-designer-playing-through-his-own-psyche)
+  * [Archive](https://archive.is/NuEsS)
+  * The Stanley Parable 作者 William Pugh 的訪談
+  * “Somehow I kept thinking that, like, one day this will make sense to me, and I’ll just be able to live like a normal person.” 
+  * “an art form in which by far the most ubiquitous form of expression is that of firing a gun.”
+  * “a culture where violence is understood and implied to be the central means of problem-solving.”
+  * [Wanderstop](https://store.steampowered.com/app/1299460) 
 
-# 遊戲
+# 特定主題
 * GeoGuessr 
   * [GeoGuessr by havrd in 31:31 - Summer Games Done Quick 2021 Online](https://youtu.be/fxBcdmExUyc)
     * 以街景猜地圖位置，他半小時五個高難度地點滿分過關
-  * [Very Trick a Pro GeoGuessr Player Uses to Win (ft. RAINBOLT)](https://youtu.be/QxnohEuGReE)
+  * [0.1秒猜出台灣！「地理猜謎」玩家靠電線桿、路樁街景 猜出正確位置](https://youtu.be/QxnohEuGReE)
 * [Why video game doors are so hard to get right](https://youtu.be/AYEWsLdLmcc)
 * [Samus Aran Origins: Metroid's Influences Beyond Alien | Hardboiled History](https://youtu.be/dGwWpbHLcXU)
   * Metroid 跟 Zelda 可能也都是借鑑自其他更老的作品非原創
@@ -114,6 +123,7 @@
   * Cruelty Squad 可能是暗指資本主義，與妄想成為神的科技 CEO 們
 * [你熟悉的彈珠台遊戲其實只是閹割版的! 真正的完整版另有其人!](https://youtu.be/Rb5RA58lPco)
 * [Game Engines, False Claims, And A GMTK Response](https://youtu.be/mRXv7Gdt67A)
+  * 遊戲引擎跟遊戲品質有沒有關係的討論
 * [How Flappy Bird Ruined Its Creators Life](https://youtu.be/jD3VJ5oesEY)
 * [DOS Game: Gender Wars](https://youtu.be/Bd5m6Dwj-e4)
 * [Star Command Revolution](https://youtu.be/BPBttfLpER4)
@@ -122,8 +132,9 @@
 # 音樂
 * [LittleVMills](https://www.youtube.com/c/LittleVMills)
 * [Smooth McGroove](https://www.youtube.com/user/SmoothMcGroove)
+* [RichaadEB](https://www.youtube.com/channel/UCPM1bCbT-dVAHAEIpUUpVLQ)
+  * [BAD APPLE!! || METAL COVER by RichaadEB ft. Cristina Vee](https://youtu.be/9Xz4NV0zsbY)
 * [music genre: video game 2](https://youtu.be/P3MBQciFeHo)
-* [BAD APPLE!! || METAL COVER by RichaadEB ft. Cristina Vee](https://youtu.be/9Xz4NV0zsbY)
 
 # 遊戲剪輯
 * [Go Right](https://www.youtube.com/watch?v=3qaVhzJLfag)
