@@ -256,7 +256,8 @@
 * [Kingdom Come: Deliverance II NPC 撿拾行為](https://twitter.com/BlueX_ow/status/1890444455028600836)
   * [玩家實驗《天國降臨：救贖2》NPC身份地位有行為差別，貴族不屑便宜貨，乞丐什麼都撿](https://www.4gamers.com.tw/news/detail/70232/-kingdom-come-deliverance-2-showing-npcs-scavenging-and-a-dev-explaining)
 
-## 投影片
+## 演講錄影、投影片
+* [GDC Vault](https://gdcvault.com/)
 * [CEDEC 講演資料](https://www.siliconstudio.co.jp/rd/presentations/)
 
 ## Architecture
