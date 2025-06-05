@@ -40,19 +40,20 @@
   * [Infinity Nikki: Mysterious Shadow Drop](https://simonschreibt.de/gat/infinity-nikki-shadow/)
 
 
-# QA 測試
-* [Automated Testing and Profiling for Call of Duty](https://www.youtube.com/watch?v=8d0wzyiikXM)
-  * Compass build server
-* [Jan van Valburg - Automated testing for Call of Duty](https://youtu.be/6OVFbLnIFR4)
-  * Compass CI server，Python 撰寫
-  * 機器也是執行 Python Script
+# 自動化測試
+* [Automated Testing Roundtables](https://autotestingroundtable.com/)
 * [Game Automated Testing Resource Hub](https://trello.com/b/nGE5yqZk/game-automated-testing-resource-hub)
+* [Automated Testing and Profiling for Call of Duty](https://youtu.be/8d0wzyiikXM)
+  * Python 撰寫的 Compass CI Server 監測 Build 健康度
+  * 機器也是執行 Python Script
+  * 另一場合演講：[Jan van Valburg - Automated testing for Call of Duty](https://youtu.be/6OVFbLnIFR4)  
 * [Automated Testing of Gameplay Features in 'Sea of Thieves'](https://youtu.be/X673tOi8pU8)
   * 以 Unreal Actor 為單位的測試
 * [Horizon Zero Dawn: A QA Open World Case Study](https://youtu.be/2VDlX3Dqm0w)
 * ['Final Fantasy VII' Remake: Automating Quality Assurance and the Tools for the Future](https://youtu.be/L2bJ4E_4zN8)
-* [「龍が如く」も「スーパーモンキーボール」も自動化！](https://speakerdeck.com/segadevtech/long-garu-ku-mo-supamonkiboru-mozi-dong-hua-kuoriteienziniaringutimuniyorumarutigemuenzindui-ying-dejin-hua-sita-long-garu-kusutazio-notesutozi-dong-hua-huan-jing-nituite)
 * [クオリティエンジニアってどんな仕事？―ゲームの開発もQAも横断して自動化するプロジェクト専任エンジニア誕生の軌跡―](https://techblog.sega.jp/entry/sega_qe_work_202408)
+  * [「龍が如く」も「スーパーモンキーボール」も自動化！](https://speakerdeck.com/segadevtech/long-garu-ku-mo-supamonkiboru-mozi-dong-hua-kuoriteienziniaringutimuniyorumarutigemuenzindui-ying-dejin-hua-sita-long-garu-kusutazio-notesutozi-dong-hua-huan-jing-nituite)
+    * Unreal、Unity 和自製引擎的自動化測試
 * [AIがテスト工数約53%削減。モバイルゲームに適したUnityプラグイン「Playable!Mobile」](https://gamemakers.jp/article/2024_08_22_77114/)
   * LLM 操作遊戲
 * [Dodging Bullets: Lightweight Automated Testing in Rollerdrome](https://youtu.be/e9dsX_VEz28)
