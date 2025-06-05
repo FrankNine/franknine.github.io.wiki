@@ -38,9 +38,7 @@
   * 找到硬體彩蛋
 * [So powerful, it's kind of ridiculous](https://www.abortretry.fail/p/so-powerful-its-kind-of-ridiculous)
   * 3dfx 歷史
-## Input
-* [Smash Ultimate Input Lag Analysis (Button2Pixel)](https://youtu.be/FWqSODoookc)
-  * Input Lag 分析方法
+
 
 # Credits Warp
 * [Super Mario World Credits Warp Explained](https://youtu.be/vAHXK2wut_I)
@@ -48,6 +46,9 @@
 
 # Sprite
 * [Sprite Analysis | Street Fighter Alpha: A Study of Character Stylization](https://youtu.be/bLdbMxZn7Ec)
+* [CPSS: The Capcom Sheets Explorer](https://fabiensanglard.net/cpss/)
+* [Street Fighter II, The World Warrier](https://fabiensanglard.net/sf2_warrier/index.html)
+  * Sprite 拼錯 Warrior，使用只有 1 Pixel 的蓋爾 Sprite 塗寫標題
 
 
 # Game
