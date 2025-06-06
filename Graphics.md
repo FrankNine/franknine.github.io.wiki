@@ -68,6 +68,7 @@
 
 # 數學
 * [3D Math Primer for Graphics and Game Development](https://gamemath.com/book/intro.html)
+* [Shader 迴避使用 atan2](https://twitter.com/iquilezles/status/1878967410272965053)
 
 ## Curve
 * [The Continuity of Splines](https://youtu.be/jvPPXbo87ds)
