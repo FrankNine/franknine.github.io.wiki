@@ -5,6 +5,7 @@
 
 # USD
 * [Moana Island Scene](https://disneyanimation.com/resources/moana-island-scene/)
+* [Activision Releases Call of Duty®: Warzone™ Caldera Data Set for Academic Use](https://blog.activision.com/activision/2024/activision-releases-call-of-duty-warzone-caldera-data-set)
 
 # Rigging
 * https://twitter.com/Tonymation/status/1633239873992953856
