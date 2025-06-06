@@ -162,6 +162,7 @@
 * Mike Acton: [Port a Unity Game to Your Own Engine](https://www.altdevarts.com/p/port-a-unity-game-to-your-own-engine)
 * [On Evaluating Godot](https://caseyyano.com/on-evaluating-godot-b35ea86e8cf4)
 * [Making Video Games in 2025 (without an engine)](https://noelberry.ca/posts/making_games_in_2025/)
+* [Porting Terraria and Celeste to WebAssembly](https://velzie.rip/blog/celeste-wasm)
 ## Timestep
 * [Fix Your Timestep!](https://gafferongames.com/post/fix_your_timestep/)
 * [How to make your game run at 60fps](https://medium.com/@tglaiel/how-to-make-your-game-run-at-60fps-24c61210fe75)
