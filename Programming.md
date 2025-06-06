@@ -7,6 +7,7 @@
 * [Structure and Interpretation of Computer Programs - JavaScript Edition](https://sourceacademy.org/sicpjs/foreword02)
   * 第二版課本 JavaScript（2022）
 * [SICP Language](https://docs.racket-lang.org/sicp-manual/SICP_Language.html)
+* [Solving SICP](https://lockywolf.wordpress.com/2021/02/08/solving-sicp/)
 
 ### 筆記
 * 大型軟體系統工程不像其他工程受材料物理特性限制，僅受人類心智處理複雜度能力限制
