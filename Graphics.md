@@ -205,6 +205,7 @@
     * 平行：[Barycentric Coordinate](https://github.com/ssloy/tinyrenderer/wiki/Lesson-2:-Triangle-rasterization-and-back-face-culling#the-method-i-adopt-for-my-code)
 * [Coding Adventure: Software Rasterizer](https://youtu.be/yyJ-hdISgnw)
 * [Visualization showing how MSAA works, created using Unity ECS.](https://twitter.com/_kzr/status/1708501309245235534)
+* [Implementing a tiny CPU rasterizer](https://lisyarus.github.io/blog/posts/implementing-a-tiny-cpu-rasterizer.html)
 ## Ray Tracer
 * [Ray Tracing in One Weekend](https://raytracing.github.io/books/RayTracingInOneWeekend.html)
   * https://github.com/RayTracing/raytracing.github.io/
