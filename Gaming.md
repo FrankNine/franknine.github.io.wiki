@@ -134,6 +134,7 @@
 * [RichaadEB](https://www.youtube.com/channel/UCPM1bCbT-dVAHAEIpUUpVLQ)
   * [BAD APPLE!! || METAL COVER by RichaadEB ft. Cristina Vee](https://youtu.be/9Xz4NV0zsbY)
 * [music genre: video game 2](https://youtu.be/P3MBQciFeHo)
+* [Supergiant Games 樂譜](https://twitter.com/supergiantgames/status/1839708849005379944)
 
 # 遊戲剪輯
 * [Go Right](https://www.youtube.com/watch?v=3qaVhzJLfag)
