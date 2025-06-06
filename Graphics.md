@@ -15,6 +15,7 @@
 # 教學作家
 * [Bartosz Ciechanowski](https://ciechanow.ski/)
 * [Sebastian Lague](https://www.youtube.com/@SebastianLague)
+* [Alan Zucconi](https://www.alanzucconi.com/)
 
 # 光學
 * [Lights and Shadows](https://ciechanow.ski/lights-and-shadows/)
