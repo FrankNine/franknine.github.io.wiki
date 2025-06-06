@@ -75,6 +75,7 @@
 * [3kliksphilip](https://www.youtube.com/@3kliksphilip)
 * [gmanlives](https://www.youtube.com/@Gggmanlives/)
 
+
 # 遊戲 Twitter 帳號
 * [Can You Pet the Dog?](https://twitter.com/canyoupetthedog)
   * 摸狗
@@ -88,6 +89,7 @@
   * 遊戲美術轉推
 * [PixelProspector](https://twitter.com/PixelProspector)
   * 像素遊戲
+
 
 # 非技術開發傳記
 * [The Most Dangerous Gamer](https://www.theatlantic.com/magazine/archive/2012/05/the-most-dangerous-gamer/308928/)
@@ -110,6 +112,7 @@
   * > “a culture where violence is understood and implied to be the central means of problem-solving.”
   * [Wanderstop](https://store.steampowered.com/app/1299460) 
 
+
 # 特定主題
 * GeoGuessr 
   * [GeoGuessr by havrd in 31:31 - Summer Games Done Quick 2021 Online](https://youtu.be/fxBcdmExUyc)
@@ -131,6 +134,7 @@
 * [Star Command Revolution](https://youtu.be/BPBttfLpER4)
 * [Kojima and The Real Metal Gear Solid](https://www.youtube.com/watch?v=KuCRvr6R8Lc)
 
+
 # 音樂
 * [LittleVMills](https://www.youtube.com/c/LittleVMills)
 * [Smooth McGroove](https://www.youtube.com/user/SmoothMcGroove)
@@ -138,6 +142,7 @@
   * [BAD APPLE!! || METAL COVER by RichaadEB ft. Cristina Vee](https://youtu.be/9Xz4NV0zsbY)
 * [music genre: video game 2](https://youtu.be/P3MBQciFeHo)
 * [Supergiant Games 樂譜](https://twitter.com/supergiantgames/status/1839708849005379944)
+
 
 # 遊戲剪輯
 * [Go Right](https://www.youtube.com/watch?v=3qaVhzJLfag)
@@ -147,3 +152,9 @@
   * [The Video Games of 2013](https://youtu.be/MEkjrUo0RO4)
 * [New Blood 2022](https://youtu.be/VkIavrCy4bo)
 * [Highlight Reel](https://www.youtube.com/c/highlightreel)
+
+
+# ARG
+## Frog Fraction 2
+* [这款以青蛙为主角的教育小游戏，可能是世界上最疯狂的游戏之一](https://zhuanlan.zhihu.com/p/24191097)
+* [这场持续了两年的解谜，依然没有终点（结局已更新）](https://zhuanlan.zhihu.com/p/24015499)
