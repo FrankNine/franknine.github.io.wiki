@@ -191,6 +191,8 @@
 * [On ABZÛ we ripped out multiplayer and lots of other cruft from AActor and UPrimitiveComponent](https://news.ycombinator.com/item?id=43618250)
 ## Source Available
 * https://twitter.com/id_aa_carmack/status/1895507887658578403
+## Console
+* https://twitter.com/ID_AA_Carmack/status/1833942151165596122
 
 
 # 語言
