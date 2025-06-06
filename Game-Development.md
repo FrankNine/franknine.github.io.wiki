@@ -184,6 +184,8 @@
 ## Unreal
 * [Unreal Engine powers Marvel Rivals to create a new multiverse of Marvel Heroes](https://www.unrealengine.com/en-US/developer-interviews/unreal-engine-powers-marvel-rivals-to-create-a-new-multiverse-of-marvel-heroes)
 * [On ABZÛ we ripped out multiplayer and lots of other cruft from AActor and UPrimitiveComponent](https://news.ycombinator.com/item?id=43618250)
+## Source Available
+* https://twitter.com/id_aa_carmack/status/1895507887658578403
 
 
 # 語言
