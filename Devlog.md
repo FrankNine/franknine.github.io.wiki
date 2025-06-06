@@ -89,6 +89,8 @@
     * [3天后决定命运，一个名为 Palworld（幻兽帕鲁）的偶然故事](https://zhuanlan.zhihu.com/p/679611282)
 * Hayaku 
   * https://twitter.com/Elk_sign/status/1614011906846789633
+* Rimworld
+  * https://twitter.com/tynansylvester/status/1835787574461247837
 * [The Origins of Braid](https://youtu.be/E7QRedzRE9E)
 * [Kenshi - Meet the Makers](https://youtu.be/ymYcXCl43-s)
 * [Heavens Vault](https://twitter.com/inkleStudios/status/1780147292617465883)
