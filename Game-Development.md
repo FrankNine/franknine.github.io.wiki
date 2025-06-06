@@ -177,9 +177,11 @@
 * [Smash Ultimate Input Lag Analysis (Button2Pixel)](https://www.youtube.com/watch?v=FWqSODoookc)
 ## Allocator
 * [Memory Allocation Strategies](https://www.gingerbill.org/series/memory-allocation-strategies/)
+* [glibc malloc原理简析](https://www.openeuler.org/zh/blog/wangshuo/Glibc%20Malloc%20Principle/Glibc_Malloc_Principle.html)
+### Arena
 * [Untangling Lifetimes: The Arena Allocator](https://www.rfleury.com/p/untangling-lifetimes-the-arena-allocator)
 * [Enter The Arena (Talk)](https://www.rfleury.com/p/enter-the-arena-talk)
-* [glibc malloc原理简析](https://www.openeuler.org/zh/blog/wangshuo/Glibc%20Malloc%20Principle/Glibc_Malloc_Principle.html)
+* [Memory Arenas, Explained Simply](https://youtu.be/hI9aN8ZG4vg)
 ## Data-Oriented
 * [Building An Object System: Features, Tradeoffs, and Pitfalls](https://gdcvault.com/play/1022628/Building-An-Object-System-Features)
 ## ECS
