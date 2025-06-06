@@ -42,6 +42,9 @@
 * [So powerful, it's kind of ridiculous](https://www.abortretry.fail/p/so-powerful-its-kind-of-ridiculous)
   * 3dfx 歷史
 
+## Nintendo Playstation
+* [PlayStation co-creator Ken Kutaragi has one of the fabled Nintendo PlayStation prototypes](https://twitter.com/vgc_news/status/1902728023389909315)
+
 
 # Credits Warp
 * [Super Mario World Credits Warp Explained](https://youtu.be/vAHXK2wut_I)
