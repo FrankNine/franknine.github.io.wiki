@@ -20,6 +20,7 @@
 * [Lights and Shadows](https://ciechanow.ski/lights-and-shadows/)
   * 互動式光的數學式教學
 * [Ray Optics Simulation](https://ricktu288.github.io/ray-optics/)
+* [Half Lambert](https://developer.valvesoftware.com/wiki/Half_Lambert)
 
 
 # GPU
