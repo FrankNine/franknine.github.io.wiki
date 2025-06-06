@@ -16,6 +16,7 @@
   * [Making Successful Indie Games Is Simple (But Not Easy)](https://youtu.be/xej_wsBB5tY)
   * [Marketing For Indie Games | Land a Hit Game!](https://youtu.be/-MH5OTWl3zA)
   * [Two developers built a game that sold 1M copies. How?](https://youtu.be/Oiz6Q7txUqk)
+  * [What Jonas Tyroller’s Games reveal about the Steam Algorithm](https://howtomarketagame.com/2024/10/07/what-jonas-tyrollers-games-reveal-about-the-steam-algorithm/)
 * Double Fine
   * [Double Fine Adventure!](https://www.youtube.com/playlist?list=PLIhLvue17Sd7F6pU2ByRRb0igiI-WKk3D)
   * [PsychOdyssey](https://www.youtube.com/playlist?list=PLIhLvue17Sd70y34zh2erWWpMyOnh4UN_)
