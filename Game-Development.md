@@ -84,6 +84,7 @@
   * Celeste FMOD 專案檔可供下載
   * [Celeste FMOD Commentary](https://www.twitch.tv/videos/248998904)
 * [認識音檔](https://zonble.github.io/understanding_audio_files/)
+* [《Carto》的音效和聲音工程](https://soymilkmusic.medium.com/carto-sfx-160c2c0b5a74)
 
 
 # 美術
