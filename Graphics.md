@@ -192,6 +192,7 @@
 # Radiance Cascades
 * [Fundamentals of Radiance Cascades](https://m4xc.dev/articles/fundamental-rc/)
 * [Exploring a New Approach to Realistic Lighting: Radiance Cascades](https://www.youtube.com/watch?v=3so7xdZHKxw)
+* [Demo 2D implementation of radiance cascade global illumination in Unity](https://twitter.com/unitycoder_com/status/1812069942017028576)
 
 
 # Raymarching
