@@ -67,3 +67,7 @@
 * [Super Mario Bros: The Human Limit](https://youtu.be/7rIJNT7dCmE)
 * [TASBot plays Brain Age by micro500, xy2_ in 20:06 - Awesome Games Done Quick 2016](https://youtu.be/mSFHKAvTGNk?t=1008)
   * 腦鍛筆觸偵測演算法解釋：[Brain Age Train Your Brain In Minutes ADay](https://tasvideos.org/GameResources/DS/BrainAgeTrainYourBrainInMinutesADay)
+* [SM64 - Watch for Rolling Rocks - 0.5x A Presses (Commentated)](https://youtu.be/kpk2tdsPh0A)
+  * 平 行 世 界
+* ["Devs Play" S1E06 - Psychonauts "The SMK Speedrun" [1/1]](https://youtu.be/lsDc1YVxHA0)
+  * 跑給開發團隊看
