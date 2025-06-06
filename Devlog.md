@@ -97,6 +97,8 @@
   * https://twitter.com/tynansylvester/status/1835787574461247837
 * Plants vs. Zombies
   * [Happy 15th birthday, Plants vs. Zombies!](https://twitter.com/thegeorgefan/status/1787221641480823048)
+* Slay the Spire
+  * https://twitter.com/caseyyano/status/1740812837310943450
 * [The Origins of Braid](https://youtu.be/E7QRedzRE9E)
 * [Kenshi - Meet the Makers](https://youtu.be/ymYcXCl43-s)
 * [Heavens Vault](https://twitter.com/inkleStudios/status/1780147292617465883)
