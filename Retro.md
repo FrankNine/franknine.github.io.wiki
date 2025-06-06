@@ -19,6 +19,7 @@
 * [我為什麼要把《惡魔城X：月下夜想曲》逆移植到世嘉MD？我是怎么做的？](https://youtu.be/28D0c56oBKE)
 * [The Ultimate Game Boy Talk (33c3)](https://youtu.be/HyzD8pNlpwI)
 * [How we fit an NES game into 40 Kilobytes](https://youtu.be/ZWQ0591PAxM)
+* [How Quake's software renderer ELIMINATES overdraw](https://youtu.be/zdXsHWHxeBY)
 
 
 # Graphics
