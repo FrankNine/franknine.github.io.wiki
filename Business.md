@@ -8,3 +8,6 @@
 * [「500萬年薪空降大將」引發內鬥　PChome老員工曝內幕](https://finance.ettoday.net/news/2292228)
 * [因為自動飲料機而延畢的那一年](http://opass.logdown.com/posts/1273243-the-story-of-auto-beverage-machine-1)
 * [[八卦] 有沒有關大宇資的八卦](https://www.ptt.cc/bbs/SWORD/M.1182276087.A.7F6.html)
+
+# Pivot
+* [The death of Glitch, the birth of Slack](https://buildingslack.com/the-death-of-glitch-the-birth-of-slack/)
