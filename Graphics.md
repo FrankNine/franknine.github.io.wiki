@@ -67,9 +67,6 @@
 * [Removing Banding in Linelight](https://pixelmager.github.io/linelight/banding)
   * 蓄意加入 Noise
 
-# Radiance Cascades
-* [Fundamentals of Radiance Cascades](https://m4xc.dev/articles/fundamental-rc/)
-
 
 # 數學
 * [3Blue1Brown](https://www.youtube.com/@3blue1brown)
