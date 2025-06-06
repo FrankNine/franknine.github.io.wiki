@@ -104,6 +104,7 @@
 * [Why can't you multiply vectors?](https://youtu.be/htYh-Tq7ZBI)
 * [Exponentially Better Rotations](https://thenumb.at/Exponential-Rotations/)
 * [Geometry and Motion in Projective Exterior and Geometric Algebras](https://terathon.com/vtmath_lengyel.pdf)
+* [CJCat 筆記](https://twitter.com/theallenchou/status/1813810499961921915)
 
 ## Quaternion
 * [Visualizing quaternions (4d numbers) with stereographic projection](https://youtu.be/d4EgbgTm0Bg)
