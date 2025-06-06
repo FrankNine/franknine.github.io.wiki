@@ -35,6 +35,9 @@
 * [War Game: The Making of S.T.A.L.K.E.R. 2 Documentary](https://youtu.be/28CITqxwNz0)
   * 有中文字幕
   * 在烏克蘭戰爭中的開發故事
+* No Man's Sky
+  * https://twitter.com/Griff_/status/1828570565847736527
+  * https://twitter.com/griff_/status/1829090531818840298
 * 國津神
   * [Making of Kunitsu-Gami: Path of the Goddess - #1 Setting](https://youtu.be/guYEYRLGtuc)
   * [Making of Kunitsu-Gami: Path of the Goddess - #2 Characters](https://youtu.be/f4o1kZoWSlM)
