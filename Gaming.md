@@ -113,6 +113,7 @@
   * [GeoGuessr by havrd in 31:31 - Summer Games Done Quick 2021 Online](https://youtu.be/fxBcdmExUyc)
     * 以街景猜地圖位置，他半小時五個高難度地點滿分過關
   * [0.1秒猜出台灣！「地理猜謎」玩家靠電線桿、路樁街景 猜出正確位置](https://youtu.be/QxnohEuGReE)
+  * [Re: [討論] GeoGusser世界杯總決賽](https://www.ptt.cc/bbs/C_Chat/M.1726382032.A.875.html)
 * [Why video game doors are so hard to get right](https://youtu.be/AYEWsLdLmcc)
 * [Samus Aran Origins: Metroid's Influences Beyond Alien | Hardboiled History](https://youtu.be/dGwWpbHLcXU)
   * Metroid 跟 Zelda 可能也都是借鑑自其他更老的作品非原創
