@@ -101,6 +101,7 @@
   * [如何看待国产游戏《原神》PC端技术性测试被众多网友的嘲讽与批评？](https://www.zhihu.com/question/421354518/answer/1489367440)
     > 请你们认清形势，放弃幻想：“国产单机环境”早就没了，现在只剩下手游厂和小作坊了。这些厂里，想抄的抄不来，能抄的不愿抄。确实有黑神话这样逆势而为的，但他家也是小作坊啊。有些人老想着等待一个英雄，驾着七彩祥云，带他一步登天。可是你们考虑过英雄他的感受么，他容易么，你们一起喝彩，黑神话就不缺钱不缺人了？就不被反向挖墙脚了？热度一过，英雄也得吃饭啊。这时候有人投几个亿，做出一款单机元素满满的游戏，大世界啊，你们到国产游戏里找找，有过吗？这难道不是进步？往死里喷，合适么？
   * [黑神话第一个投资人Daniel：6000万投资20%后，再重注1亿](https://mp.weixin.qq.com/s/8wtOPY9roZYOltcgvBePCw)
+  * [TGA颁奖已经过去了一天，错峰出来说几句心里话](https://m.weibo.cn/detail/5111567333196223)
 * [Final Fantasy 35 週年訪談](https://www.youtube.com/watch?v=HgngEQOFcWs)
   * 坂口確認了 Final Fantasy 是先想好要 FF 的縮寫（模仿 DQ）然後湊字出來的，本來想用 Fighting Fantasy 但已經被 [占用](https://en.wikipedia.org/wiki/Fighting_Fantasy)。最後想不出來採用 Final Fantasy。
   * 因為有學生粉絲問說是不是「最終幻想」的意思，坂口不戳破導致這個版本流傳
