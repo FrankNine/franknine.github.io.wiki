@@ -83,6 +83,7 @@
 * [FMOD Celeste](https://www.fmod.com/docs/2.02/studio/appendix-a-celeste.html)
   * Celeste FMOD 專案檔可供下載
   * [Celeste FMOD Commentary](https://www.twitch.tv/videos/248998904)
+* [認識音檔](https://zonble.github.io/understanding_audio_files/)
 
 
 # 美術
