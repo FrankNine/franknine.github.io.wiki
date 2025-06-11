@@ -112,7 +112,9 @@
   * > “an art form in which by far the most ubiquitous form of expression is that of firing a gun.”
   * > “a culture where violence is understood and implied to be the central means of problem-solving.”
   * [Wanderstop](https://store.steampowered.com/app/1299460) 
-
+* [The life and death of Hideo Kojima](https://www.gq-magazine.co.uk/article/hideo-kojima-interview)
+  * 幾乎喪失視力
+  * 2020 生大病後對於製作作品的急切
 
 # 特定主題
 * GeoGuessr 
