@@ -351,3 +351,7 @@
 
 # UI Layout
 * [How Clay's UI Layout Algorithm Works](https://youtu.be/by9lQvpvMIc)
+
+# 雜項
+* [left-pad](https://azerkoculu.com/posts/left-pad)
+  * left-pad 作者的回憶
