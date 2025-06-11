@@ -30,6 +30,7 @@
 
 # Pipeline
 * [GPU Gems Chapter 28. Graphics Pipeline Performance](https://developer.nvidia.com/gpugems/gpugems/part-v-performance-and-practicalities/chapter-28-graphics-pipeline-performance)
+* [GPU Optimization for GameDev](https://gist.github.com/silvesthu/505cf0cbf284bb4b971f6834b8fec93d)
 
 # ECS
 * [Bob Nystrom - Is There More to Game Architecture than ECS?](https://youtu.be/JxI3Eu5DPwE)
@@ -42,5 +43,5 @@
 # Cache
 * [Cold, Hard Cache Insomniacs Cache Simulator](https://youtu.be/SZOr0m-K5PQ)
 
-
+# 削減工作
 * [going fast is about doing less](https://youtu.be/5rb0vvJ7NCY)
