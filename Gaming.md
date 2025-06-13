@@ -116,6 +116,7 @@
   * 幾乎喪失視力
   * 2020 生大病後對於製作作品的急切
   * [小島秀夫：「我想在創作過程中死去。」](https://www.gq.com.tw/article/gq-hype%E5%B0%8F%E5%B3%B6%E7%A7%80%E5%A4%AB)
+* [打倒风车的人：独立游戏制作人 Artless 访谈](https://indienova.com/indie-game-development/interview-with-chinese-indie-game-developer-artless/)
 
 # 特定主題
 * GeoGuessr 
