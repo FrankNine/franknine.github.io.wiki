@@ -165,6 +165,7 @@
   * 作者表示無法只做成 Unity Plugin，需要 Unity 願意改動引擎本體：  
     https://twitter.com/EricLengyel/status/963237915097628672
 * [Coding Adventure: Rendering Text](https://youtu.be/SO83KQuuZvg)
+* [Rendering Crispy Text On The GPU](https://osor.io/text)
 
 # Image Display
 * [Viewing images](https://wolf.nereid.pl/posts/image-viewer/)
@@ -262,6 +263,9 @@
 
 # 舊系統
 * [Sony Playsation と SEGA Saturn のポリゴン描画の違い](https://www.youtube.com/watch?v=qnGgmlUpwgs)
+
+# 書籤
+* [Technical links](http://tfpsly.free.fr/bookmarks.html)
 
 # 雜項
 ## Dragon Ball Z-Fighting
