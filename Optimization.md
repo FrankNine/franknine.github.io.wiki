@@ -20,10 +20,12 @@
     * Native memory -> Reserved memory: allocated by Unity Memory Manager but not used by any Unity object during capture
 * [Memory allocator customization](https://docs.unity3d.com/Manual/memory-allocator-customization.html)
 * [Unity Developer Summit: Performance Tips & Tricks from a Unity Consultant](https://gdcvault.com/play/1035397/Unity-Developer-Summit-Performance-Tips)
+* [So your code is slow: General C# and DOTS-specific performance tips](https://discussions.unity.com/t/so-your-code-is-slow-general-c-and-dots-specific-performance-tips/1654372)
 * Book
   * [Optimize your game performance for consoles and PCs in Unity](https://unity.com/resources/console-pc-game-performance-optimization-unity-6)
   * [Unity Performance Tuning Bible](https://github.com/CyberAgentGameEntertainment/UnityPerformanceTuningBible)
 * [Oculus Connect 5 | Reinforcing Mobile Performance with RenderDoc](https://youtu.be/CQxkE_56xMU)
+
 # Shader
 * [The Hidden Cost of Shader Instructions](https://interplayoflight.wordpress.com/2025/01/19/the-hidden-cost-of-shader-instructions/)
   * [不使用 atan2 Snap 45 度](https://twitter.com/iquilezles/status/1878967410272965053)
