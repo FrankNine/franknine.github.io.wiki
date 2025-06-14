@@ -105,6 +105,7 @@
 * [Kenshi - Meet the Makers](https://youtu.be/ymYcXCl43-s)
 * [Heavens Vault](https://twitter.com/inkleStudios/status/1780147292617465883)
 * [SIGNALIS](https://twitter.com/laststarfarer/status/1798791066222797187)
+* [亞電](https://twitter.com/takayakata4827/status/1892615653317595577)
 * [Legendary Games Chronicle: Final Fantasy](https://www3.nhk.or.jp/nhkworld/en/shows/3025132/)
 * [Making Neva | Behind the Schemes with Nomada](https://youtu.be/lpwoc1bqN3U)
 * [Critter Crosser](https://www.youtube.com/@RujiKtheComatose/videos)
