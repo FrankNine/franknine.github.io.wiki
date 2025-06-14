@@ -261,6 +261,10 @@
 ## Metaphor ReFantazio
 * https://vkguide.dev/docs/extra-chapter/graphics_analysis_metafor/
 
+# 水
+* [Decided to check out how water is rendered in Counter-Strike 2.](https://bsky.app/profile/hillsguy.bsky.social/post/3lrc7446dzs2j)
+  * [I'll add a bit more context here for anyone interested.](https://bsky.app/profile/skilful.bsky.social/post/3lrjdpb7gas24)
+
 # 舊系統
 * [Sony Playsation と SEGA Saturn のポリゴン描画の違い](https://www.youtube.com/watch?v=qnGgmlUpwgs)
 
