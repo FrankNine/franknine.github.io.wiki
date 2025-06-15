@@ -211,7 +211,10 @@
 * [Type-safe builders﻿](https://kotlinlang.org/docs/type-safe-builders.html)
 
 ## C
-* [How I program C](https://www.youtube.com/watch?v=443UNeGrFoM)
+* [How I program C](https://youtu.be/443UNeGrFoM)
+
+## C#
+* [Deep .NET: Writing async/await from scratch in C# with Stephen Toub and Scott Hanselman](https://youtu.be/R-z2Hv-7nxk)
 
 ## Go
 * [Lies we tell ourselves to keep using Golang](https://fasterthanli.me/articles/lies-we-tell-ourselves-to-keep-using-golang)
