@@ -7,6 +7,7 @@
 * [Structure and Interpretation of Computer Programs - JavaScript Edition](https://sourceacademy.org/sicpjs/foreword02)
   * 第二版課本 JavaScript（2022）
 * [SICP Language](https://docs.racket-lang.org/sicp-manual/SICP_Language.html)
+* [Structure and Interpretation of Computer Programs Interactive Version](https://xuanji.appspot.com/isicp/)
 * [Solving SICP](https://lockywolf.wordpress.com/2021/02/08/solving-sicp/)
 
 ### 筆記
