@@ -220,6 +220,9 @@
 ## Erlang
 * [Learn you some Erlang for great good](https://learnyousomeerlang.com/content)
 
+## OCaml
+* [Real World OCaml](https://dev.realworldocaml.org/toc.html)
+
 ## Go
 * [Lies we tell ourselves to keep using Golang](https://fasterthanli.me/articles/lies-we-tell-ourselves-to-keep-using-golang)
 
