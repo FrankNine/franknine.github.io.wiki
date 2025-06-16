@@ -279,6 +279,12 @@
 * [Jon Shiring Public Tech Talk at Rackspace](https://youtu.be/ayF8e8q_aA8)
 
 
+# AI
+## HFSMBTH
+* [AI Arborist: Proper Cultivation and Care for Your Behavior Trees](https://youtu.be/Qq_xX1JCreI&t=1164s)
+* [Practical application of the HFSMBTH in Alan Wake 2](https://youtu.be/NEKXGMLMjQE)
+* [Flexible Behavior Trees: In search of the mythical HFSMBTH for Collaborative Autonomy in Robotics](https://arxiv.org/abs/2203.05389)
+
 # 雜項
 * [The Secret Behind Valve’s Flickering Lights](https://www.alanzucconi.com/2021/06/15/valve-flickering-lights/)
   * Source 引擎一直使用相同的燈光閃爍 Code
