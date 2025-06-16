@@ -365,3 +365,6 @@
 # 雜項
 * [left-pad](https://azerkoculu.com/posts/left-pad)
   * left-pad 作者的回憶
+## API
+* [Jokes and Humour in the public Android API](https://voxelmanip.se/2025/06/14/jokes-and-humour-in-the-public-android-api/)
+* [CNLabelContactRelationYoungerCousinMothersSiblingsDaughterOrFathersSistersDaughter](https://developer.apple.com/documentation/contacts/cnlabelcontactrelationyoungercousinmotherssiblingsdaughterorfatherssistersdaughter)
