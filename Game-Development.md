@@ -200,6 +200,7 @@
 * [Building An Object System: Features, Tradeoffs, and Pitfalls](https://gdcvault.com/play/1022628/Building-An-Object-System-Features)
 ## ECS
 * Sebastian Aaltonen https://twitter.com/sebaaltonen/status/1917457192027918356
+* [Entity Component System FAQ](https://github.com/SanderMertens/ecs-faq)
 ## Unreal
 * [Unreal Engine powers Marvel Rivals to create a new multiverse of Marvel Heroes](https://www.unrealengine.com/en-US/developer-interviews/unreal-engine-powers-marvel-rivals-to-create-a-new-multiverse-of-marvel-heroes)
 * [On ABZÛ we ripped out multiplayer and lots of other cruft from AActor and UPrimitiveComponent](https://news.ycombinator.com/item?id=43618250)
