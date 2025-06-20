@@ -48,6 +48,9 @@
   * [PS4『God of War』戰神再起紀錄片(繁體中文字幕版)](https://youtu.be/SxgIFnD3b6w)
   * 到 Ascension 市調顯示人們已經厭煩了打打殺殺的 Kratos
   * 被取消的《Internal-7》畫面與介紹
+* Ghost of Yōtei
+  * [《羊蹄山戰鬼》取材之旅系列文](https://blog.zh-hant.playstation.com/2025/05/16/20250516-goy/)
+  * [為《羊蹄山戰鬼》學習文化](https://blog.zh-hant.playstation.com/2025/06/19/20250619-goy/)
 * Hi-Fi RUSH
   * [『Hi-Fi RUSH』のリズムアクションはどうやって生まれたのか！？ | UNREAL FEST 2023 TOKYO](https://youtu.be/seX058XBh-w)
   * [『Hi-Fi RUSH』開発事例 グラフィックスと最適化紹介 | UNREAL FEST 2023 TOKYO](https://youtu.be/gb7qXLnlaB4)
