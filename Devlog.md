@@ -70,6 +70,7 @@
   * [Making Crysis - part 7](https://www.linkedin.com/posts/michael-khaimzon-b81b37_making-crysis-part-7-when-crysis-development-activity-7333034534994624512-N5q2)
   * [Making Crysis – Part 8](https://www.linkedin.com/posts/michael-khaimzon-b81b37_making-crysis-part-8-stay-with-me-guysthis-activity-7333437900681834496-b4P9)
 * Bionic Bay
+  * [獨立遊戲開發者分享會 250525 - 《Bionic Bay: 換影循跡》](https://youtu.be/tlY0OELlPkQ)
   * [Bionic Bay 銷售數據資料](https://www.notion.so/Bionic-Bay-1fcc394fe22080b885f1c9111fd3dfcc)
 * [t3ssel8r](https://www.youtube.com/@t3ssel8r)
   * [Designing a Better Aim Assist for 2D Games](https://youtu.be/yGci-Lb87zs)
