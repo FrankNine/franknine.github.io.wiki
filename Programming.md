@@ -184,6 +184,7 @@
 ### Scheme
 * [A Scheme Primer](https://spritely.institute/static/papers/scheme-primer.html)
 * [Yet Another Scheme Tutorial](http://deathking.github.io/yast-cn/)
+* [How to Design Programs](https://htdp.org/)
 ### 遊戲應用
 * [Dan Liebgold - Racket on the Playstation 3? It's Not What you Think!](https://youtu.be/oSmqbnhHp1c)
 * [Crash Bandicoot Co-Creator Andy Gavin: Extended Interview: G.O.O.L.](https://youtu.be/pSHj5UKSylk?t=5892)
