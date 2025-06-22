@@ -159,6 +159,12 @@
 * [What Color is Your Function?](https://journal.stuffwithstuff.com/2015/02/01/what-color-is-your-function/)
 * [Iteration Inside and Out](https://journal.stuffwithstuff.com/2013/01/13/iteration-inside-and-out/)
 
+## Kent Beck
+* [TDD, AI agents and coding with Kent Beck](https://youtu.be/aSXaxOdVtAQ)
+  * XP 不一定需要 Pair Programming，但要持續改善
+  * TDD 對 Kent 來說比較是心理方面安定要素
+  * Agile Manifesto 他參與不多，比較想命名為 Collaborative Manifesto
+
 # 名人對談（戰）
 * [Is TDD Dead? - DHH vs Kent Beck - TDD or not](https://martinfowler.com/articles/is-tdd-dead/)
 * ["Clean" Code, Horrible Performance - Casey Muratori vs Uncle Bob - Is clean code bad](https://github.com/cmuratori/misc/blob/main/cleancodeqa.md)
