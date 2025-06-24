@@ -170,7 +170,8 @@
 
 # 引擎
 * [CUSTOM GAME ENGINES: A Small Study](https://gist.github.com/raysan5/909dc6cf33ed40223eb0dfe625c0de74)
-  * [From Assassin's Creed to Rainbow Six Siege: Anvil brings iconic games to life for 20 years](https://youtu.be/klKqvrKYKTs)
+* [From Assassin's Creed to Rainbow Six Siege: Anvil brings iconic games to life for 20 years](https://youtu.be/klKqvrKYKTs)
+* [Showcasing new Northlight technology in Alan Wake 2](https://www.remedygames.com/article/how-northlight-makes-alan-wake-2-shine)
 * [Tyler Glaiel - Open Source libraries I use in my game engine and really like a lot](https://twitter.com/TylerGlaiel/status/1642625030940131328)
 * [flibit_unreal_unity](https://gist.github.com/flibitijibibo/035087d8736441786b10e8c3879d50dd)
 * Casey Muratori: [Game Development Post-Unity](https://www.computerenhance.com/p/game-development-post-unity)
