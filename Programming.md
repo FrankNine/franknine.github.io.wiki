@@ -185,6 +185,7 @@
 * [Composition over Inheritance](https://youtu.be/wfMtDGfHWpA)
   * Composition > Inheritance 範例
 * [A list of programming playgrounds](https://jvns.ca/blog/2023/04/17/a-list-of-programming-playgrounds/)
+* [10 Most(ly dead) Influential Programming Languages](https://www.hillelwayne.com/post/influential-dead-languages/)
 
 ## Lisp
 ### Scheme
