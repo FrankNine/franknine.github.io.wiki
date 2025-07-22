@@ -152,6 +152,7 @@
   * 雖然 Facebook 持續 Rewrite 求效能，但是不是也是低效能的東西先讓他們出 Feature 活下來才有後面的求效能？
 * [Twenty Minutes of Reasons to Use the RemedyBG Debugger](https://youtu.be/r9eQth4Q5jg)
 * [Video Game Programming From Scratch With Casey Muratori](https://corecursive.com/062-game-programming/)
+* [The Big OOPs: Anatomy of a Thirty-five-year Mistake](https://youtu.be/wo84LFzx5nI)
 
 ## Design Pattern：Bob Nystrom
 * [Game Programming Patterns](https://gameprogrammingpatterns.com/)
