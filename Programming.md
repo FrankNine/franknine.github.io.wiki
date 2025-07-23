@@ -156,6 +156,7 @@
   * 編譯期架構不應該總是跟 Domain 形狀綁定
   * 直覺的解釋有可能阻礙更好的 Insight 浮現
   * [Game Entities in Thief: The Dark Project](https://youtu.be/5di7jmHKAQs)
+  * [Citation](https://www.computerenhance.com/p/the-big-oops-anatomy-of-a-thirty)
 
 ## Design Pattern：Bob Nystrom
 * [Game Programming Patterns](https://gameprogrammingpatterns.com/)
