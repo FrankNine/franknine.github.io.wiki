@@ -126,7 +126,7 @@
 * [Railway Oriented Programming](https://fsharpforfunandprofit.com/rop/)
   * > [Twitter](https://twitter.com/aaefiikmnnnr/status/1451826450441531393)：Monad 不難，但是他沒有現實中的比方。看到在打比方的教學就直接關掉，像是盒子、馬桶塞甚麼的。唯一可以看的比方是 Scott Wlaschin 的 Railway Oriented Programming[0]，但是鐵路比方的是 Maybe Monad 不是 Monad。Monad 就是這麼 Meta，但是不難。
 
-## Optimization：Casey Muratori
+## Casey Muratori
 * [Simple Code, High Performance](https://youtu.be/Ge3aKEmZcqY)
   * Witness 的 Ray Cast 案例：以對問題的知識限縮問題的 Domain，尋求以簡單解替代通用解（ex 往下透影取代可以任方向射線的 Ray Cast Library）
   * > [Twitter](https://twitter.com/aaefiikmnnnr/status/1449646746154377218)：最佳化之神終於做了比較入門的教學 (大部分聽得懂)。用第一原則分析硬體能做多少 ops，會發現現在很多程式都比理論速度慢三個數量級以上。不過這也大概是業界不同的關係，遊戲界效能就是真金白銀的競爭優勢，早期大家都是比誰能從機器榨出比較多的效能來畫面輾壓對方。
@@ -153,6 +153,9 @@
 * [Twenty Minutes of Reasons to Use the RemedyBG Debugger](https://youtu.be/r9eQth4Q5jg)
 * [Video Game Programming From Scratch With Casey Muratori](https://corecursive.com/062-game-programming/)
 * [The Big OOPs: Anatomy of a Thirty-five-year Mistake](https://youtu.be/wo84LFzx5nI)
+  * 編譯期架構不應該總是跟 Domain 形狀綁定
+  * 直覺的解釋有可能阻礙更好的 Insight 浮現
+  * [Game Entities in Thief: The Dark Project](https://youtu.be/5di7jmHKAQs)
 
 ## Design Pattern：Bob Nystrom
 * [Game Programming Patterns](https://gameprogrammingpatterns.com/)
