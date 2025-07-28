@@ -12,10 +12,12 @@
 * [Red Blob Games](https://www.redblobgames.com/)
 * [Song Ho OpenGL](http://www.songho.ca/opengl/index.html)
 
+
 # 教學作家
 * [Bartosz Ciechanowski](https://ciechanow.ski/)
 * [Sebastian Lague](https://www.youtube.com/@SebastianLague)
 * [Alan Zucconi](https://www.alanzucconi.com/)
+
 
 # 光學
 * [Lights and Shadows](https://ciechanow.ski/lights-and-shadows/)
@@ -66,6 +68,7 @@
 * Unreal Z-UP
   * [Sorry y’all I was young and this coordinate system stuff was confusing](https://twitter.com/TimSweeneyEpic/status/952661474501111808)
   * [Unreal 5.6 加入 Y-UP](https://twitter.com/TimSweeneyEpic/status/1930678660098408669)
+
 
 # Shader
 * [The Book of Shaders](https://thebookofshaders.com/)
@@ -167,8 +170,10 @@
 * [Coding Adventure: Rendering Text](https://youtu.be/SO83KQuuZvg)
 * [Rendering Crispy Text On The GPU](https://osor.io/text)
 
+
 # Image Display
 * [Viewing images](https://wolf.nereid.pl/posts/image-viewer/)
+
 
 # 2D Sprite Filtering
 * [Tim Soret 評八方旅人](https://twitter.com/timsoret/status/1017673147590561793)
@@ -208,6 +213,11 @@
 [Raymarching The Gunk](https://jarllarsson.github.io/gen/gunkraymarcher.html)
 
 
+# 反射
+* [Alignment chart](https://twitter.com/bgolus/status/1754789542035628048)
+* [Walking Dead](https://twitter.com/boundarybreak/status/1949170064994824327)
+
+
 # 手作
 ## Rasterizer
 * [Tiny Renderer or how OpenGL works](https://github.com/ssloy/tinyrenderer/wiki/Lesson-0:-getting-started)
@@ -239,6 +249,7 @@
 * [Creating Portals in Unreal for Psychonauts 2](https://youtu.be/w-Z1Fx0LvDc)
   * 最詳盡的傳送門實作教學
 
+
 # Frame 分析
 ## Behind the Pretty Frames
 * [Behind the Pretty Frames: Resident Evil](https://mamoniem.com/behind-the-pretty-frames-resident-evil/)
@@ -261,15 +272,19 @@
 ## Metaphor ReFantazio
 * https://vkguide.dev/docs/extra-chapter/graphics_analysis_metafor/
 
+
 # 水
 * [Decided to check out how water is rendered in Counter-Strike 2.](https://bsky.app/profile/hillsguy.bsky.social/post/3lrc7446dzs2j)
   * [I'll add a bit more context here for anyone interested.](https://bsky.app/profile/skilful.bsky.social/post/3lrjdpb7gas24)
 
+
 # 舊系統
 * [Sony Playsation と SEGA Saturn のポリゴン描画の違い](https://www.youtube.com/watch?v=qnGgmlUpwgs)
 
+
 # 書籤
 * [Technical links](http://tfpsly.free.fr/bookmarks.html)
+
 
 # 雜項
 ## Dragon Ball Z-Fighting
