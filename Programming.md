@@ -319,6 +319,9 @@
 # OAuth
 * [OAuth from First Principles](https://stack-auth.com/blog/oauth-from-first-principles)
 
+# Handle over Pointer
+* [Handles are the better pointers](https://floooh.github.io/2018/06/17/handles-vs-pointers.html)
+
 # Backend API
 * [Problem Details (RFC 9457): Doing API Errors Well](https://swagger.io/blog/problem-details-rfc9457-doing-api-errors-well)
 * [Problem Details (RFC 9457): Getting Hands-On with API Error Handling](https://swagger.io/blog/problem-details-rfc9457-api-error-handling/)
