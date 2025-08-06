@@ -54,7 +54,8 @@
 * [What Every Programmer Should Know About Floating-Point Arithmetic](https://floating-point-gui.de/)
 * [浮點數一直兩倍到出現一分錢的誤差](https://twitter.com/DJSnM/status/1684289075682115585)
 * [The Secrets of Floating-Point Numbers](https://asawicki.info/articles/secrets_of_floating_point_numbers_en.php)
-
+* [Float Exposed](https://float.exposed/)
+  * [Integer Exposed](https://integer.exposed/)
 
 # Z-Buffer
 * [Depth Precision Visualized](https://developer.nvidia.com/content/depth-precision-visualized)
