@@ -236,6 +236,7 @@
 
 ## OCaml
 * [Real World OCaml](https://dev.realworldocaml.org/toc.html)
+* [Why I chose OCaml as my primary language](https://xvw.lol/en/articles/why-ocaml.html)
 
 ## Go
 * [Lies we tell ourselves to keep using Golang](https://fasterthanli.me/articles/lies-we-tell-ourselves-to-keep-using-golang)
