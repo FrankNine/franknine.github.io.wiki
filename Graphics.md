@@ -133,6 +133,7 @@
 * [Computer Color is Broken](https://youtu.be/LKnqECcg6Gw)
   * Gamma Space
   * 顏色內插不應該在 Gamma Space 執行，應該在 Linear Space
+* [What is a color space?](https://www.makingsoftware.com/chapters/color-spaces-models-and-gamuts)
 * [A perceptual color space for image processing](https://bottosson.github.io/posts/oklab/)
   * 號稱比 Linear Interpolation 更好、介於 Gamma 跟 Linear 之間的 Oklab Perceptual Interpolation
   * [Adobe 採用](https://twitter.com/bjornornorn/status/1453069681082896394)
