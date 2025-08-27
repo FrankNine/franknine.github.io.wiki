@@ -81,6 +81,7 @@
 # Vulkan
 * [Vulkan Tutorial](https://vulkan-tutorial.com/Introduction)
 * [API without Secrets: Introduction to Vulkan* Part 1: The Beginning](https://www.intel.com/content/www/us/en/developer/articles/training/api-without-secrets-introduction-to-vulkan-part-1.html)
+* [What is the difference between framebuffer and image in Vulkan?](https://stackoverflow.com/questions/39557141/what-is-the-difference-between-framebuffer-and-image-in-vulkan)
 
 
 # 數學
