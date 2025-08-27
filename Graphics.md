@@ -78,6 +78,10 @@
 * [Removing Banding in Linelight](https://pixelmager.github.io/linelight/banding)
   * 蓄意加入 Noise
 
+# Vulkan
+* [Vulkan Tutorial](https://vulkan-tutorial.com/Introduction)
+* [API without Secrets: Introduction to Vulkan* Part 1: The Beginning](https://www.intel.com/content/www/us/en/developer/articles/training/api-without-secrets-introduction-to-vulkan-part-1.html)
+
 
 # 數學
 * [3Blue1Brown](https://www.youtube.com/@3blue1brown)
