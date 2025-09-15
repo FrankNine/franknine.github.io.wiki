@@ -56,6 +56,7 @@
 * [The Secrets of Floating-Point Numbers](https://asawicki.info/articles/secrets_of_floating_point_numbers_en.php)
 * [Float Exposed](https://float.exposed/)
   * [Integer Exposed](https://integer.exposed/)
+* [無限走廊](https://x.com/kameinon/status/1967185431197622521)
 
 # Z-Buffer
 * [Depth Precision Visualized](https://developer.nvidia.com/content/depth-precision-visualized)
