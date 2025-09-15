@@ -201,6 +201,7 @@
 * [Untangling Lifetimes: The Arena Allocator](https://www.rfleury.com/p/untangling-lifetimes-the-arena-allocator)
 * [Enter The Arena (Talk)](https://www.rfleury.com/p/enter-the-arena-talk)
 * [Memory Arenas, Explained Simply](https://youtu.be/hI9aN8ZG4vg)
+* [John Lakos “Local ('Arena') Memory Allocators](https://youtu.be/nZNd5FjSquk)
 ## Data-Oriented
 * [Building An Object System: Features, Tradeoffs, and Pitfalls](https://gdcvault.com/play/1022628/Building-An-Object-System-Features)
 ## ECS
