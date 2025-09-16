@@ -121,6 +121,8 @@
 * [Stencil Portal in Unity — VFX Breakdown](https://shahriyarshahrabi.medium.com/stencil-portal-in-unity-vfx-breakdown-3dd76b60ad07)
 * [The easiest way to render an outline in Unity](https://ameye.dev/notes/easiest-outline-in-unity/)
 * [Unity の DX11 向け機能のサンプルを読んでみた](https://tips.hecomi.com/entry/2016/06/06/003119)
+* [【Unity Shader编程】之十六 基于MatCap实现适于移动平台的“次时代”车漆Shader](https://blog.csdn.net/poem_qianmo/article/details/55803629)
+* [Unity移动端动态阴影总结](https://zhuanlan.zhihu.com/p/26662359)
 ## Bgolus
 * [Switching between regular alpha and alpha fade in shader pragma](https://discussions.unity.com/t/switching-between-regular-alpha-and-alpha-fade-in-shader-pragma/760622/2)
 * [Some more advanced shader questions](https://discussions.unity.com/t/some-more-advanced-shader-questions/866506/2)
