@@ -53,6 +53,7 @@
 ## ECS
 * Sebastian Aaltonen https://twitter.com/sebaaltonen/status/1917457192027918356
 * [Entity Component System FAQ](https://github.com/SanderMertens/ecs-faq)
+* [浅谈《守望先锋》中的 ECS 构架](https://blog.codingnow.com/2017/06/overwatch_ecs.html)
 ## Source Available
 * https://twitter.com/id_aa_carmack/status/1895507887658578403
 ## Console
