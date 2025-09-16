@@ -15,7 +15,7 @@
 * Casey Muratori
   * [Game Development Post-Unity](https://www.computerenhance.com/p/game-development-post-unity)
 * Mike Acton
-  *[Port a Unity Game to Your Own Engine](https://www.altdevarts.com/p/port-a-unity-game-to-your-own-engine)
+  * [Port a Unity Game to Your Own Engine](https://www.altdevarts.com/p/port-a-unity-game-to-your-own-engine)
 * [Making Video Games in 2025 (without an engine)](https://noelberry.ca/posts/making_games_in_2025/)
 ## WASM
 * [Porting Terraria and Celeste to WebAssembly](https://velzie.rip/blog/celeste-wasm)
