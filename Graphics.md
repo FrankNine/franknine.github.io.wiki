@@ -11,6 +11,8 @@
 * [Graphics Codex](https://graphicscodex.com/app/app.html)
 * [Red Blob Games](https://www.redblobgames.com/)
 * [Song Ho OpenGL](http://www.songho.ca/opengl/index.html)
+* [Learn OpenGL](https://learnopengl.com/)
+* [Vulkan Tutorial](https://vulkan-tutorial.com/)
 
 
 # 教學作家
