@@ -1,4 +1,5 @@
 # Blog
+* [aras-p](https://aras-p.info/tags/unity/)
 * [Seba's Lab](https://www.sebaslab.com/)
 
 # 架構
@@ -8,9 +9,17 @@
 * [Custom == operator, should we keep it?](https://unity.com/blog/engine-platform/custom-operator-should-we-keep-it)
 * [Conditional compilation in Unity](https://docs.unity3d.com/Manual/platform-dependent-compilation.html)
 
+# IL2CPP
+* [An introduction to IL2CPP internals](https://unity.com/blog/engine-platform/an-introduction-to-ilcpp-internals)
+* [IL2CPP internals: Method calls](https://unity.com/blog/engine-platform/il2cpp-internals-method-calls)
+
+# Editor
+* [Unity エディター拡張入門](https://web.archive.org/web/20190224083502/http://anchan828.github.io/editor-manual/web/)
+
 # UI
 * [UnityのuGUIのレイアウト調整機能について解説してみる（RectTransform入門）](https://tsubakit1.hateblo.jp/entry/2014/12/19/033946)
 * [Unity项目中UI同学需知的程序相关要点](https://www.jianshu.com/p/5a11073e2b77)
+* [Unity UI Best Practices](https://discussions.unity.com/t/unity-ui-best-practices/573484)
 
 # Serialization
 * [Serialization in Unity](https://web.archive.org/web/20140626031850/http://blogs.unity3d.com/2014/06/24/serialization-in-unity/)
@@ -25,11 +34,18 @@
 * [Screen Space Local Reflection](https://discussions.unity.com/t/screen-space-local-reflection/517596)
 * [Screen Space Reflections in Unity 5](https://www.kode80.com/blog/2015/03/11/screen-space-reflections-in-unity-5/index.html)
 
+# Audio Latency
+* 5argon
+  * [Android Native Audio Primer for Unity Developers](https://medium.com/@5argon/androids-native-audio-primer-for-unity-developers-65acf66dd124)
+  * [Unity’s Android audio latency improvement in 2019.1.0](https://medium.com/@5argon/unitys-android-audio-latency-improvement-in-2019-1-0-ebcffc31a947)
+* [Android Sound Latency Fix](https://discussions.unity.com/t/android-sound-latency-fix/577153)
+
 # 最佳化
 ## 記憶體
 * [Reducing Memory Usage in Unity, C# and .NET/Mono](https://andrewfray.wordpress.com/2013/02/04/reducing-memory-usage-in-unity-c-and-netmono/)
 * [C# Memory Management for Unity Developers (part 1 of 3)](https://www.gamedeveloper.com/programming/c-memory-management-for-unity-developers-part-1-of-3-)
 * [Unity Internals: Memory and Performance](https://www.slideshare.net/slideshow/unity-internals-memory-and-performance/35909332#6)
+* [C# memory and performance tips for Unity](https://www.gamedeveloper.com/programming/c-memory-and-performance-tips-for-unity)
 
 # CI
 * [FAILED TO establish the default connection to the WindowServer](https://stackoverflow.com/questions/13966595/build-unity-project-with-jenkins-failed)
@@ -44,6 +60,7 @@
 # API
 * [StaticBatchingUtility](https://docs.unity3d.com/ScriptReference/StaticBatchingUtility.html)
 * [Transform.lossyScale](https://docs.unity3d.com/ScriptReference/Transform-lossyScale.html)
+* [MaterialPropertyDrawer](https://docs.unity3d.com/ScriptReference/MaterialPropertyDrawer.html)
 
 # Script
 * [Unity Patterns](https://web.archive.org/web/20150821045700/http://unitypatterns.com:80/)
@@ -64,3 +81,4 @@
 # 雜項
 * [Unite 2014 - The Hack Spectrum: Tips, Tricks and Hacks for Unity](https://youtu.be/SyR4OYZpVqQ)
 * [Unity Tip](https://web.archive.org/web/20231015061417/https://unitytip.com/)
+* [The Knight of U](https://theknightsofu.com/blog)
