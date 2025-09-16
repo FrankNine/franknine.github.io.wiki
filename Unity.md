@@ -14,6 +14,9 @@
 * [IL2CPP internals: Method calls](https://unity.com/blog/engine-platform/il2cpp-internals-method-calls)
 * [Instantly Boost Unity Game Performance With IL2CPP_USE_SPARSEHASH](https://gamedev.center/instantly-boost-unity-game-performance-with-il2cpp_use_sparsehash/)
 
+# 熱更新
+* [腾讯开源手游热更新方案，Unity3D 下的 Lua 编程](https://www.infoq.cn/news/2017/01/C-NET-Lua-Unity3D/)
+
 # Editor
 * [Unity エディター拡張入門](https://web.archive.org/web/20190224083502/http://anchan828.github.io/editor-manual/web/)
 
@@ -28,12 +31,23 @@
 
 # AssetBundle
 * [Unity3D asset bundle 格式简析](https://blog.codingnow.com/2014/08/unity3d_asset_bundle.html)
+* [How can I check which Assets are included in an Asset bundle?](https://support.unity.com/hc/en-us/articles/115000355246-How-can-I-check-which-Assets-are-included-in-an-Asset-bundle)
+
+# WebExtract / Binary2Text
+* [UnityDataTool](https://github.com/Unity-Technologies/UnityDataTools)
+* [[2018 TGDF] 刘伟贤 ─【Unity 議程】AssetBundle 細節解析](https://youtu.be/mMjcDjM8Fm8)
+
+# 破解
+## TypeTree
+* [TypeTreeDumper](https://github.com/DaZombieKiller/TypeTreeDumper)
+* [TypeTreeDumps](https://github.com/AssetRipper/TypeTreeDumps)
 
 # Rendering
 * [HLSL shader examples in the Built-in Render Pipeline](https://docs.unity3d.com/Manual/built-in-shader-examples.html)
 * [猫都能学会的Unity3D Shader入门指南](https://onevcat.com/2013/07/shader-tutorial-1/)
 * [Screen Space Local Reflection](https://discussions.unity.com/t/screen-space-local-reflection/517596)
 * [Screen Space Reflections in Unity 5](https://www.kode80.com/blog/2015/03/11/screen-space-reflections-in-unity-5/index.html)
+* [Outline Post Process in Unity Shader Graph (URP)](https://danielilett.com/2023-03-21-tut7-1-fullscreen-outlines/)
 
 # Audio Latency
 * 5argon
