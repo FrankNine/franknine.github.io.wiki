@@ -28,6 +28,9 @@
 * [IL2CPP internals: Method calls](https://unity.com/blog/engine-platform/il2cpp-internals-method-calls)
 * [Instantly Boost Unity Game Performance With IL2CPP_USE_SPARSEHASH](https://gamedev.center/instantly-boost-unity-game-performance-with-il2cpp_use_sparsehash/)
 
+# Incremental Source Generator
+* [【Unity】【Rider】Unity向けのIncremental Source GeneratorをイチからつくってUnityで動かすまでの手順まとめ](https://light11.hatenadiary.com/entry/2025/06/16/195338)
+
 # 熱更新
 * [腾讯开源手游热更新方案，Unity3D 下的 Lua 编程](https://www.infoq.cn/news/2017/01/C-NET-Lua-Unity3D/)
 
@@ -41,6 +44,9 @@
 * [UnityのuGUIのレイアウト調整機能について解説してみる（RectTransform入門）](https://tsubakit1.hateblo.jp/entry/2014/12/19/033946)
 * [Unity项目中UI同学需知的程序相关要点](https://www.jianshu.com/p/5a11073e2b77)
 * [Unity UI Best Practices](https://discussions.unity.com/t/unity-ui-best-practices/573484)
+
+# Input System
+* [【Unity】Input Systemでキー割り当ての重複を調べる](https://nekojara.city/unity-input-system-binding-overlap)
 
 # Serialization
 * [Serialization in Unity](https://web.archive.org/web/20140626031850/http://blogs.unity3d.com/2014/06/24/serialization-in-unity/)
