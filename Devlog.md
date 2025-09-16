@@ -2,6 +2,7 @@
 * Lucas Pope
   * [Topic: Return of the Obra Dinn [Releasing Oct 18]](https://forums.tigsource.com/index.php?topic=40832)
   * [Topic: Papers, Please [Available 8/8]](https://forums.tigsource.com/index.php?topic=29750)
+    * [Localizing Papers, Please](https://dukope.tumblr.com/post/83177288060/localizing-papers-please-papers-please-was)
   * [Mars After Midnight](https://dukope.itch.io/mars-after-midnight/devlog/506740/sound-design)
 * [Topic: Leilani's Island](https://forums.tigsource.com/index.php?topic=46289.0)
   * 神級 2D Platformer Devlog
