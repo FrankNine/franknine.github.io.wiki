@@ -12,6 +12,9 @@
 * [GAMES-Webinar](https://space.bilibili.com/512313464/channel/series)
   * [计算机图形学与混合现实在线平台](https://games-cn.org/)
 
+# Blog
+* [Ask a Game Dev](https://askagamedev.tumblr.com/)
+
 
 # 遊戲設計
 ## YouTube 頻道
