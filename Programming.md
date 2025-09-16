@@ -286,6 +286,9 @@
 # Effect
 * [A Series of Unfortunate Effects](https://youtu.be/y5jZnMImbMY)
 
+# 依賴
+[Inversion of Control Containers and the Dependency Injection pattern](https://www.martinfowler.com/articles/injection.html)
+
 # 測試
 * [Automated testing for Call of Duty](https://www.youtube.com/watch?v=6OVFbLnIFR4)
   * Per-commit build 約 30 分，會平行建置，真的塞車會 skip
