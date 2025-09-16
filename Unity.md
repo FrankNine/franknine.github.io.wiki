@@ -49,6 +49,9 @@
 * [Learn to save memory usage by improving the way you use AssetBundles](https://unity.com/blog/engine-platform/learn-to-save-memory-usage-by-improving-the-way-you-use-assetbundles)
 * [AssetGraph](https://docs.unity3d.com/Packages/com.unity.assetgraph@1.6/manual/index.html)
 
+# Addressable
+* [Unity Addressable 獨立資源包](https://arclee0117.wordpress.com/2020/09/10/unity-addressable-%E7%8D%A8%E7%AB%8B%E8%B3%87%E6%BA%90%E5%8C%85)
+
 # Plugin
 * [Android Studio を利用して C++ のスタティックライブラリ（.a）をUnity（C#）向けに作成する](https://zenn.dev/meson_tech_blog/articles/make-library-for-unity-for-android)
 * [DesktopSamples](https://github.com/Unity-Technologies/DesktopSamples)
