@@ -66,6 +66,14 @@
 * [Outline Post Process in Unity Shader Graph (URP)](https://danielilett.com/2023-03-21-tut7-1-fullscreen-outlines/)
 * [ShaderDebugPrint.hlsl](https://github.com/Unity-Technologies/Graphics/blob/master/Packages/com.unity.render-pipelines.core/ShaderLibrary/ShaderDebugPrint.hlsl)
 * [【Unity】Z-Fightingと計算誤差【RenderDoc】](https://zenn.dev/r_ngtm/articles/unity-z-fighting)
+## Debug
+* [Debug shaders with Visual Studio](https://docs.unity3d.com/Manual/SL-DebuggingD3D11ShadersWithVS.html)
+  * `#pragma enable_d3d11_debug_symbols`
+* [Debug shaders with PIX](https://docs.unity3d.com/Manual/DebuggingShadersWithPIX.html)
+### RenderDoc
+* [RenderDoc integration](https://docs.unity3d.com/6000.2/Documentation/Manual/RenderDocIntegration.html)
+* [When Unity's Frame Debugger is not enough: RenderDoc](https://www.gamedeveloper.com/programming/when-unity-s-frame-debugger-is-not-enough-renderdoc)
+* RenderDoc 可用 `#pragma enable_d3d11_debug_symbols`
 
 # Audio Latency
 * 5argon
@@ -115,6 +123,9 @@
 ## WebView
 * [UniWebView](https://docs.uniwebview.com/)
 * [gree/unity-webview](https://github.com/gree/unity-webview)
+
+# 案例
+* [腾讯是如何利用Unity引擎技术实现首个3A级手游画面的？](https://xueqiu.com/1058212218/126673368)
 
 # 雜項
 * [Unite 2014 - The Hack Spectrum: Tips, Tricks and Hacks for Unity](https://youtu.be/SyR4OYZpVqQ)
