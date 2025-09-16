@@ -1,5 +1,7 @@
 # Blog
 * [aras-p](https://aras-p.info/tags/unity/)
+* [Catlike Coding](https://catlikecoding.com/unity/tutorials/)
+* [Sebastian Lague](https://www.youtube.com/@SebastianLague)
 * [Seba's Lab](https://www.sebaslab.com/)
 * [逝水追风](https://blog.csdn.net/ZhangDi2017)
 ## 離職感言
