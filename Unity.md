@@ -5,7 +5,6 @@
 * [Random thoughts about Unity](https://aras-p.info/blog/2024/08/11/Random-thoughts-about-Unity/)
 * [My Work at Unity](https://runevision.com/tech/unitywork/)
 
-
 # 架構
 * [Inversion of Control with Unity](https://www.sebaslab.com/ioc-container-unity-part-1/)
 * [Dependency injection](https://web.archive.org/web/20210506125228/http://wiki.unity3d.com/index.php/Dependency_injection)
@@ -14,6 +13,9 @@
 # C#
 * [Custom == operator, should we keep it?](https://unity.com/blog/engine-platform/custom-operator-should-we-keep-it)
 * [Conditional compilation in Unity](https://docs.unity3d.com/Manual/platform-dependent-compilation.html)
+
+# [UniTask](https://github.com/Cysharp/UniTask)
+* [Unity - CancellationTokenの生成・使い方完全ガイド](https://yotiky.hatenablog.com/entry/unity_cancellationtoke-guide#-CancellationToken-%E3%81%AE%E7%94%9F%E6%88%90%E5%8F%96%E5%BE%97%E6%89%8B%E6%AE%B5%E5%AE%8C%E5%85%A8%E3%83%AA%E3%82%B9%E3%83%88)
 
 # IL2CPP
 * [An introduction to IL2CPP internals](https://unity.com/blog/engine-platform/an-introduction-to-ilcpp-internals)
