@@ -72,9 +72,11 @@
 
 # CI
 * [FAILED TO establish the default connection to the WindowServer](https://stackoverflow.com/questions/13966595/build-unity-project-with-jenkins-failed)
+* [Gitlab Runner as Windows service freezed when building Unity project](https://dxball.github.io/2020/05/gitlab-runner-service-unity-build-failed/)
 
 # Mobile
 * [Unity3D移动平台动态读取外部文件全解析](https://www.cnblogs.com/murongxiaopifu/p/4199541.html)
+* [【Unity】iOS で HealthKit から歩数を取得する NativePlugin 開発](https://qiita.com/Teach/items/44af894e625ec3918708)
 
 # Crash Handling
 ## Symbolicate
