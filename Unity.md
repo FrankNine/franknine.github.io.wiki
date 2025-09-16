@@ -3,7 +3,9 @@
 * [Seba's Lab](https://www.sebaslab.com/)
 
 # 架構
+* [Inversion of Control with Unity](https://www.sebaslab.com/ioc-container-unity-part-1/)
 * [Dependency injection](https://web.archive.org/web/20210506125228/http://wiki.unity3d.com/index.php/Dependency_injection)
+* [VContainer](https://vcontainer.hadashikick.jp/)
 
 # C#
 * [Custom == operator, should we keep it?](https://unity.com/blog/engine-platform/custom-operator-should-we-keep-it)
