@@ -9,6 +9,8 @@
 * [Inversion of Control with Unity](https://www.sebaslab.com/ioc-container-unity-part-1/)
 * [Dependency injection](https://web.archive.org/web/20210506125228/http://wiki.unity3d.com/index.php/Dependency_injection)
 * [VContainer](https://vcontainer.hadashikick.jp/)
+## ECS
+* [Entity system architecture with Unity](https://youtu.be/1wvMXur19M4)
 
 # C#
 * [Custom == operator, should we keep it?](https://unity.com/blog/engine-platform/custom-operator-should-we-keep-it)
@@ -27,8 +29,10 @@
 
 # Editor
 * [Unity エディター拡張入門](https://web.archive.org/web/20190224083502/http://anchan828.github.io/editor-manual/web/)
+* [Going deep with IMGUI and Editor Customization](https://unity.com/blog/engine-platform/imgui-and-editor-customization)
 
 # UI
+* [Unity UGUI —— 鼠标穿透UI问题（Unity官方的解决方法）](https://www.cnblogs.com/fly-100/p/4570366.html)
 * [UnityのuGUIのレイアウト調整機能について解説してみる（RectTransform入門）](https://tsubakit1.hateblo.jp/entry/2014/12/19/033946)
 * [Unity项目中UI同学需知的程序相关要点](https://www.jianshu.com/p/5a11073e2b77)
 * [Unity UI Best Practices](https://discussions.unity.com/t/unity-ui-best-practices/573484)
@@ -41,16 +45,19 @@
 * [Unity3D asset bundle 格式简析](https://blog.codingnow.com/2014/08/unity3d_asset_bundle.html)
 * [Unity Asset Bundles tips and pitfalls](https://unity.com/blog/engine-platform/unity-asset-bundles-tips-pitfalls)
 * [How can I check which Assets are included in an Asset bundle?](https://support.unity.com/hc/en-us/articles/115000355246-How-can-I-check-which-Assets-are-included-in-an-Asset-bundle)
+* [AssetGraph](https://docs.unity3d.com/Packages/com.unity.assetgraph@1.6/manual/index.html)
 
 # Plugin
 * [Android Studio を利用して C++ のスタティックライブラリ（.a）をUnity（C#）向けに作成する](https://zenn.dev/meson_tech_blog/articles/make-library-for-unity-for-android)
 * [DesktopSamples](https://github.com/Unity-Technologies/DesktopSamples)
+* [How to Write Native Plugins for Unity](https://www.alanzucconi.com/2015/10/11/how-to-write-native-plugins-for-unity/)
 
 # WebExtract / Binary2Text
 * [UnityDataTool](https://github.com/Unity-Technologies/UnityDataTools)
 * [[2018 TGDF] 刘伟贤 ─【Unity 議程】AssetBundle 細節解析](https://youtu.be/mMjcDjM8Fm8)
 
 # 破解
+* [A practical tutorial to hack (and protect) Unity games](https://www.alanzucconi.com/2015/09/02/a-practical-tutorial-to-hack-and-protect-unity-games/)
 ## TypeTree
 * [TypeTreeDumper](https://github.com/DaZombieKiller/TypeTreeDumper)
 * [TypeTreeDumps](https://github.com/AssetRipper/TypeTreeDumps)
@@ -59,18 +66,24 @@
 * [Unity(YetAnotherHttpHandler)とMagicOnionで自己署名証明書を使ったHTTPS&HTTP/2通信](https://zenn.dev/toutou/articles/2611fe24bd1939)
 
 # Rendering
+* [Rendering and Shading](https://learn.unity.com/tutorial/rendering-and-shading)
 * [HLSL shader examples in the Built-in Render Pipeline](https://docs.unity3d.com/Manual/built-in-shader-examples.html)
 * [猫都能学会的Unity3D Shader入门指南](https://onevcat.com/2013/07/shader-tutorial-1/)
 * [Screen Space Local Reflection](https://discussions.unity.com/t/screen-space-local-reflection/517596)
 * [Screen Space Reflections in Unity 5](https://www.kode80.com/blog/2015/03/11/screen-space-reflections-in-unity-5/index.html)
+* [Next-Gen Cel Shading in Unity 5.6](https://www.gamedeveloper.com/programming/next-gen-cel-shading-in-unity-5-6)
+* [Adventures in postprocessing with Unity](https://interplayoflight.wordpress.com/2015/07/03/adventures-in-postprocessing-with-unity/)
 * [Outline Post Process in Unity Shader Graph (URP)](https://danielilett.com/2023-03-21-tut7-1-fullscreen-outlines/)
-* [ShaderDebugPrint.hlsl](https://github.com/Unity-Technologies/Graphics/blob/master/Packages/com.unity.render-pipelines.core/ShaderLibrary/ShaderDebugPrint.hlsl)
+* [Utilising Unity shaders to recreate Photoshop blend modes](https://www.gamedeveloper.com/programming/utilising-unity-shaders-to-recreate-photoshop-blend-modes)
 * [【Unity】Z-Fightingと計算誤差【RenderDoc】](https://zenn.dev/r_ngtm/articles/unity-z-fighting)
+* [HLSL data types in Unity](https://docs.unity3d.com/Manual/SL-DataTypesAndPrecision.html)
+* [Shader input](https://docs.unity3d.com/Manual/writing-shader-shader-input.html)
 ## Debug
 * [Debug shaders with Visual Studio](https://docs.unity3d.com/Manual/SL-DebuggingD3D11ShadersWithVS.html)
   * `#pragma enable_d3d11_debug_symbols`
 * [Debug shaders with PIX](https://docs.unity3d.com/Manual/DebuggingShadersWithPIX.html)
 * [Intro to PIX on Windows, 5/5 - Debug Tab](https://youtu.be/jRflMYmXv2g)
+* [ShaderDebugPrint.hlsl](https://github.com/Unity-Technologies/Graphics/blob/master/Packages/com.unity.render-pipelines.core/ShaderLibrary/ShaderDebugPrint.hlsl)
 ### RenderDoc
 * [RenderDoc integration](https://docs.unity3d.com/6000.2/Documentation/Manual/RenderDocIntegration.html)
 * [When Unity's Frame Debugger is not enough: RenderDoc](https://www.gamedeveloper.com/programming/when-unity-s-frame-debugger-is-not-enough-renderdoc)
@@ -108,6 +121,10 @@
 * [Transform.lossyScale](https://docs.unity3d.com/ScriptReference/Transform-lossyScale.html)
 * [MaterialPropertyDrawer](https://docs.unity3d.com/ScriptReference/MaterialPropertyDrawer.html)
 * [PropertyCallbackScope](https://docs.unity3d.com/ScriptReference/EditorGUIUtility.PropertyCallbackScope.html)
+* [Application.SetStackTraceLogType](https://docs.unity3d.com/ScriptReference/Application.SetStackTraceLogType.html)
+* [Handles.BeginGUI](https://docs.unity3d.com/ScriptReference/Handles.BeginGUI.html)
+* [EditorGUIUtility.PingObject](https://docs.unity3d.com/ScriptReference/EditorGUIUtility.PingObject.html)
+* [Transform.SetSiblingIndex](https://docs.unity3d.com/ScriptReference/Transform.SetSiblingIndex.html)
 
 # Script
 * [Unity Patterns](https://web.archive.org/web/20150821045700/http://unitypatterns.com:80/)
@@ -115,6 +132,7 @@
 * Unify Wiki
   * [FindMissingScripts](https://web.archive.org/web/20201111203553/http://wiki.unity3d.com/index.php?title=FindMissingScripts)
   * [MirrorReflection3](https://web.archive.org/web/20210506152640/http://wiki.unity3d.com/index.php/MirrorReflection3)
+  * [MeshMerger](https://web.archive.org/web/20120906034205/http://wiki.unity3d.com/index.php/MeshMerger)
 
 # Plugin
 ## Lightmap
