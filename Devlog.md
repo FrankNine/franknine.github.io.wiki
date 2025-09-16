@@ -40,6 +40,8 @@
   * https://twitter.com/Griff_/status/1828570565847736527
   * https://twitter.com/griff_/status/1829090531818840298
   * https://twitter.com/griff_/status/1815836996616454145
+* Factorio FFF
+  * [#317 - New pathfinding algorithm](https://factorio.com/blog/post/fff-317)
 * 國津神
   * [Making of Kunitsu-Gami: Path of the Goddess - #1 Setting](https://youtu.be/guYEYRLGtuc)
   * [Making of Kunitsu-Gami: Path of the Goddess - #2 Characters](https://youtu.be/f4o1kZoWSlM)
