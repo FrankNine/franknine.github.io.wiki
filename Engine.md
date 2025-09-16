@@ -8,6 +8,7 @@
 * https://bitsquid.blogspot.com/
 * [Physical Design of The Machinery](https://ruby0x1.github.io/machinery_blog_archive/post/physical-design/index.html)
 * [Our Machinery](https://web.archive.org/web/20210518021244/https://ourmachinery.com/post/)
+  * [The Story behind The Truth: Designing a Data Model](https://web.archive.org/web/20220727114600/https://ourmachinery.com/post/the-story-behind-the-truth-designing-a-data-model/)
 ## Unreal
 * [Unreal Engine powers Marvel Rivals to create a new multiverse of Marvel Heroes](https://www.unrealengine.com/en-US/developer-interviews/unreal-engine-powers-marvel-rivals-to-create-a-new-multiverse-of-marvel-heroes)
 * [On ABZÛ we ripped out multiplayer and lots of other cruft from AActor and UPrimitiveComponent](https://news.ycombinator.com/item?id=43618250)
