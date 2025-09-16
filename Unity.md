@@ -42,6 +42,8 @@
 * [Unity エディター拡張入門](https://web.archive.org/web/20190224083502/http://anchan828.github.io/editor-manual/web/)
 * [Going deep with IMGUI and Editor Customization](https://unity.com/blog/engine-platform/imgui-and-editor-customization)
 * [Toolbar Overlays in Unity](https://web.archive.org/web/20220818111528/https://www.carbidefunction.co.uk/post/toolbar-overlays-in-unity)
+* [Unity ParticleSystem Preview 粒子系统预览工具](https://github.com/akof1314/UnityParticleSystemPreview)
+* [Unity 引用查找](https://github.com/blueberryzzz/ReferenceFinder)
 
 # UI
 * [Unity UGUI —— 鼠标穿透UI问题（Unity官方的解决方法）](https://www.cnblogs.com/fly-100/p/4570366.html)
