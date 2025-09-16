@@ -157,6 +157,11 @@
 * [Tom Forsyth](https://tomforsyth1000.github.io/blog.wiki.html)
 
 
+# Oblique
+* [Oblique Near-Plane Clipping with Orthographic Camera](https://aras-p.info/texts/obliqueortho.html)
+* [Modifying the Projection Matrix to Perform Oblique Near-Plane Clipping](https://terathon.com/blog/oblique-clipping.html)
+
+
 # Order-Independent Transparency
 * [Implementing Order-Independent Transparency](https://osor.io/OIT)
 
