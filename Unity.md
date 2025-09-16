@@ -174,5 +174,6 @@
 * [Unity Tip](https://web.archive.org/web/20231015061417/https://unitytip.com/)
 * [The Knight of U](https://theknightsofu.com/blog)
 * [Houdini for Unity](https://www.sidefx.com/products/houdini-engine/plug-ins/unity-plug-in/)
+* [実践 Houdini Engine for Unity](https://note.com/aoi/n/n8fbfd54c349f)
 * [The Unity Shader Bible](https://jettelly.com/store/the-unity-shaders-bible)
 * [50 Tips and Best Practices for Unity (2016 Edition)](https://www.gamedeveloper.com/design/50-tips-and-best-practices-for-unity-2016-edition-)
