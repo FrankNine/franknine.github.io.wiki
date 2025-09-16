@@ -1,6 +1,7 @@
 # Blog
 * [aras-p](https://aras-p.info/tags/unity/)
 * [Catlike Coding](https://catlikecoding.com/unity/tutorials/)
+* [Ben Golus](https://bgolus.medium.com/)
 * [Sebastian Lague](https://www.youtube.com/@SebastianLague)
 * [Seba's Lab](https://www.sebaslab.com/)
 * [逝水追风](https://blog.csdn.net/ZhangDi2017)
@@ -94,6 +95,7 @@
 * [Stencil Portal in Unity — VFX Breakdown](https://shahriyarshahrabi.medium.com/stencil-portal-in-unity-vfx-breakdown-3dd76b60ad07)
 ## Bgolus
 * [Switching between regular alpha and alpha fade in shader pragma](https://discussions.unity.com/t/switching-between-regular-alpha-and-alpha-fade-in-shader-pragma/760622/2)
+* [Some more advanced shader questions](https://discussions.unity.com/t/some-more-advanced-shader-questions/866506/2)
 ## CJCat
 * [High-accuracy dual contouring on the GPU](https://www.reddit.com/r/Unity3D/comments/ieenax/comment/g2fky0f/)
 ## Debug
