@@ -67,6 +67,9 @@
 * [TypeTreeDumper](https://github.com/DaZombieKiller/TypeTreeDumper)
 * [TypeTreeDumps](https://github.com/AssetRipper/TypeTreeDumps)
 
+# 內嵌
+* [flutter-unity-view-widget](https://github.com/juicycleff/flutter-unity-view-widget)
+
 # HTTP/2
 * [Unity(YetAnotherHttpHandler)とMagicOnionで自己署名証明書を使ったHTTPS&HTTP/2通信](https://zenn.dev/toutou/articles/2611fe24bd1939)
 
