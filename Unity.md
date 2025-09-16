@@ -1,6 +1,10 @@
 # Blog
 * [aras-p](https://aras-p.info/tags/unity/)
 * [Seba's Lab](https://www.sebaslab.com/)
+## 離職感言
+* [Random thoughts about Unity](https://aras-p.info/blog/2024/08/11/Random-thoughts-about-Unity/)
+* [My Work at Unity](https://runevision.com/tech/unitywork/)
+
 
 # 架構
 * [Inversion of Control with Unity](https://www.sebaslab.com/ioc-container-unity-part-1/)
