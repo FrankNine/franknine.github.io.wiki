@@ -51,9 +51,12 @@
 # Data-Oriented
 * [Building An Object System: Features, Tradeoffs, and Pitfalls](https://gdcvault.com/play/1022628/Building-An-Object-System-Features)
 ## ECS
-* Sebastian Aaltonen https://twitter.com/sebaaltonen/status/1917457192027918356
+* Sebastian Aaltonen
+  * https://twitter.com/sebaaltonen/status/1917457192027918356
 * [Entity Component System FAQ](https://github.com/SanderMertens/ecs-faq)
-* [浅谈《守望先锋》中的 ECS 构架](https://blog.codingnow.com/2017/06/overwatch_ecs.html)
+* 云风
+  * [浅谈《守望先锋》中的 ECS 构架](https://blog.codingnow.com/2017/06/overwatch_ecs.html)
+  * [ECS 的 entity 集合维护](https://blog.codingnow.com/2017/12/ecs_entity_changeset.html)
 ## Source Available
 * https://twitter.com/id_aa_carmack/status/1895507887658578403
 ## Console
