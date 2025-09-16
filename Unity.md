@@ -31,6 +31,7 @@
 
 # AssetBundle
 * [Unity3D asset bundle 格式简析](https://blog.codingnow.com/2014/08/unity3d_asset_bundle.html)
+* [Unity Asset Bundles tips and pitfalls](https://unity.com/blog/engine-platform/unity-asset-bundles-tips-pitfalls)
 * [How can I check which Assets are included in an Asset bundle?](https://support.unity.com/hc/en-us/articles/115000355246-How-can-I-check-which-Assets-are-included-in-an-Asset-bundle)
 
 # WebExtract / Binary2Text
@@ -42,12 +43,16 @@
 * [TypeTreeDumper](https://github.com/DaZombieKiller/TypeTreeDumper)
 * [TypeTreeDumps](https://github.com/AssetRipper/TypeTreeDumps)
 
+# HTTP/2
+* [Unity(YetAnotherHttpHandler)とMagicOnionで自己署名証明書を使ったHTTPS&HTTP/2通信](https://zenn.dev/toutou/articles/2611fe24bd1939)
+
 # Rendering
 * [HLSL shader examples in the Built-in Render Pipeline](https://docs.unity3d.com/Manual/built-in-shader-examples.html)
 * [猫都能学会的Unity3D Shader入门指南](https://onevcat.com/2013/07/shader-tutorial-1/)
 * [Screen Space Local Reflection](https://discussions.unity.com/t/screen-space-local-reflection/517596)
 * [Screen Space Reflections in Unity 5](https://www.kode80.com/blog/2015/03/11/screen-space-reflections-in-unity-5/index.html)
 * [Outline Post Process in Unity Shader Graph (URP)](https://danielilett.com/2023-03-21-tut7-1-fullscreen-outlines/)
+* [ShaderDebugPrint.hlsl](https://github.com/Unity-Technologies/Graphics/blob/master/Packages/com.unity.render-pipelines.core/ShaderLibrary/ShaderDebugPrint.hlsl)
 
 # Audio Latency
 * 5argon
@@ -76,6 +81,7 @@
 * [StaticBatchingUtility](https://docs.unity3d.com/ScriptReference/StaticBatchingUtility.html)
 * [Transform.lossyScale](https://docs.unity3d.com/ScriptReference/Transform-lossyScale.html)
 * [MaterialPropertyDrawer](https://docs.unity3d.com/ScriptReference/MaterialPropertyDrawer.html)
+* [PropertyCallbackScope](https://docs.unity3d.com/ScriptReference/EditorGUIUtility.PropertyCallbackScope.html)
 
 # Script
 * [Unity Patterns](https://web.archive.org/web/20150821045700/http://unitypatterns.com:80/)
