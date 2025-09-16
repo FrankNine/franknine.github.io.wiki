@@ -16,6 +16,7 @@
 * [Dependency injection](https://web.archive.org/web/20210506125228/http://wiki.unity3d.com/index.php/Dependency_injection)
 * [Dependency injection for Unity - Part 1: About dependency injection](https://web.archive.org/web/20171026211804/http://www.what-could-possibly-go-wrong.com/dependency-injection-for-unity-part-1/)
 * [VContainer](https://vcontainer.hadashikick.jp/)
+* [Unite 2016 - Unity Architecture in Pokémon Go](https://youtu.be/8hru629dkRY)
 ## ScriptableObject
 * [Create modular game architecture in Unity with ScriptableObjects](https://unity.com/resources/create-modular-game-architecture-with-scriptable-objects-ebook)
 * [Overthrowing the MonoBehaviour Tyranny in a Glorious ScriptableObject Revolution](https://youtu.be/6vmRwLYWNRo)
