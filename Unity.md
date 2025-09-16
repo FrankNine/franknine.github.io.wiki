@@ -5,8 +5,13 @@
 * [Custom == operator, should we keep it?](https://unity.com/blog/engine-platform/custom-operator-should-we-keep-it)
 * [Conditional compilation in Unity](https://docs.unity3d.com/Manual/platform-dependent-compilation.html)
 
+# UI
+* [UnityのuGUIのレイアウト調整機能について解説してみる（RectTransform入門）](https://tsubakit1.hateblo.jp/entry/2014/12/19/033946)
+* [Unity项目中UI同学需知的程序相关要点](https://www.jianshu.com/p/5a11073e2b77)
+
 # Serialization
 * [Serialization in Unity](https://web.archive.org/web/20140626031850/http://blogs.unity3d.com/2014/06/24/serialization-in-unity/)
+* [Unity Serialization and persistency](https://web.archive.org/web/20231022141756/http://domdomhaas.github.io/Unity%20Serialization/)
 
 # AssetBundle
 * [Unity3D asset bundle 格式简析](https://blog.codingnow.com/2014/08/unity3d_asset_bundle.html)
@@ -14,6 +19,8 @@
 # Rendering
 * [HLSL shader examples in the Built-in Render Pipeline](https://docs.unity3d.com/Manual/built-in-shader-examples.html)
 * [猫都能学会的Unity3D Shader入门指南](https://onevcat.com/2013/07/shader-tutorial-1/)
+* [Screen Space Local Reflection](https://discussions.unity.com/t/screen-space-local-reflection/517596)
+* [Screen Space Reflections in Unity 5](https://www.kode80.com/blog/2015/03/11/screen-space-reflections-in-unity-5/index.html)
 
 # 最佳化
 ## 記憶體
@@ -24,15 +31,20 @@
 # CI
 * [FAILED TO establish the default connection to the WindowServer](https://stackoverflow.com/questions/13966595/build-unity-project-with-jenkins-failed)
 
+# Mobile
+* [Unity3D移动平台动态读取外部文件全解析](https://www.cnblogs.com/murongxiaopifu/p/4199541.html)
+
 # Crash Handling
 ## Symbolicate
 * [iOS Crash Reports from Unity3D Games](https://web.archive.org/web/20190329101313/http://www.markj.net/ios-crash-reports-unity3d-symbolicate/)
 
 # API
 * [StaticBatchingUtility](https://docs.unity3d.com/ScriptReference/StaticBatchingUtility.html)
+* [Transform.lossyScale](https://docs.unity3d.com/ScriptReference/Transform-lossyScale.html)
 
 # Script
 * [Unity Patterns](https://web.archive.org/web/20150821045700/http://unitypatterns.com:80/)
+* [Unity Gems](https://web.archive.org/web/20140626101041/http://unitygems.com/)
 * Unify Wiki
   * [FindMissingScripts](https://web.archive.org/web/20201111203553/http://wiki.unity3d.com/index.php?title=FindMissingScripts)
   * [MirrorReflection3](https://web.archive.org/web/20210506152640/http://wiki.unity3d.com/index.php/MirrorReflection3)
@@ -45,3 +57,7 @@
 ## WebView
 * [UniWebView](https://docs.uniwebview.com/)
 * [gree/unity-webview](https://github.com/gree/unity-webview)
+
+# 雜項
+* [Unite 2014 - The Hack Spectrum: Tips, Tricks and Hacks for Unity](https://youtu.be/SyR4OYZpVqQ)
+* [Unity Tip](https://web.archive.org/web/20231015061417/https://unitytip.com/)
