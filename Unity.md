@@ -4,6 +4,7 @@
 * [Ben Golus](https://bgolus.medium.com/)
 * [Sebastian Lague](https://www.youtube.com/@SebastianLague)
 * [Seba's Lab](https://www.sebaslab.com/)
+* [錢康來](https://web.archive.org/web/20250406071504/http://qiankanglai.me/)
 * [逝水追风](https://blog.csdn.net/ZhangDi2017)
 ## 離職感言
 * [Random thoughts about Unity](https://aras-p.info/blog/2024/08/11/Random-thoughts-about-Unity/)
@@ -33,6 +34,9 @@
 
 # 熱更新
 * [腾讯开源手游热更新方案，Unity3D 下的 Lua 编程](https://www.infoq.cn/news/2017/01/C-NET-Lua-Unity3D/)
+
+# 替代語言
+* [Arcadia](https://arcadia-unity.github.io/)
 
 # Editor
 * [Unity エディター拡張入門](https://web.archive.org/web/20190224083502/http://anchan828.github.io/editor-manual/web/)
@@ -88,6 +92,7 @@
 
 # Rendering
 * [Rendering and Shading](https://learn.unity.com/tutorial/rendering-and-shading)
+* [Native code (C++) rendering plugin example for Unity](https://github.com/Unity-Technologies/NativeRenderingPlugin)
 * [HLSL shader examples in the Built-in Render Pipeline](https://docs.unity3d.com/Manual/built-in-shader-examples.html)
 * [猫都能学会的Unity3D Shader入门指南](https://onevcat.com/2013/07/shader-tutorial-1/)
 * [Screen Space Local Reflection](https://discussions.unity.com/t/screen-space-local-reflection/517596)
@@ -101,6 +106,7 @@
 * [Shader input](https://docs.unity3d.com/Manual/writing-shader-shader-input.html)
 * [Dynamic flowing foam in Unity](https://medium.com/@jmprocco/dynamic-flowing-foam-in-unity-11811775043e)
 * [Stencil Portal in Unity — VFX Breakdown](https://shahriyarshahrabi.medium.com/stencil-portal-in-unity-vfx-breakdown-3dd76b60ad07)
+* [The easiest way to render an outline in Unity](https://ameye.dev/notes/easiest-outline-in-unity/)
 ## Bgolus
 * [Switching between regular alpha and alpha fade in shader pragma](https://discussions.unity.com/t/switching-between-regular-alpha-and-alpha-fade-in-shader-pragma/760622/2)
 * [Some more advanced shader questions](https://discussions.unity.com/t/some-more-advanced-shader-questions/866506/2)
@@ -116,6 +122,7 @@
 * [RenderDoc integration](https://docs.unity3d.com/6000.2/Documentation/Manual/RenderDocIntegration.html)
 * [When Unity's Frame Debugger is not enough: RenderDoc](https://www.gamedeveloper.com/programming/when-unity-s-frame-debugger-is-not-enough-renderdoc)
 * RenderDoc 可用 `#pragma enable_d3d11_debug_symbols`
+* [10万オブジェクトを低レイヤーの力で描画する](https://zenn.dev/ebimonaca/articles/508462b7fb9594)
 
 # 物理
 * [Unity Rigidbody’s Interpolate property](https://blog.terresquall.com/2020/08/unity-rigidbodys-interpolate-property/)
@@ -134,6 +141,8 @@
 * [C# Memory Management for Unity Developers (part 1 of 3)](https://www.gamedeveloper.com/programming/c-memory-management-for-unity-developers-part-1-of-3-)
 * [Unity Internals: Memory and Performance](https://www.slideshare.net/slideshow/unity-internals-memory-and-performance/35909332#6)
 * [C# memory and performance tips for Unity](https://www.gamedeveloper.com/programming/c-memory-and-performance-tips-for-unity)
+## CPU
+* [【Unity】CPUプロファイラでパフォーマンスを改善する 前編](https://tsubakit1.hateblo.jp/entry/2016/05/09/073000)
 ## GPU
 * [How to optimize game performance with Camera usage: Part 1](https://unity.com/blog/games/optimize-game-performance-with-camera-usage)
 
@@ -161,6 +170,7 @@
 * [Handles.BeginGUI](https://docs.unity3d.com/ScriptReference/Handles.BeginGUI.html)
 * [EditorGUIUtility.PingObject](https://docs.unity3d.com/ScriptReference/EditorGUIUtility.PingObject.html)
 * [Transform.SetSiblingIndex](https://docs.unity3d.com/ScriptReference/Transform.SetSiblingIndex.html)
+* [AnimatorController](https://docs.unity3d.com/ScriptReference/Animations.AnimatorController.html)
 
 # Script
 * [Unity Patterns](https://web.archive.org/web/20150821045700/http://unitypatterns.com:80/)
