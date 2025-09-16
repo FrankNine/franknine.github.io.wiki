@@ -232,6 +232,9 @@
 ## C#
 * [Deep .NET: Writing async/await from scratch in C# with Stephen Toub and Scott Hanselman](https://youtu.be/R-z2Hv-7nxk)
 
+## C++
+* [EASTL -- Electronic Arts Standard Template Library](https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2007/n2271.html)
+
 ## Erlang
 * [Learn you some Erlang for great good](https://learnyousomeerlang.com/content)
 
