@@ -36,6 +36,10 @@
 * [Unity Asset Bundles tips and pitfalls](https://unity.com/blog/engine-platform/unity-asset-bundles-tips-pitfalls)
 * [How can I check which Assets are included in an Asset bundle?](https://support.unity.com/hc/en-us/articles/115000355246-How-can-I-check-which-Assets-are-included-in-an-Asset-bundle)
 
+# Plugin
+* [Android Studio を利用して C++ のスタティックライブラリ（.a）をUnity（C#）向けに作成する](https://zenn.dev/meson_tech_blog/articles/make-library-for-unity-for-android)
+* [DesktopSamples](https://github.com/Unity-Technologies/DesktopSamples)
+
 # WebExtract / Binary2Text
 * [UnityDataTool](https://github.com/Unity-Technologies/UnityDataTools)
 * [[2018 TGDF] 刘伟贤 ─【Unity 議程】AssetBundle 細節解析](https://youtu.be/mMjcDjM8Fm8)
