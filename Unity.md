@@ -12,6 +12,7 @@
 # IL2CPP
 * [An introduction to IL2CPP internals](https://unity.com/blog/engine-platform/an-introduction-to-ilcpp-internals)
 * [IL2CPP internals: Method calls](https://unity.com/blog/engine-platform/il2cpp-internals-method-calls)
+* [Instantly Boost Unity Game Performance With IL2CPP_USE_SPARSEHASH](https://gamedev.center/instantly-boost-unity-game-performance-with-il2cpp_use_sparsehash/)
 
 # Editor
 * [Unity エディター拡張入門](https://web.archive.org/web/20190224083502/http://anchan828.github.io/editor-manual/web/)
