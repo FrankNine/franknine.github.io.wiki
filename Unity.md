@@ -11,9 +11,14 @@
 * [My Work at Unity](https://runevision.com/tech/unitywork/)
 
 # 架構
+## Dependency Injection
 * [Inversion of Control with Unity](https://www.sebaslab.com/ioc-container-unity-part-1/)
 * [Dependency injection](https://web.archive.org/web/20210506125228/http://wiki.unity3d.com/index.php/Dependency_injection)
+* [Dependency injection for Unity - Part 1: About dependency injection](https://web.archive.org/web/20171026211804/http://www.what-could-possibly-go-wrong.com/dependency-injection-for-unity-part-1/)
 * [VContainer](https://vcontainer.hadashikick.jp/)
+## ScriptableObject
+* [Create modular game architecture in Unity with ScriptableObjects](https://unity.com/resources/create-modular-game-architecture-with-scriptable-objects-ebook)
+* [Overthrowing the MonoBehaviour Tyranny in a Glorious ScriptableObject Revolution](https://youtu.be/6vmRwLYWNRo)
 ## ECS
 * [Entity system architecture with Unity](https://youtu.be/1wvMXur19M4)
 
@@ -141,7 +146,8 @@
 * [Android Sound Latency Fix](https://discussions.unity.com/t/android-sound-latency-fix/577153)
 
 # 最佳化
-[Arm Guide for Unity Developer](https://web.archive.org/web/20200629010158/https://developer.arm.com/solutions/graphics-and-gaming/gaming-engine/unity/arm-guide-for-unity-developers)
+* [Diagnosing Performance Problems - Unity Learn](https://learn.unity.com/tutorial/diagnosing-performance-problems-2019-3)
+* [Arm Guide for Unity Developer](https://web.archive.org/web/20200629010158/https://developer.arm.com/solutions/graphics-and-gaming/gaming-engine/unity/arm-guide-for-unity-developers)
 ## 記憶體
 * [Reducing Memory Usage in Unity, C# and .NET/Mono](https://andrewfray.wordpress.com/2013/02/04/reducing-memory-usage-in-unity-c-and-netmono/)
 * [C# Memory Management for Unity Developers (part 1 of 3)](https://www.gamedeveloper.com/programming/c-memory-management-for-unity-developers-part-1-of-3-)
