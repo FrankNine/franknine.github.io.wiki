@@ -297,6 +297,7 @@
     什麼能 Auto-retry 很看情況
   * 控制使用者安裝軟體：[Puppet](https://puppet.com/)
   * 主機比 PC 穩定適合截圖或比較數據
+* [Introducing BDD](https://dannorth.net/blog/introducing-bdd/)
 
 # 技術
 * [Choose Boring Technology](https://boringtechnology.club/)
