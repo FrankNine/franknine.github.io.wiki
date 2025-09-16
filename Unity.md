@@ -54,6 +54,7 @@
 
 # Plugin
 * [Android Studio を利用して C++ のスタティックライブラリ（.a）をUnity（C#）向けに作成する](https://zenn.dev/meson_tech_blog/articles/make-library-for-unity-for-android)
+* [Swift だけで Unity の iOS の Native Plugin を作る](https://qiita.com/fuziki/items/955c2b35514bcfc37969)
 * [DesktopSamples](https://github.com/Unity-Technologies/DesktopSamples)
 * [How to Write Native Plugins for Unity](https://www.alanzucconi.com/2015/10/11/how-to-write-native-plugins-for-unity/)
 
@@ -86,6 +87,7 @@
 * [【Unity】Z-Fightingと計算誤差【RenderDoc】](https://zenn.dev/r_ngtm/articles/unity-z-fighting)
 * [HLSL data types in Unity](https://docs.unity3d.com/Manual/SL-DataTypesAndPrecision.html)
 * [Shader input](https://docs.unity3d.com/Manual/writing-shader-shader-input.html)
+* [Dynamic flowing foam in Unity](https://medium.com/@jmprocco/dynamic-flowing-foam-in-unity-11811775043e)
 ## Bgolus
 * [Switching between regular alpha and alpha fade in shader pragma](https://discussions.unity.com/t/switching-between-regular-alpha-and-alpha-fade-in-shader-pragma/760622/2)
 ## CJCat
@@ -102,6 +104,7 @@
 * RenderDoc 可用 `#pragma enable_d3d11_debug_symbols`
 
 # 物理
+* [Unity Rigidbody’s Interpolate property](https://blog.terresquall.com/2020/08/unity-rigidbodys-interpolate-property/)
 * [Collision detection modes in Unity’s Rigidbody component](https://blog.terresquall.com/2019/12/collision-detection-modes-in-unitys-rigidbody-component/)
 
 # Audio Latency
@@ -117,6 +120,8 @@
 * [C# Memory Management for Unity Developers (part 1 of 3)](https://www.gamedeveloper.com/programming/c-memory-management-for-unity-developers-part-1-of-3-)
 * [Unity Internals: Memory and Performance](https://www.slideshare.net/slideshow/unity-internals-memory-and-performance/35909332#6)
 * [C# memory and performance tips for Unity](https://www.gamedeveloper.com/programming/c-memory-and-performance-tips-for-unity)
+## GPU
+* [How to optimize game performance with Camera usage: Part 1](https://unity.com/blog/games/optimize-game-performance-with-camera-usage)
 
 # CI
 * [FAILED TO establish the default connection to the WindowServer](https://stackoverflow.com/questions/13966595/build-unity-project-with-jenkins-failed)
@@ -127,6 +132,7 @@
 * [【Unity】iOS で HealthKit から歩数を取得する NativePlugin 開発](https://qiita.com/Teach/items/44af894e625ec3918708)
 * [Making a mobile game with motion sensors in Unity](https://blog.logrocket.com/making-mobile-game-motion-sensors-unity/)
 * [【Unity】iPhone アプリでの Haptic Feedback 入門](https://qiita.com/mao_/items/8bc9e646d6ca6185cda5)
+* [Using Play Asset Delivery in Unity games](https://developer.android.com/codelabs/unity-gamepad)
 
 # Crash Handling
 ## Symbolicate
@@ -166,3 +172,6 @@
 * [Unite 2014 - The Hack Spectrum: Tips, Tricks and Hacks for Unity](https://youtu.be/SyR4OYZpVqQ)
 * [Unity Tip](https://web.archive.org/web/20231015061417/https://unitytip.com/)
 * [The Knight of U](https://theknightsofu.com/blog)
+* [Houdini for Unity](https://www.sidefx.com/products/houdini-engine/plug-ins/unity-plug-in/)
+* [The Unity Shader Bible](https://jettelly.com/store/the-unity-shaders-bible)
+* [50 Tips and Best Practices for Unity (2016 Edition)](https://www.gamedeveloper.com/design/50-tips-and-best-practices-for-unity-2016-edition-)
