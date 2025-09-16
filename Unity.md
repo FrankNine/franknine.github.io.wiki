@@ -1,3 +1,6 @@
+# Blog
+* [Seba's Lab](https://www.sebaslab.com/)
+
 # 架構
 * [Dependency injection](https://web.archive.org/web/20210506125228/http://wiki.unity3d.com/index.php/Dependency_injection)
 
