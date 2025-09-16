@@ -3,6 +3,7 @@
 * [Catlike Coding](https://catlikecoding.com/unity/tutorials/)
 * [Ben Golus](https://bgolus.medium.com/)
 * [Sebastian Lague](https://www.youtube.com/@SebastianLague)
+* [Sebastian Schöner](https://blog.s-schoener.com/)
 * [Seba's Lab](https://www.sebaslab.com/)
 * [Alan Zucconi](https://www.alanzucconi.com/category/unity/)
 * [UWA4D](https://blog.uwa4d.com/)
