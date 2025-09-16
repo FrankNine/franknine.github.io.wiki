@@ -70,6 +70,7 @@
 * [Debug shaders with Visual Studio](https://docs.unity3d.com/Manual/SL-DebuggingD3D11ShadersWithVS.html)
   * `#pragma enable_d3d11_debug_symbols`
 * [Debug shaders with PIX](https://docs.unity3d.com/Manual/DebuggingShadersWithPIX.html)
+* [Intro to PIX on Windows, 5/5 - Debug Tab](https://youtu.be/jRflMYmXv2g)
 ### RenderDoc
 * [RenderDoc integration](https://docs.unity3d.com/6000.2/Documentation/Manual/RenderDocIntegration.html)
 * [When Unity's Frame Debugger is not enough: RenderDoc](https://www.gamedeveloper.com/programming/when-unity-s-frame-debugger-is-not-enough-renderdoc)
