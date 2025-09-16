@@ -157,6 +157,7 @@
 * [CD / The Horrors of the Alpha Channel](https://youtu.be/XobSAXZaKJ8)
 * [Inigo Quilez](https://iquilezles.org/articles/premultipliedalpha/)
 * [Tom Forsyth](https://tomforsyth1000.github.io/blog.wiki.html)
+* [Premultiplied alpha](https://web.archive.org/web/20210210051822/https://microsoft.github.io/Win2D/html/PremultipliedAlpha.htm)
 
 
 # Oblique
