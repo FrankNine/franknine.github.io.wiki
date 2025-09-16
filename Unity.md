@@ -51,6 +51,7 @@
 * [Unity Asset Bundles tips and pitfalls](https://unity.com/blog/engine-platform/unity-asset-bundles-tips-pitfalls)
 * [How can I check which Assets are included in an Asset bundle?](https://support.unity.com/hc/en-us/articles/115000355246-How-can-I-check-which-Assets-are-included-in-an-Asset-bundle)
 * [Learn to save memory usage by improving the way you use AssetBundles](https://unity.com/blog/engine-platform/learn-to-save-memory-usage-by-improving-the-way-you-use-assetbundles)
+* [How can I check which Assets are included in an Asset bundle?](https://support.unity.com/hc/en-us/articles/115000355246-How-can-I-check-which-Assets-are-included-in-an-Asset-bundle)
 * [AssetGraph](https://docs.unity3d.com/Packages/com.unity.assetgraph@1.6/manual/index.html)
 
 # Addressable
