@@ -88,6 +88,7 @@
 * [Unity3D移动平台动态读取外部文件全解析](https://www.cnblogs.com/murongxiaopifu/p/4199541.html)
 * [【Unity】iOS で HealthKit から歩数を取得する NativePlugin 開発](https://qiita.com/Teach/items/44af894e625ec3918708)
 * [Making a mobile game with motion sensors in Unity](https://blog.logrocket.com/making-mobile-game-motion-sensors-unity/)
+* [【Unity】iPhone アプリでの Haptic Feedback 入門](https://qiita.com/mao_/items/8bc9e646d6ca6185cda5)
 
 # Crash Handling
 ## Symbolicate
