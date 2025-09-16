@@ -88,6 +88,7 @@
 * [HLSL data types in Unity](https://docs.unity3d.com/Manual/SL-DataTypesAndPrecision.html)
 * [Shader input](https://docs.unity3d.com/Manual/writing-shader-shader-input.html)
 * [Dynamic flowing foam in Unity](https://medium.com/@jmprocco/dynamic-flowing-foam-in-unity-11811775043e)
+* [Stencil Portal in Unity — VFX Breakdown](https://shahriyarshahrabi.medium.com/stencil-portal-in-unity-vfx-breakdown-3dd76b60ad07)
 ## Bgolus
 * [Switching between regular alpha and alpha fade in shader pragma](https://discussions.unity.com/t/switching-between-regular-alpha-and-alpha-fade-in-shader-pragma/760622/2)
 ## CJCat
