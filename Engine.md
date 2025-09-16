@@ -1,0 +1,44 @@
+# 引擎
+* [CUSTOM GAME ENGINES: A Small Study](https://gist.github.com/raysan5/909dc6cf33ed40223eb0dfe625c0de74)
+* [From Assassin's Creed to Rainbow Six Siege: Anvil brings iconic games to life for 20 years](https://youtu.be/klKqvrKYKTs)
+* [Showcasing new Northlight technology in Alan Wake 2](https://www.remedygames.com/article/how-northlight-makes-alan-wake-2-shine)
+* [Tyler Glaiel - Open Source libraries I use in my game engine and really like a lot](https://twitter.com/TylerGlaiel/status/1642625030940131328)
+* [flibit_unreal_unity](https://gist.github.com/flibitijibibo/035087d8736441786b10e8c3879d50dd)
+* Casey Muratori: [Game Development Post-Unity](https://www.computerenhance.com/p/game-development-post-unity)
+* Mike Acton: [Port a Unity Game to Your Own Engine](https://www.altdevarts.com/p/port-a-unity-game-to-your-own-engine)
+* [On Evaluating Godot](https://caseyyano.com/on-evaluating-godot-b35ea86e8cf4)
+* [Making Video Games in 2025 (without an engine)](https://noelberry.ca/posts/making_games_in_2025/)
+* [Porting Terraria and Celeste to WebAssembly](https://velzie.rip/blog/celeste-wasm)
+## Timestep
+* [Fix Your Timestep!](https://gafferongames.com/post/fix_your_timestep/)
+* [How to make your game run at 60fps](https://medium.com/@tglaiel/how-to-make-your-game-run-at-60fps-24c61210fe75)
+* [DeltaTime is a frame behind](https://theorangeduck.com/page/delta-time-frame-behind)
+* [Fixing Time.deltaTime in Unity 2020.2 for smoother gameplay: What did it take?](https://unity.com/blog/engine-platform/fixing-time-deltatime-in-unity-2020-2-for-smoother-gameplay)
+* [The Elusive Frame Timing](https://medium.com/@alen.ladavac/the-elusive-frame-timing-168f899aec92)
+  * [Myths and Misconceptions of Frame Pacing](https://www.youtube.com/watch?v=_zpS1p0_L_o)
+  * [Advanced Graphics Techniques Tutorial: The Elusive Frame Timing: A Case Study for Smoothness Over Speed](https://gdcvault.com/play/1025031/Advanced-Graphics-Techniques-Tutorial-The)
+* [Smash Ultimate Input Lag Analysis (Button2Pixel)](https://www.youtube.com/watch?v=FWqSODoookc)
+### Unity 50Hz Fixed Update vs 60Hz Camera Update
+* [The Unity Engine's 50Hz Physics Problem Strikes Again!](https://youtu.be/drDdNPogb9s)
+* [Timesteps and Achieving Smooth Motion in Unity](https://kinematicsoup.com/news/2016/8/9/rrypp5tkubynjwxhxjzd42s3o034o8)
+* [Rigidbody.interpolation](https://docs.unity3d.com/ScriptReference/Rigidbody-interpolation.html)
+## Allocator
+* [Memory Allocation Strategies](https://www.gingerbill.org/series/memory-allocation-strategies/)
+* [glibc malloc原理简析](https://www.openeuler.org/zh/blog/wangshuo/Glibc%20Malloc%20Principle/Glibc_Malloc_Principle.html)
+### Arena
+* [Untangling Lifetimes: The Arena Allocator](https://www.rfleury.com/p/untangling-lifetimes-the-arena-allocator)
+* [Enter The Arena (Talk)](https://www.rfleury.com/p/enter-the-arena-talk)
+* [Memory Arenas, Explained Simply](https://youtu.be/hI9aN8ZG4vg)
+* [John Lakos “Local ('Arena') Memory Allocators](https://youtu.be/nZNd5FjSquk)
+## Data-Oriented
+* [Building An Object System: Features, Tradeoffs, and Pitfalls](https://gdcvault.com/play/1022628/Building-An-Object-System-Features)
+## ECS
+* Sebastian Aaltonen https://twitter.com/sebaaltonen/status/1917457192027918356
+* [Entity Component System FAQ](https://github.com/SanderMertens/ecs-faq)
+## Unreal
+* [Unreal Engine powers Marvel Rivals to create a new multiverse of Marvel Heroes](https://www.unrealengine.com/en-US/developer-interviews/unreal-engine-powers-marvel-rivals-to-create-a-new-multiverse-of-marvel-heroes)
+* [On ABZÛ we ripped out multiplayer and lots of other cruft from AActor and UPrimitiveComponent](https://news.ycombinator.com/item?id=43618250)
+## Source Available
+* https://twitter.com/id_aa_carmack/status/1895507887658578403
+## Console
+* https://twitter.com/ID_AA_Carmack/status/1833942151165596122
