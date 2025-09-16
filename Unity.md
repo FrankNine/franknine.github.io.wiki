@@ -24,6 +24,7 @@
 * [Overthrowing the MonoBehaviour Tyranny in a Glorious ScriptableObject Revolution](https://youtu.be/6vmRwLYWNRo)
 ## ECS
 * [Entity system architecture with Unity](https://youtu.be/1wvMXur19M4)
+* [Unity 6 + ECS 1.3 で Boids シミュレーションを書き直してみた](https://tips.hecomi.com/entry/2025/01/30/235143)
 
 # C#
 * [Custom == operator, should we keep it?](https://unity.com/blog/engine-platform/custom-operator-should-we-keep-it)
@@ -123,6 +124,8 @@
 * [Unity の DX11 向け機能のサンプルを読んでみた](https://tips.hecomi.com/entry/2016/06/06/003119)
 * [【Unity Shader编程】之十六 基于MatCap实现适于移动平台的“次时代”车漆Shader](https://blog.csdn.net/poem_qianmo/article/details/55803629)
 * [Unity移动端动态阴影总结](https://zhuanlan.zhihu.com/p/26662359)
+* [Unity手游开发札记——2.5D大世界动态加载实战](https://www.jianshu.com/p/abfab0e6f2fc)
+* [Unity Particle System でメッシュの頂点番号順にパーティクルを発生させる方法](https://qiita.com/nukotyan2020/items/7885eaa7029251a09000)
 ## Bgolus
 * [Switching between regular alpha and alpha fade in shader pragma](https://discussions.unity.com/t/switching-between-regular-alpha-and-alpha-fade-in-shader-pragma/760622/2)
 * [Some more advanced shader questions](https://discussions.unity.com/t/some-more-advanced-shader-questions/866506/2)
@@ -144,6 +147,11 @@
 * [Unity Rigidbody’s Interpolate property](https://blog.terresquall.com/2020/08/unity-rigidbodys-interpolate-property/)
 * [Collision detection modes in Unity’s Rigidbody component](https://blog.terresquall.com/2019/12/collision-detection-modes-in-unitys-rigidbody-component/)
 * [Unityで物理演算ゲームの作り方](https://qiita.com/divideby_zero/items/491d18cbc91d7fabd700)
+
+# 數學
+## Quaternion
+* [【Unity】面に対象なクォータニオンを求める](https://nekojara.city/unity-quaternion-reflect)
+* [【Unity】クォータニオンのLerpとSlerpの挙動の違い](https://nekojara.city/unity-quaternion-lerp-slerp)
 
 # Audio Latency
 * 5argon
@@ -173,6 +181,7 @@
 # CI
 * [FAILED TO establish the default connection to the WindowServer](https://stackoverflow.com/questions/13966595/build-unity-project-with-jenkins-failed)
 * [Gitlab Runner as Windows service freezed when building Unity project](https://dxball.github.io/2020/05/gitlab-runner-service-unity-build-failed/)
+* [Automating Unity Builds with GitHub Actions](https://dev.to/virtualmaker/automating-unity-builds-with-github-actions-1inf)
 
 # Mobile
 * [Unity3D移动平台动态读取外部文件全解析](https://www.cnblogs.com/murongxiaopifu/p/4199541.html)
@@ -209,6 +218,7 @@
 * [Simple Geometry Painter for Unity](https://gist.github.com/phosphoer/8cccb00e20d9892af1438a795779bee0)
 
 # Plugin
+* [UnityDenoiserPlugin](https://github.com/guoxx/UnityDenoiserPlugin)
 ## Lightmap
 * [Bakery](https://assetstore.unity.com/packages/tools/level-design/bakery-gpu-lightmapper-122218)
   * [Bakery Real-Time Preview](https://assetstore.unity.com/packages/tools/level-design/bakery-real-time-preview-164462)
