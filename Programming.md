@@ -227,6 +227,7 @@
 
 ## C
 * [How I program C](https://youtu.be/443UNeGrFoM)
+* [comp.lang.c Frequently Asked Questions](https://c-faq.com/)
 
 ## C#
 * [Deep .NET: Writing async/await from scratch in C# with Stephen Toub and Scott Hanselman](https://youtu.be/R-z2Hv-7nxk)
