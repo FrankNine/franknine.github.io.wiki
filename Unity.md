@@ -1,6 +1,8 @@
 # 電子報
 * [Yucchiy's Note](https://blog.yucchiy.com/)
   * Unity 技術週報，週一出刊
+  * [ゆっち〜 (Yuichiro MUKAI)](https://twitter.com/yucchiy_)
+
 
 # Blog
 * [aras-p](https://aras-p.info/tags/unity/)
