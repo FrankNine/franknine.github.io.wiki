@@ -41,6 +41,7 @@
 * [Entity system architecture with Unity](https://youtu.be/1wvMXur19M4)
 * [Unity 6 + ECS 1.3 で Boids シミュレーションを書き直してみた](https://tips.hecomi.com/entry/2025/01/30/235143)
 * [UnityECS NavMeshで経路探索](https://qiita.com/C-Sharp_is_GOD/items/6d423e939688efca77b3)
+* [ECSを使ってTextMesh Proの文字を大量に描画する](https://edom18.hateblo.jp/entry/2024/04/13/105655)
 
 # C#
 * [Custom == operator, should we keep it?](https://unity.com/blog/engine-platform/custom-operator-should-we-keep-it)
@@ -53,6 +54,7 @@
 * [An introduction to IL2CPP internals](https://unity.com/blog/engine-platform/an-introduction-to-ilcpp-internals)
 * [IL2CPP internals: Method calls](https://unity.com/blog/engine-platform/il2cpp-internals-method-calls)
 * [Instantly Boost Unity Game Performance With IL2CPP_USE_SPARSEHASH](https://gamedev.center/instantly-boost-unity-game-performance-with-il2cpp_use_sparsehash/)
+* [MethodImplOptions（インライン展開など）によるIL2CPPのふるまい](https://qiita.com/up-hash/items/c7d776bb028eb357a318)
 
 # Burst
 * [Unity Burst - Interacting with managed code](https://blog.s-schoener.com/2024-10-28-burst-managed-code/)
@@ -79,6 +81,7 @@
 * [Toolbar Overlays in Unity](https://web.archive.org/web/20220818111528/https://www.carbidefunction.co.uk/post/toolbar-overlays-in-unity)
 * [Unity ParticleSystem Preview 粒子系统预览工具](https://github.com/akof1314/UnityParticleSystemPreview)
 * [Unity 引用查找](https://github.com/blueberryzzz/ReferenceFinder)
+* [Unityのエディタ拡張で使える「Tree View」が超絶便利なので実装方法を紹介したい！](https://qiita.com/yuyu0127/items/f6e1299e1fcb443d9d8b)
 
 # UI
 * [Unity UGUI —— 鼠标穿透UI问题（Unity官方的解决方法）](https://www.cnblogs.com/fly-100/p/4570366.html)
@@ -197,6 +200,7 @@
 * [日本のインディーゲーム開発者の現場から Unity HDRPで描く6500万年後の海、開発者Studio Snowblind渋谷氏に聞くインディーゲーム『グレイシャード』メイキング。](https://cgworld.jp/regular/202408-Snowblind.html)
 * [2D Destructable Terrain in Unity using QuadTrees](https://medium.com/@hesmeron/2d-destructible-terrain-in-unity-using-quadtrees-09e99a161b96)
 * [Local UVs for Sprites in Sprite Sheet/Atlas](https://www.cyanilux.com/tutorials/sprite-local-uv/)
+* [Sprite Outline Sample](https://github.com/keijiro/SpriteOutlineSample)
 ## Bgolus 教室
 * [Switching between regular alpha and alpha fade in shader pragma](https://discussions.unity.com/t/switching-between-regular-alpha-and-alpha-fade-in-shader-pragma/760622/2)
 * [Some more advanced shader questions](https://discussions.unity.com/t/some-more-advanced-shader-questions/866506/2)
@@ -259,6 +263,7 @@
 ## GPU
 * [How to optimize game performance with Camera usage: Part 1](https://unity.com/blog/games/optimize-game-performance-with-camera-usage)
 * [【Unity】RenderMeshIndirectを使用して多量描画の負荷を抑えてみた](https://logicalbeat.jp/blog/15467/)
+* [UnityでRenderTextureのコピーを爆速にしたい件](https://qiita.com/ogix/items/f0d799da2ca16805acf8)
 ### Batching
 * [Unity Draw Call Batching: The Ultimate Guide [2021]](https://thegamedev.guru/unity-performance/draw-call-optimization/)
 * [Dynamic Batching Vertex Limit](https://discussions.unity.com/t/dynamic-batching-vertex-limit/56927)
@@ -346,6 +351,7 @@
 * [【求知探新】独立游戏《Abi》场景耗时分析](https://blog.uwa4d.com/archives/Analysis_Abi.html)
 * [『ドラゴンクエストモンスターズ３』で実践された、多種・大量の3Dキャラクターを制作するための工夫。鍵は「仕様の共通化」と「自動化」にあり](https://unity3d.jp/game/dragonquest-monsters-3/)
 * [『呪術廻戦 ファントムパレード』は、いかに“神を細部に宿した”のか？Unityで「史上最高峰の2Dグラフィック」に挑戦した開発環境](https://unity3d.jp/game/jujutsuphanpara/)
+* [「IDOLY PRIDE」の着替えのカメラ実装の紹介](https://technote.qualiarts.jp/article/71/)
 
 # 雜項
 * [Unite 2014 - The Hack Spectrum: Tips, Tricks and Hacks for Unity](https://youtu.be/SyR4OYZpVqQ)
