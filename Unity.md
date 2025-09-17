@@ -82,6 +82,10 @@
 * [【Unity】Lua-CSharpを使ってアドベンチャーゲームの会話機能を作ってみた](https://qiita.com/amenone_games/items/7fd5ff97df22988cc955)
 * [UnityAndroidIl2cppPatchDemo](https://github.com/noodle1983/UnityAndroidIl2cppPatchDemo)
 * [Unity手游开发札记——基于累积差异的Patch系统实现](https://zhuanlan.zhihu.com/p/38863442)
+* [Lua性能优化—Lua内存优化](https://blog.uwa4d.com/archives/usparkle_luaperformance.html)
+
+# Networking
+* [帧同步优化难点及解决方案](https://blog.uwa4d.com/archives/USparkle_frame-alignment.html)
 
 # 替代語言
 * [Arcadia](https://arcadia-unity.github.io/)
@@ -157,6 +161,7 @@
 * [勉強会レポ : Unity AssetBundle 完全に理解した](https://raspberly.hateblo.jp/entry/AssetBundleComplete)
 * [Unity 特有のパフォーマンス劣化の落とし穴 2018歳末ふりかえり - part 1](https://hadashia.hatenablog.com/entry/2018/12/30/232838)
 * [The assetbundle build is different each time if I remove the Library folder](https://discussions.unity.com/t/the-assetbundle-build-is-different-each-time-if-i-remove-the-library-folder/676798)
+* [你应该知道的AssetBundle管理机制](https://blog.uwa4d.com/archives/ABTheory.html)
 * [AssetGraph](https://docs.unity3d.com/Packages/com.unity.assetgraph@1.6/manual/index.html)
 
 # Addressable
@@ -207,6 +212,9 @@
 
 # Firebase
 * [サーバーサイドなんもわからんアナタに向けたハンズオン　Unity × gRPC × Go × Firebase × Docker 〜第一章、環境構築〜](https://qiita.com/4_mio_11/items/08e972ae361c55b317f0)
+
+# Texture
+* [Compressed GPU texture formats – a review and compute shader decoders](https://themaister.net/blog/2020/08/12/compressed-gpu-texture-formats-a-review-and-compute-shader-decoders-part-1/)
 
 # Rendering
 * [Rendering and Shading](https://learn.unity.com/tutorial/rendering-and-shading)
@@ -294,6 +302,12 @@
 * [そろそろShaderをやるパート91 -URP編- GPU Instancingで大量に草を生やす](https://zenn.dev/kento_o/articles/4b9166e1ed5fba)
 * [【Unity ガンマ補正】フェードアニメーションの色の歪みについて考えてみる](https://zenn.dev/r_ngtm/articles/gamma-fade-animation)
 * [Halftone Effect in URP Shader Graph](https://danielilett.com/2022-07-28-tut6-1-halftone/)
+* [学園アイドルマスターの眉毛のShaderをUnityで再現してみた](https://gam0022.net/blog/2024/05/29/gakumasu-mayuge-shader/)
+* [Better Shaders](https://medium.com/@jasonbooth_86226/better-shaders-7c7b79ca66ec)
+* [Outline Shader](https://roystan.net/articles/outline-shader/)
+* [A Journey Into Journey’s Sand Shader](https://www.alanzucconi.com/2019/10/08/journey-sand-shader-6/)
+* [_CameraDepthTexture迷思：为什么要用再渲染一边shadowcaster来实现](https://answer.uwa4d.com/question/5fa4f888dc477370c2c1f07f)
+* [Unity移动端动态阴影总结](https://blog.uwa4d.com/archives/sparkle_shadow.html)
 ## Bgolus 教室
 * [Switching between regular alpha and alpha fade in shader pragma](https://discussions.unity.com/t/switching-between-regular-alpha-and-alpha-fade-in-shader-pragma/760622/2)
 * [Some more advanced shader questions](https://discussions.unity.com/t/some-more-advanced-shader-questions/866506/2)
@@ -344,6 +358,7 @@
 * [Android Sound Latency Fix](https://discussions.unity.com/t/android-sound-latency-fix/577153)
 
 # 最佳化
+* [Unity优化百科（UWA 博客目录）](https://blog.uwa4d.com/archives/Index.html)
 * [Diagnosing Performance Problems - Unity Learn](https://learn.unity.com/tutorial/diagnosing-performance-problems-2019-3)
 * [Arm Guide for Unity Developer](https://web.archive.org/web/20200629010158/https://developer.arm.com/solutions/graphics-and-gaming/gaming-engine/unity/arm-guide-for-unity-developers)
 * [Is Vector3.one slow in Unity?](https://va.lent.in/is-vector3-one-slow/)
@@ -388,6 +403,7 @@
 * [Dynamic Batching Vertex Limit](https://discussions.unity.com/t/dynamic-batching-vertex-limit/56927)
 ### Shader Variant
 * [GraphicsStateCollectionについて](https://note.com/wotakuro/n/n98ff2da237f9)
+* [一种Shader变体收集和打包编译优化的思路](https://github.com/lujian101/ShaderVariantCollector/blob/master/readme.md)
 ## Audio
 * [Unity Audio Import Optimisation - getting more BAM for your RAM](https://www.gamedeveloper.com/audio/unity-audio-import-optimisation---getting-more-bam-for-your-ram)
 ## UI
