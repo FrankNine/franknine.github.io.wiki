@@ -3,11 +3,6 @@
 * [CEDEC 講演資料](https://cedil.cesa.or.jp/)
 
 
-# 電子報
-* [Yucchiy's Note](https://blog.yucchiy.com/)
-  * Unity 技術週報
-
-
 # 課程
 * [GAMES-Webinar](https://space.bilibili.com/512313464/channel/series)
   * [计算机图形学与混合现实在线平台](https://games-cn.org/)
