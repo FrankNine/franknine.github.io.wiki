@@ -47,6 +47,8 @@
 # C#
 * [Custom == operator, should we keep it?](https://unity.com/blog/engine-platform/custom-operator-should-we-keep-it)
 * [Conditional compilation in Unity](https://docs.unity3d.com/Manual/platform-dependent-compilation.html)
+* [Understanding C# Struct All Things](https://learning.unity3d.jp/3305/)
+  * [【Unite Tokyo 2019】Understanding C# Struct All Things](https://www.slideshare.net/slideshow/unite-tokyo-2019understanding-c-struct-all-things/176223456)
 
 # [UniTask](https://github.com/Cysharp/UniTask)
 * [Unity - CancellationTokenの生成・使い方完全ガイド](https://yotiky.hatenablog.com/entry/unity_cancellationtoke-guide#-CancellationToken-%E3%81%AE%E7%94%9F%E6%88%90%E5%8F%96%E5%BE%97%E6%89%8B%E6%AE%B5%E5%AE%8C%E5%85%A8%E3%83%AA%E3%82%B9%E3%83%88)
@@ -112,6 +114,7 @@
 * [Kinematic Character Controller](https://assetstore.unity.com/packages/tools/physics/kinematic-character-controller-99131)
   * [Character Controller package](https://docs.unity3d.com/Packages/com.unity.charactercontroller@1.0/manual/index.html)
     * ECS 版本
+* [【問題】3D人物控制, 各位的心得是?!](https://forum.gamer.com.tw/C.php?bsn=60602&snA=2141&tnum=6)
 
 # Animation
 * [Unityではしごの昇り降りを実装する](https://qiita.com/mo-cover/items/17dbd5f301d145fc6614)
@@ -124,6 +127,7 @@
 * [Serialization in Unity](https://web.archive.org/web/20140626031850/http://blogs.unity3d.com/2014/06/24/serialization-in-unity/)
 * [Unity Serialization and persistency](https://web.archive.org/web/20231022141756/http://domdomhaas.github.io/Unity%20Serialization/)
 * [Unity插件开发基础 - 浅谈序列化系统](https://github.com/jintiao/SerializationTest/blob/master/README.md)
+* [FlexBuffers for Unity3D](https://mzaks.medium.com/flexbuffers-for-unity3d-4d1ab5c53fbe)
 
 # AssetBundle
 * [Assets, Resources and AssetBundles](https://learn.unity.com/tutorial/assets-resources-and-assetbundles)
@@ -134,6 +138,7 @@
 * [How can I check which Assets are included in an Asset bundle?](https://support.unity.com/hc/en-us/articles/115000355246-How-can-I-check-which-Assets-are-included-in-an-Asset-bundle)
 * [【Unity】AssetBundleのManifestファイルに書かれている内容について](https://tsubakit1.hateblo.jp/entry/2016/07/20/235900#ClassID%E3%81%8C114%E3%81%A7InstanceID%E3%81%8C0%E3%81%98%E3%82%83%E3%81%AA%E3%81%84%E5%A5%B4%E3%81%AF%E8%A6%81%E6%B3%A8%E6%84%8F)
 * [Unity道場スペシャル 2017京都】いまのAssetbundle、次のassetbundle](https://www.slideshare.net/slideshow/unity-2017assetbundleassetbundle/82436978)
+* [勉強会レポ : Unity AssetBundle 完全に理解した](https://raspberly.hateblo.jp/entry/AssetBundleComplete)
 * [AssetGraph](https://docs.unity3d.com/Packages/com.unity.assetgraph@1.6/manual/index.html)
 
 # Addressable
@@ -148,6 +153,7 @@
 * [Unity Android平台下插件/SDK开发通用流程](https://blog.csdn.net/zhangdi2017/article/details/65629589)
 * [Unityで使うマルチプラットフォーム対応のPluginをRustで作る](https://zenn.dev/izm/articles/f900ba5671d722)
 * [Unityで使うマルチプラットフォーム対応PluginをRustで作るMacOSとiOS編](https://zenn.dev/izm/articles/5ea081e916156b)
+* [Unity Androidのネイティブプラグイン（C++）でOpenGLのテクスチャデータをNativeArrayにコピーする](https://edom18.hateblo.jp/entry/2021/11/06/200037)
 
 # WebExtract / Binary2Text
 * [UnityDataTool](https://github.com/Unity-Technologies/UnityDataTools)
@@ -235,12 +241,20 @@
 * [【Unity URP】キャラクタートゥーンシェーダの表現手法をまとめる その２(明暗境界線の彩度上げ)](https://zenn.dev/inpro/articles/6e380445a3f98f)
 * [A Cool Method for Slicing Meshes in Unity](https://80.lv/articles/a-cool-method-for-slicing-meshes-in-unity)
 * [Recreating Death Stranding Odradek Terrain Scanner in Unity](https://80.lv/articles/recreating-death-stranding-odradek-terrain-scanner-in-unity)
+* [Unity のシェーダ内でスクリーンの色と深度を取得するときの注意点](https://blog.oimo.io/2022/07/19/unity-ss/)
+* [Sphere Scene in Unity URP](https://medium.com/@jcaballol94/sphere-scene-in-unity-urp-627a71a5fa4e)
+* [【Unity】GPUで3Dモデルをリアルタイムにボクセル化する](https://qiita.com/seyakara/items/b635939f6c6106a15d40)
+* [【渲染流程】Cluster_Unity实现详解三GpuDriven](https://zhuanlan.zhihu.com/p/72747058)
+* [Unityシェーダプログラム入門 UnlitShaderの要素を全て解説](https://amagamina.jp/blog/unity-shader/)
 ## Bgolus 教室
 * [Switching between regular alpha and alpha fade in shader pragma](https://discussions.unity.com/t/switching-between-regular-alpha-and-alpha-fade-in-shader-pragma/760622/2)
 * [Some more advanced shader questions](https://discussions.unity.com/t/some-more-advanced-shader-questions/866506/2)
 * [Questions on how to get and work with the depth/z-position of a fragment](https://discussions.unity.com/t/questions-on-how-to-get-and-work-with-the-depth-z-position-of-a-fragment/665811/2)
 * [Light distance in shader](https://discussions.unity.com/t/light-distance-in-shader/685998/2)
 * [Is Linear lighting more CPU intensive than Gamma lighting on mobile?](https://discussions.unity.com/t/is-linear-lighting-more-cpu-intensive-than-gamma-lighting-on-mobile/737131/2)
+* [Outline effect](https://discussions.unity.com/t/help-to-find-an-asset-solution/760550/3)
+  * https://twitter.com/bgolus/status/1482863883626823683
+* [Correct use of UNITY_BRANCH](https://discussions.unity.com/t/correct-use-of-unity_branch/667931/3)
 ## CJCat
 * [High-accuracy dual contouring on the GPU](https://www.reddit.com/r/Unity3D/comments/ieenax/comment/g2fky0f/)
 * [Physics Constraints](https://github.com/TheAllenChou/unity-physics-constraints)
@@ -260,11 +274,15 @@
 * [Unity Rigidbody’s Interpolate property](https://blog.terresquall.com/2020/08/unity-rigidbodys-interpolate-property/)
 * [Collision detection modes in Unity’s Rigidbody component](https://blog.terresquall.com/2019/12/collision-detection-modes-in-unitys-rigidbody-component/)
 * [Unityで物理演算ゲームの作り方](https://qiita.com/divideby_zero/items/491d18cbc91d7fabd700)
+* [The Fundamentals of Unity 2D colliders](https://diegogiacomelli.com.br/the-fundamentals-of-unity-2d-colliders/)
 
 # 數學
 ## Quaternion
 * [【Unity】面に対象なクォータニオンを求める](https://nekojara.city/unity-quaternion-reflect)
 * [【Unity】クォータニオンのLerpとSlerpの挙動の違い](https://nekojara.city/unity-quaternion-lerp-slerp)
+
+# Curve
+* [【Unity2022】スプラインに沿ってオブジェクトを配置する](https://nekojara.city/unity-splines-instantiate)
 
 # Audio Latency
 * 5argon
@@ -284,6 +302,7 @@
 * [BatchRendererGroup sample: Achieve high frame rate even on budget devices](https://unity.com/blog/engine-platform/batchrenderergroup-sample-high-frame-rate-on-budget-devices)
 * [【Unityにおける大量描画のテクニック】ライフゲームタワーを使ったパフォーマンス比較](https://technote.qualiarts.jp/article/56/)
 * [【Unity】Mesh Rendererから卒業して爆速パフォーマンスをゲットしよう。BatchRendererGroup 2022の詳解](https://www.infiniteloop.co.jp/tech-blog/2023/06/unity_brg_06_2023/)
+* [【Unite Tokyo 2019】今すぐ現場で覚えておきたい最適化技法 ~「ゲシュタルト・オーディン」開発における最適化事例~](https://www.slideshare.net/slideshow/unite-tokyo-2019-175817968/175817968)
 ## 記憶體
 * [Zero allocation code in C# and Unity](https://www.sebaslab.com/zero-allocation-code-in-unity/)
 * [Reducing Memory Usage in Unity, C# and .NET/Mono](https://andrewfray.wordpress.com/2013/02/04/reducing-memory-usage-in-unity-c-and-netmono/)
@@ -322,7 +341,6 @@
 * [Unityシーン容量削減勉強会 第1回 ～容量順でソートする編～](https://qiita.com/segur/items/c766b0512ab51b6bed4a)
 
 # CI
-* [Unity Scriptable Build Pipeline](https://docs.unity3d.com/Packages/com.unity.scriptablebuildpipeline@2.4/manual/index.html)
 * [FAILED TO establish the default connection to the WindowServer](https://stackoverflow.com/questions/13966595/build-unity-project-with-jenkins-failed)
 * [Gitlab Runner as Windows service freezed when building Unity project](https://dxball.github.io/2020/05/gitlab-runner-service-unity-build-failed/)
 * [Automating Unity Builds with GitHub Actions](https://dev.to/virtualmaker/automating-unity-builds-with-github-actions-1inf)
@@ -330,9 +348,16 @@
 * [Unity 2018-2019を見据えたDeNAのUnity開発のこれから [DeNA TechCon 2019]](https://www.slideshare.net/slideshow/unity-20182019denaunity-dena-techcon-2019/132192861)
 * [【Unity】Macアプリを、公証済みpkg（インストーラー）で配布する](https://zenn.dev/flamers/articles/253507ae7b3608)
 
+# Scriptable Build Pipeline
+* [Unity Scriptable Build Pipeline](https://docs.unity3d.com/Packages/com.unity.scriptablebuildpipeline@2.4/manual/index.html)
+* [初めてのScriptableBuildPipeline](https://learning.unity3d.jp/1718/)
+* [Deep-Dive into Scriptable Build Pipeline](https://learning.unity3d.jp/2527/)
+
 # Lint
 * [Making our Unity Analyzers Open-Source](https://devblogs.microsoft.com/visualstudio/making-our-unity-analyzers-open-source/)
 * [Rider 2023.1: Discovering New Features for Unity Developers](https://hackernoon.com/rider-20231-release-discovering-new-features-for-unity-developers)
+* [【Unity】Unityに既存のRoslyn Analyzerを導入する手順まとめ](https://light11.hatenadiary.com/entry/2022/11/01/193339)
+* [GitHub Actions で unity-meta-check を利用して Unity の meta ファイルの commit 忘れを防止する](https://xrdnk.hateblo.jp/entry/unity_meta_check)
 
 # Mobile
 * [Unity3D移动平台动态读取外部文件全解析](https://www.cnblogs.com/murongxiaopifu/p/4199541.html)
@@ -349,6 +374,8 @@
 * [Tile 16 Effective unit testing in Unity](http://codensuch.com/tile-16)
 * [Unit Testing Made Easy: Unity ECS Best Practices](https://gamedev.center/unit-testing-made-easy-unity-ecs-best-practices/)
 * [How I use Test Driven Development to make games](https://arielcoppes.dev/2023/10/29/tdd-to-make-games.html)
+* [Unity Immediate and the Art of Automating Playthroughs](https://thegamedev.guru/unity-workflows/immediate-automated-playthroughs/)
+* [Unity Test Runnerを活用して内部品質を向上しよう](https://learning.unity3d.jp/3300/)
 
 # Crash Handling
 ## Symbolicate
@@ -356,6 +383,9 @@
 
 # Bug 回報
 * (使用 Discord Webhook 來實現遊戲內 Bug 回報系統)[https://qwe321qwe321qwe321.github.io/posts/13673/]
+
+# Telemetry
+* [Unityのための高速かつクラウドネイティブな構造化ロギング及びテレメトリ収集基盤](https://speakerdeck.com/dena_tech/unityfalsetamefalsegao-su-katukuraudoneiteibunagou-zao-hua-roginguji-biteremetorishou-ji-ji-pan-dena-techcon-2022)
 
 # API
 * [StaticBatchingUtility](https://docs.unity3d.com/ScriptReference/StaticBatchingUtility.html)
@@ -368,6 +398,7 @@
 * [Transform.SetSiblingIndex](https://docs.unity3d.com/ScriptReference/Transform.SetSiblingIndex.html)
 * [AnimatorController](https://docs.unity3d.com/ScriptReference/Animations.AnimatorController.html)
 * [Managing importers with scripts](https://docs.unity3d.com/Manual/ScriptedImporters.html)
+* [PlayerLoopSystem](https://docs.unity3d.com/ScriptReference/LowLevel.PlayerLoopSystem.html)
 
 # Script
 * [Unity Patterns](https://web.archive.org/web/20150821045700/http://unitypatterns.com:80/)
@@ -404,6 +435,8 @@
 * [「IDOLY PRIDE」の着替えのカメラ実装の紹介](https://technote.qualiarts.jp/article/71/)
 * [Luaと自作ビューアで作り込んだ『ヘブンバーンズレッド』の裏側──Unityの拡張性を活かすWright Flyer Studiosの開発メソッド](https://web.archive.org/web/20220418072331/https://forpro.unity3d.jp/case_study/wright-flyer-studios/)
 * [「原神」におけるコンソールプラットフォーム開発](http://docswell.com/s/UnityJapan/KWRPQ5-210617-unity-dojo20211mihoyozhenzhongyi)
+* [Rapid design iteration in Breachers using AssetPostprocessor and Blender](https://unity.com/blog/games/rapid-design-iteration-in-breachers-using-assetpostprocessor-and-blender)
+* [2D Pixel Perfect for a crisp conquest in Skul: The Hero Slayer](https://web.archive.org/web/20210121140652/https://blogs.unity3d.com/2021/01/21/2d-pixel-perfect-for-a-crisp-conquest-in-skul-the-hero-slayer/)
 
 # 雜項
 * [Unite 2014 - The Hack Spectrum: Tips, Tricks and Hacks for Unity](https://youtu.be/SyR4OYZpVqQ)
