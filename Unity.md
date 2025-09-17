@@ -91,7 +91,7 @@
 # Serialization
 * [Serialization in Unity](https://web.archive.org/web/20140626031850/http://blogs.unity3d.com/2014/06/24/serialization-in-unity/)
 * [Unity Serialization and persistency](https://web.archive.org/web/20231022141756/http://domdomhaas.github.io/Unity%20Serialization/)
-* [Unity插件开发基础—浅谈序列化系统](https://blog.uwa4d.com/archives/2025.html)
+* [Unity插件开发基础 - 浅谈序列化系统](https://github.com/jintiao/SerializationTest/blob/master/README.md)
 
 # AssetBundle
 * [Assets, Resources and AssetBundles](https://learn.unity.com/tutorial/assets-resources-and-assetbundles)
@@ -101,6 +101,7 @@
 * [Learn to save memory usage by improving the way you use AssetBundles](https://unity.com/blog/engine-platform/learn-to-save-memory-usage-by-improving-the-way-you-use-assetbundles)
 * [How can I check which Assets are included in an Asset bundle?](https://support.unity.com/hc/en-us/articles/115000355246-How-can-I-check-which-Assets-are-included-in-an-Asset-bundle)
 * [【Unity】AssetBundleのManifestファイルに書かれている内容について](https://tsubakit1.hateblo.jp/entry/2016/07/20/235900#ClassID%E3%81%8C114%E3%81%A7InstanceID%E3%81%8C0%E3%81%98%E3%82%83%E3%81%AA%E3%81%84%E5%A5%B4%E3%81%AF%E8%A6%81%E6%B3%A8%E6%84%8F)
+* [Unity道場スペシャル 2017京都】いまのAssetbundle、次のassetbundle](https://www.slideshare.net/slideshow/unity-2017assetbundleassetbundle/82436978)
 * [AssetGraph](https://docs.unity3d.com/Packages/com.unity.assetgraph@1.6/manual/index.html)
 
 # Addressable
@@ -112,6 +113,7 @@
 * [【Unity】iOSネイティブプラグイン開発を完全に理解する - サンプルコードをSwiftだけで完結出来るように置き換える](https://qiita.com/mao_/items/07466e169d08cbeff221)
 * [DesktopSamples](https://github.com/Unity-Technologies/DesktopSamples)
 * [How to Write Native Plugins for Unity](https://www.alanzucconi.com/2015/10/11/how-to-write-native-plugins-for-unity/)
+* [Unity Android平台下插件/SDK开发通用流程](https://blog.csdn.net/zhangdi2017/article/details/65629589)
 
 # WebExtract / Binary2Text
 * [UnityDataTool](https://github.com/Unity-Technologies/UnityDataTools)
@@ -156,9 +158,11 @@
 * [【Unity】FullScreen ShaderGraphで画面転換表現用Materialを作る](https://zenn.dev/simsimworld/articles/f014b9c0bd16c2)
 * [Implementing reflections with a local cubemap in Unity](https://developer.arm.com/documentation/100140/0100/advanced-techniques-in-unity/implementing-reflections-with-a-local-cubemap-in-unity)
 * [Unity5 PBR如何实现天气系统的雪景效果](https://news.16p.com/862772.html)
+* [Mask的艺术 – 近似PBR的Dota2角色渲染](https://zhuanlan.zhihu.com/p/27254617)
 ## Bgolus
 * [Switching between regular alpha and alpha fade in shader pragma](https://discussions.unity.com/t/switching-between-regular-alpha-and-alpha-fade-in-shader-pragma/760622/2)
 * [Some more advanced shader questions](https://discussions.unity.com/t/some-more-advanced-shader-questions/866506/2)
+* [Questions on how to get and work with the depth/z-position of a fragment](https://discussions.unity.com/t/questions-on-how-to-get-and-work-with-the-depth-z-position-of-a-fragment/665811/2)
 ## CJCat
 * [High-accuracy dual contouring on the GPU](https://www.reddit.com/r/Unity3D/comments/ieenax/comment/g2fky0f/)
 ## Debug
@@ -193,6 +197,7 @@
 * [Diagnosing Performance Problems - Unity Learn](https://learn.unity.com/tutorial/diagnosing-performance-problems-2019-3)
 * [Arm Guide for Unity Developer](https://web.archive.org/web/20200629010158/https://developer.arm.com/solutions/graphics-and-gaming/gaming-engine/unity/arm-guide-for-unity-developers)
 * [Is Vector3.one slow in Unity?](https://va.lent.in/is-vector3-one-slow/)
+* [Unite Europe 2017 - The AAA graphics of Spellsouls: achieving 60FPS on mobile](https://youtu.be/vJZcbscZ4-o)
 ## 記憶體
 * [Reducing Memory Usage in Unity, C# and .NET/Mono](https://andrewfray.wordpress.com/2013/02/04/reducing-memory-usage-in-unity-c-and-netmono/)
 * [C# Memory Management for Unity Developers (part 1 of 3)](https://www.gamedeveloper.com/programming/c-memory-management-for-unity-developers-part-1-of-3-)
@@ -200,12 +205,18 @@
 * [C# memory and performance tips for Unity](https://www.gamedeveloper.com/programming/c-memory-and-performance-tips-for-unity)
 * [Unity 游戏的String interning优化](https://blog.uwa4d.com/archives/USparkle_String-interning.html)
 * [String.InternによるUnityでの省メモリ化ハック](https://grani-engineer.hatenablog.com/entry/2017/10/12/220409)
+* [Unity MemoryProfiler 的工作机制及可能的改进](https://web.archive.org/web/20170726233105/http://gulu-dev.com/post/perf_assist/2017-01-25-unity-memoryprofiler)
+* [【求知探新】Unity中ShaderLab内存优化](https://blog.uwa4d.com/archives/2017.html)
 ## CPU
 * [【Unity】CPUプロファイラでパフォーマンスを改善する 前編](https://tsubakit1.hateblo.jp/entry/2016/05/09/073000)
 ## GPU
 * [How to optimize game performance with Camera usage: Part 1](https://unity.com/blog/games/optimize-game-performance-with-camera-usage)
 ### Batching
 * [Dynamic Batching Vertex Limit](https://discussions.unity.com/t/dynamic-batching-vertex-limit/56927)
+## UI
+* [【UGUI】利用CanvasRenderer.cull来实现低消耗界面显隐](https://zhuanlan.zhihu.com/p/30492759)
+## Loading
+* [Unity加载模块深度解析（网格篇）](https://blog.uwa4d.com/archives/LoadingPerformance_Mesh.html)
 ## Compile Time
 * [The Clock’s Ticking: How to Optimize Compile Time in Unity](https://medium.com/the-unity-developers-handbook/the-clocks-ticking-how-to-optimize-compile-time-in-unity-45d1f200572b#.8ubeteewx)
 
@@ -269,6 +280,8 @@
 # 案例
 * [腾讯是如何利用Unity引擎技术实现首个3A级手游画面的？](https://xueqiu.com/1058212218/126673368)
 * [Spotlight Team best practices: Optimizing the hierarchy](https://unity.com/blog/engine-platform/best-practices-from-the-spotlight-team-optimizing-the-hierarchy)
+* [精彩回顾|第十二期西山居技术沙龙，LOD技术在Unity手游项目中的应用](https://mp.weixin.qq.com/s?srcid=1031Ny7ipYhknBMGsIqCG7bC&scene=1&mid=2247484545&sn=a1d2cd7c20e55792751614a026ac952f&idx=1&rd2werd=1&__biz=MzI1NTU5NDUzMA%3D%3D&chksm=ea32ddccdd4554dade7390f2289ed3bd03191ea6ff03ca849a96627206d8e8b49cb3cb1130f2&mpshare=1#wechat_redirect)
+* [【求知探新】《为谁而炼金》UI界面加载性能分析](https://blog.uwa4d.com/archives/2006.html)
 
 # 雜項
 * [Unite 2014 - The Hack Spectrum: Tips, Tricks and Hacks for Unity](https://youtu.be/SyR4OYZpVqQ)
