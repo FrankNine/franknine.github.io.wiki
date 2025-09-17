@@ -159,6 +159,7 @@
 * [Implementing reflections with a local cubemap in Unity](https://developer.arm.com/documentation/100140/0100/advanced-techniques-in-unity/implementing-reflections-with-a-local-cubemap-in-unity)
 * [Unity5 PBR如何实现天气系统的雪景效果](https://news.16p.com/862772.html)
 * [Mask的艺术 – 近似PBR的Dota2角色渲染](https://zhuanlan.zhihu.com/p/27254617)
+* [Unity Shader-深度相关知识总结与效果实现（LinearDepth，Reverse Z，世界坐标重建，软粒子，高度雾，运动模糊，扫描线效果）](https://blog.csdn.net/puppet_master/article/details/77489948)
 ## Bgolus
 * [Switching between regular alpha and alpha fade in shader pragma](https://discussions.unity.com/t/switching-between-regular-alpha-and-alpha-fade-in-shader-pragma/760622/2)
 * [Some more advanced shader questions](https://discussions.unity.com/t/some-more-advanced-shader-questions/866506/2)
