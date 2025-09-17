@@ -97,6 +97,11 @@
 # Input System
 * [【Unity】Input Systemでキー割り当ての重複を調べる](https://nekojara.city/unity-input-system-binding-overlap)
 * [【Unity】Input Systemを旧Inputのように扱う方法と注意点](https://nekojara.city/unity-input-system-legacy-like)
+* [【Unity】Input SystemのInteractionの仕組みと使い方](https://nekojara.city/unity-input-system-interaction)
+* [【Unity】Input Systemでローカルマルチを実装する](https://nekojara.city/unity-input-system-local-multiplayer)
+* [【Unity】Input Systemからマウスカーソルを操作する](https://nekojara.city/unity-input-system-virtual-mouse)
+* [【Unity】Input SystemのAxis／Vector系Compositeのモードによる挙動の違い](https://nekojara.city/unity-input-system-axis-vector-composite)
+* [【Unity】Input Systemでキーコンフィグを実装する](https://nekojara.city/unity-input-system-rebinding)
 
 # Character Controller
 ## 2D
@@ -159,6 +164,7 @@
 * [Unity and Android — Connecting the dots](https://medium.com/android-news/unity-and-android-connecting-the-dots-6368b31e86c5)
 * [AndroidアプリにUnity as a Libraryを導入する](https://qiita.com/hayato-c18/items/ee04bb320161e3c09d1d)
 * [UnityでPicture in Pictureを実装する方法(Android編)](https://shibuya24.info/entry/unity-pip-android)
+* [FlutterUnityWidgetを使ってUaaL(Flutter)を試す](https://qiita.com/K0uhe1D/items/611771ea0dae1de9d5fd)
 
 # HTTP/2
 * [【Unity】YetAnotherHttpHandlerを用いてHTTP/2を扱えるHttpClientを作成する](https://www.hanachiru-blog.com/entry/2024/10/03/120000)
@@ -220,8 +226,15 @@
 * [UnityにおけるSDFを使った円の描画とアンチエイリアス](https://qiita.com/sune2/items/834b17f68f495c570c9f)
 * [Unityでステンシルシャドウボリューム](https://daiki-eguchi.hatenablog.com/entry/2023/10/31/191145)
 * [【Unity2022】スプラインをCompute Shaderから扱う方法](https://nekojara.city/unity-splines-compute-shader)
+* [Compute Shaders in Unity: Processing transforms with GPU](https://www.artstation.com/blogs/degged/KOre/compute-shaders-in-unity-processing-transforms-with-gpu)
 * [Unity でボリュームレンダリングをしてみる - vol.6 ボリュームの内部](https://tips.hecomi.com/entry/2023/08/27/185303)
 * [[Unity]透明な板ポリゴンに影を落として2D背景に3Dキャラを馴染ませる](https://qiita.com/flankids/items/52eae45305464926f91e)
+* [what is the formula for blending two transparent textures in a shader?](https://discussions.unity.com/t/what-is-the-formula-for-blending-two-transparent-textures-in-a-shader/496864/2)
+* [【Unity】モデルインポート時にアウトライン用の法線を生成する](https://qiita.com/rittora/items/b3da1795958c7da0b627)
+* [Advanced tips for character art production in Unity](https://unity.com/blog/games/advanced-tips-for-character-art-production-in-unity)
+* [【Unity URP】キャラクタートゥーンシェーダの表現手法をまとめる その２(明暗境界線の彩度上げ)](https://zenn.dev/inpro/articles/6e380445a3f98f)
+* [A Cool Method for Slicing Meshes in Unity](https://80.lv/articles/a-cool-method-for-slicing-meshes-in-unity)
+* [Recreating Death Stranding Odradek Terrain Scanner in Unity](https://80.lv/articles/recreating-death-stranding-odradek-terrain-scanner-in-unity)
 ## Bgolus 教室
 * [Switching between regular alpha and alpha fade in shader pragma](https://discussions.unity.com/t/switching-between-regular-alpha-and-alpha-fade-in-shader-pragma/760622/2)
 * [Some more advanced shader questions](https://discussions.unity.com/t/some-more-advanced-shader-questions/866506/2)
@@ -269,6 +282,8 @@
 * [Optimizing performance of Unity games](https://www.m2h.nl/optimizing-performance-of-unity-games/)
 * [Why Cities: Skylines 2 performs poorly](https://blog.paavo.me/cities-skylines-2-performance/)
 * [BatchRendererGroup sample: Achieve high frame rate even on budget devices](https://unity.com/blog/engine-platform/batchrenderergroup-sample-high-frame-rate-on-budget-devices)
+* [【Unityにおける大量描画のテクニック】ライフゲームタワーを使ったパフォーマンス比較](https://technote.qualiarts.jp/article/56/)
+* [【Unity】Mesh Rendererから卒業して爆速パフォーマンスをゲットしよう。BatchRendererGroup 2022の詳解](https://www.infiniteloop.co.jp/tech-blog/2023/06/unity_brg_06_2023/)
 ## 記憶體
 * [Zero allocation code in C# and Unity](https://www.sebaslab.com/zero-allocation-code-in-unity/)
 * [Reducing Memory Usage in Unity, C# and .NET/Mono](https://andrewfray.wordpress.com/2013/02/04/reducing-memory-usage-in-unity-c-and-netmono/)
@@ -281,6 +296,7 @@
 * [Unity MemoryProfiler 的工作机制及可能的改进](https://web.archive.org/web/20170726233105/http://gulu-dev.com/post/perf_assist/2017-01-25-unity-memoryprofiler)
 * [【C#】文字列の最適化手法について](https://annulusgames.com/blog/cs-string-optimization/)
 * [【求知探新】Unity中ShaderLab内存优化](https://blog.uwa4d.com/archives/2017.html)
+* [FMOD热更新在安卓下的堆内存占用](https://blog.uwa4d.com/archives/TechSharing_202.html)
 ## CPU
 * [【Unity】CPUプロファイラでパフォーマンスを改善する 前編](https://tsubakit1.hateblo.jp/entry/2016/05/09/073000)
 ## GPU
@@ -297,10 +313,13 @@
 * [【UGUI】利用CanvasRenderer.cull来实现低消耗界面显隐](https://zhuanlan.zhihu.com/p/30492759)
 ## Loading
 * [Unity加载模块深度解析（网格篇）](https://blog.uwa4d.com/archives/LoadingPerformance_Mesh.html)
+* [Accessing texture data efficiently](https://unity.com/blog/engine-platform/accessing-texture-data-efficiently)
 ## Compile Time
 * [The Clock’s Ticking: How to Optimize Compile Time in Unity](https://medium.com/the-unity-developers-handbook/the-clocks-ticking-how-to-optimize-compile-time-in-unity-45d1f200572b#.8ubeteewx)
 * [アセットバンドルビルドが長い問題](https://qiita.com/Nakamuro-unl/items/90ce378a2b4d1d3fed59#%E3%82%A2%E3%82%BB%E3%83%83%E3%83%88%E3%83%90%E3%83%B3%E3%83%89%E3%83%AB%E3%83%93%E3%83%AB%E3%83%89%E3%81%8C%E9%95%B7%E3%81%84%E5%95%8F%E9%A1%8C)
 * [ccache で Unity の生成する Xcode プロジェクトのビルドを高速化する](https://zenn.dev/pobo380/articles/1a5d838ee857e1)
+## Build Size
+* [Unityシーン容量削減勉強会 第1回 ～容量順でソートする編～](https://qiita.com/segur/items/c766b0512ab51b6bed4a)
 
 # CI
 * [Unity Scriptable Build Pipeline](https://docs.unity3d.com/Packages/com.unity.scriptablebuildpipeline@2.4/manual/index.html)
@@ -309,9 +328,11 @@
 * [Automating Unity Builds with GitHub Actions](https://dev.to/virtualmaker/automating-unity-builds-with-github-actions-1inf)
 * [Github ActionsでUnity製アプリをSteamにアップロードする](https://zenn.dev/nonchalant0303/articles/a1ff60963f59e7)
 * [Unity 2018-2019を見据えたDeNAのUnity開発のこれから [DeNA TechCon 2019]](https://www.slideshare.net/slideshow/unity-20182019denaunity-dena-techcon-2019/132192861)
+* [【Unity】Macアプリを、公証済みpkg（インストーラー）で配布する](https://zenn.dev/flamers/articles/253507ae7b3608)
 
 # Lint
 * [Making our Unity Analyzers Open-Source](https://devblogs.microsoft.com/visualstudio/making-our-unity-analyzers-open-source/)
+* [Rider 2023.1: Discovering New Features for Unity Developers](https://hackernoon.com/rider-20231-release-discovering-new-features-for-unity-developers)
 
 # Mobile
 * [Unity3D移动平台动态读取外部文件全解析](https://www.cnblogs.com/murongxiaopifu/p/4199541.html)
@@ -358,6 +379,7 @@
 * [Simple Geometry Painter for Unity](https://gist.github.com/phosphoer/8cccb00e20d9892af1438a795779bee0)
 * [[Shader sharing] the most simple shadow shader (Planar projection shadowing)](https://discussions.unity.com/t/shader-sharing-the-most-simple-shadow-shader-planar-projection-shadowing/577060)
 * [Quit a Unity Android application](https://docs.unity3d.com/6000.0/Documentation/Manual/android-quit.html)
+* [Unityで非同期に行うスクリーンショットの取得・永続化・読み出し](https://zenn.dev/waz/articles/0a69c809439944)
 
 # Plugin
 * [UnityDenoiserPlugin](https://github.com/guoxx/UnityDenoiserPlugin)
@@ -381,6 +403,7 @@
 * [『呪術廻戦 ファントムパレード』は、いかに“神を細部に宿した”のか？Unityで「史上最高峰の2Dグラフィック」に挑戦した開発環境](https://unity3d.jp/game/jujutsuphanpara/)
 * [「IDOLY PRIDE」の着替えのカメラ実装の紹介](https://technote.qualiarts.jp/article/71/)
 * [Luaと自作ビューアで作り込んだ『ヘブンバーンズレッド』の裏側──Unityの拡張性を活かすWright Flyer Studiosの開発メソッド](https://web.archive.org/web/20220418072331/https://forpro.unity3d.jp/case_study/wright-flyer-studios/)
+* [「原神」におけるコンソールプラットフォーム開発](http://docswell.com/s/UnityJapan/KWRPQ5-210617-unity-dojo20211mihoyozhenzhongyi)
 
 # 雜項
 * [Unite 2014 - The Hack Spectrum: Tips, Tricks and Hacks for Unity](https://youtu.be/SyR4OYZpVqQ)
@@ -392,3 +415,4 @@
 * [50 Tips and Best Practices for Unity (2016 Edition)](https://www.gamedeveloper.com/design/50-tips-and-best-practices-for-unity-2016-edition-)
 * [Mapbox](https://www.mapbox.com/unity)
 * [【Maya/MEL】法線をUVセットに格納し、Unityシェーダーでライティングに使う](https://developer.aiming-inc.com/unity/maya-normal-uv-unity-shader/)
+* [Building the Ohi' a Lehua tree in SpeedTree Games](https://youtu.be/ejEXJnEkBsY)
