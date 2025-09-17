@@ -60,12 +60,17 @@
 * [Instantly Boost Unity Game Performance With IL2CPP_USE_SPARSEHASH](https://gamedev.center/instantly-boost-unity-game-performance-with-il2cpp_use_sparsehash/)
 * [MethodImplOptions（インライン展開など）によるIL2CPPのふるまい](https://qiita.com/up-hash/items/c7d776bb028eb357a318)
 * [Unity 2018.1](https://garry.net/posts/2018/01/19/unity-2018-1/)
+* [ILの暗黒の魔術](https://qiita.com/pCYSl5EDgo/items/4a5cc446553f4d99a7f3)
 
 # Burst
 * [Unity Burst - Interacting with managed code](https://blog.s-schoener.com/2024-10-28-burst-managed-code/)
+* [Burstでポータブルかつ確実にSIMD化を行うにはどうすればいいのか](https://qiita.com/Trapezoid/items/461c058a0feadb7ccefe)
 
 # Multi-Thread
 * [Simple Multithreading for Unity](https://richardmeredith.net/2017/07/simple-multithreading-for-unity/)
+
+# MessagePipe
+* [【Unity】MessagePipeを触ってみる1 ~概要・導入編~](https://qiita.com/toRisouP/items/4775f15a6612ab765892)
 
 # Incremental Source Generator
 * [【Unity】【Rider】Unity向けのIncremental Source GeneratorをイチからつくってUnityで動かすまでの手順まとめ](https://light11.hatenadiary.com/entry/2025/06/16/195338)
@@ -91,6 +96,7 @@
 * [Unityのエディタ拡張で使える「Tree View」が超絶便利なので実装方法を紹介したい！](https://qiita.com/yuyu0127/items/f6e1299e1fcb443d9d8b)
 * [Unity Searchを拡張する(QueryEngine編)](https://qiita.com/Trapezoid/items/609a86ddf8c1b50426b7)
 * [How can I modify Project Settings via scripting?](https://support.unity.com/hc/en-us/articles/115000177803-How-can-I-modify-Project-Settings-via-scripting)
+* [Editor拡張を使ってAnimationCurveをプリセット化する](https://qiita.com/haw2fregel/items/765fa7046111f3b76c09)
 
 # UI
 * [Unity UGUI —— 鼠标穿透UI问题（Unity官方的解决方法）](https://www.cnblogs.com/fly-100/p/4570366.html)
@@ -137,6 +143,7 @@
 * [Unity Serialization and persistency](https://web.archive.org/web/20231022141756/http://domdomhaas.github.io/Unity%20Serialization/)
 * [Unity插件开发基础 - 浅谈序列化系统](https://github.com/jintiao/SerializationTest/blob/master/README.md)
 * [FlexBuffers for Unity3D](https://mzaks.medium.com/flexbuffers-for-unity3d-4d1ab5c53fbe)
+* [MacのUnityでMessagePack-CSharpのAOT Code Generationが動かない場合の対処](https://qiita.com/nekomimi-daimao/items/cd1e59c71b78bf5afda8)
 
 # AssetBundle
 * [Assets, Resources and AssetBundles](https://learn.unity.com/tutorial/assets-resources-and-assetbundles)
@@ -188,6 +195,7 @@
 * [【Unity】YetAnotherHttpHandlerを用いてHTTP/2を扱えるHttpClientを作成する](https://www.hanachiru-blog.com/entry/2024/10/03/120000)
 * [HttpClient と YetAnotherHttpHandler で AssetBundle のダウンロードを HTTP/2 化してみる](https://zenn.dev/happy_elements/articles/eb64dd0a472a38)
 * [Unity(YetAnotherHttpHandler)とMagicOnionで自己署名証明書を使ったHTTPS&HTTP/2通信](https://zenn.dev/toutou/articles/2611fe24bd1939)
+* [Re: C#(Unity)でHTTP/3通信してみる その参 ～Unityから使ってみる～](https://qiita.com/takehara-ryo/items/00017c8e223171446a63)
 
 # gRPC
 * [UnityとC#で簡単にgRPCする in 2023](https://zenn.dev/turing_motors/articles/7f5cc78c5d5b55)
@@ -195,6 +203,7 @@
 
 # MagicOnion
 * [MagicOnion + NATS + LogicLooperでC#大統一！やってみた](https://qiita.com/Euglenach/items/bbafa918f114f51e4104)
+* [MagicOnion + MessagePack + YetAnotherHttpHandler でリアルタイム通信を行う](https://zenn.dev/toutou/articles/7918da3d1a9e1d)
 
 # Firebase
 * [サーバーサイドなんもわからんアナタに向けたハンズオン　Unity × gRPC × Go × Firebase × Docker 〜第一章、環境構築〜](https://qiita.com/4_mio_11/items/08e972ae361c55b317f0)
@@ -245,6 +254,7 @@
 * [Unityでステンシルシャドウボリューム](https://daiki-eguchi.hatenablog.com/entry/2023/10/31/191145)
 * [【Unity2022】スプラインをCompute Shaderから扱う方法](https://nekojara.city/unity-splines-compute-shader)
 * [Compute Shaders in Unity: Processing transforms with GPU](https://www.artstation.com/blogs/degged/KOre/compute-shaders-in-unity-processing-transforms-with-gpu)
+* [【Unity】実践！Compute Shaderを最適化してみよう](https://zenn.dev/ruccho/articles/f9a58ae9a48704)
 * [Unity でボリュームレンダリングをしてみる - vol.6 ボリュームの内部](https://tips.hecomi.com/entry/2023/08/27/185303)
 * [[Unity]透明な板ポリゴンに影を落として2D背景に3Dキャラを馴染ませる](https://qiita.com/flankids/items/52eae45305464926f91e)
 * [what is the formula for blending two transparent textures in a shader?](https://discussions.unity.com/t/what-is-the-formula-for-blending-two-transparent-textures-in-a-shader/496864/2)
@@ -274,6 +284,16 @@
 * [网易技术美术总监：深度解析次世代手游的贴图与着色技巧](https://zhuanlan.zhihu.com/p/149053944)
 * [Voronoi destruction effect](https://github.com/OskarSigvardsson/unity-delaunay)
 * [BlendShapeBuilder](https://twitter.com/unity_japan/status/953244274589450241)
+* [Unity上でスポットライトとシャドウマップを自作してみた](https://qiita.com/bino_rdl/items/2cee6e2bbfe77618d113)
+* [画面を切断するポストプロセスのシェーダコード](https://qiita.com/ScreenPocket/items/60c52ed97d659028541f)
+* [[Unity]3Dモデルを凍らせる表現](https://qiita.com/flankids/items/5af1ddbe5ac3e83803fe)
+* [UnityのShader(ShaderLab/HLSL)入門その1 : Shaderの書き方](https://qiita.com/Yumuru/items/77a642004d015b83e0ce)
+* [【Unity】【URP】あらゆる描画のデバッグをできるRendering Debuggerの概要&よく使う機能まとめ](https://light11.hatenadiary.com/entry/2023/05/30/193111)
+* [【Unity】URPでDeferred Renderingの概要を学んでサクッと使う](https://light11.hatenadiary.com/entry/2021/09/13/195925)
+* [【令和最新版】原神MMDをUnityで動かす話 ~URP対応を添えて~](https://zenn.dev/matsuataru/articles/c9605392a12b77)
+* [そろそろShaderをやるパート91 -URP編- GPU Instancingで大量に草を生やす](https://zenn.dev/kento_o/articles/4b9166e1ed5fba)
+* [【Unity ガンマ補正】フェードアニメーションの色の歪みについて考えてみる](https://zenn.dev/r_ngtm/articles/gamma-fade-animation)
+* [Halftone Effect in URP Shader Graph](https://danielilett.com/2022-07-28-tut6-1-halftone/)
 ## Bgolus 教室
 * [Switching between regular alpha and alpha fade in shader pragma](https://discussions.unity.com/t/switching-between-regular-alpha-and-alpha-fade-in-shader-pragma/760622/2)
 * [Some more advanced shader questions](https://discussions.unity.com/t/some-more-advanced-shader-questions/866506/2)
@@ -380,6 +400,7 @@
 ## Compile Time
 * [The Clock’s Ticking: How to Optimize Compile Time in Unity](https://medium.com/the-unity-developers-handbook/the-clocks-ticking-how-to-optimize-compile-time-in-unity-45d1f200572b#.8ubeteewx)
 * [アセットバンドルビルドが長い問題](https://qiita.com/Nakamuro-unl/items/90ce378a2b4d1d3fed59#%E3%82%A2%E3%82%BB%E3%83%83%E3%83%88%E3%83%90%E3%83%B3%E3%83%89%E3%83%AB%E3%83%93%E3%83%AB%E3%83%89%E3%81%8C%E9%95%B7%E3%81%84%E5%95%8F%E9%A1%8C)
+* [【Unity】コンパイル時間計測&プラットフォーム毎のコンパイルエラーチェックできるOSS『Compilation Visualizer for Unity』紹介](https://light11.hatenadiary.com/entry/2022/08/09/195601)
 * [ccache で Unity の生成する Xcode プロジェクトのビルドを高速化する](https://zenn.dev/pobo380/articles/1a5d838ee857e1)
 ## Build Size
 * [Unityシーン容量削減勉強会 第1回 ～容量順でソートする編～](https://qiita.com/segur/items/c766b0512ab51b6bed4a)
@@ -414,6 +435,7 @@
 * [Investigating Unity iOS executable bloat](https://www.gamedeveloper.com/programming/investigating-unity-ios-executable-bloat)
 * [Unity Android下Streaming Assets特殊姿势](https://zhuanlan.zhihu.com/p/27990112)
 * [UnityでAndroidのCameraX APIを利用して動画撮影する](https://zenn.dev/meson_tech_blog/articles/android-camerax-library-for-unity)
+* [【Unity】アプリから他のアプリを起動する【Android】](https://zenn.dev/sunmax/articles/fae0a16f8a8703)
 
 # 測試
 * [Tile 16 Effective unit testing in Unity](http://codensuch.com/tile-16)
@@ -505,3 +527,7 @@
 * [A thread about some of the gears and cogs of the Unity release machine.](https://twitter.com/QAThomasNoUnity/status/1000713047995027456)
 * [Unity – generate SpriteSheets at runtime!](https://davikingcode.com/blog/unity-generate-spritesheets-at-runtime/)
 * https://github.com/unity3d-jp/MeshSync
+* [Blender Pythonでドット絵を3Dモデルに自動変換してUnityへ持っていく](https://qiita.com/ttttpzm/items/3a25d7d68c9ccd4b2605)
+* [街づくりゲームの住民管理システムを設計した話](https://qiita.com/john95206/items/968bfeefccb469a682f1)
+* [Google Spreadsheet を簡易 Webサーバーとして動かして、手軽にWebHookを受け取る方法](https://qiita.com/kunichiko/items/7f64c7c80b44b15371a3)
+* [FigmaからUnityの画面を作りたい](https://zenn.dev/happy_elements/articles/66c199160b017d)
