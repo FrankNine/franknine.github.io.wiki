@@ -12,6 +12,7 @@
 * [Sebastian Lague](https://www.youtube.com/@SebastianLague)
 * [Sebastian Schöner](https://blog.s-schoener.com/)
 * [Seba's Lab](https://www.sebaslab.com/)
+* [Cyanilux](https://www.cyanilux.com/)
 * [Alan Zucconi](https://www.alanzucconi.com/category/unity/)
 * [UWA4D](https://blog.uwa4d.com/)
 * [錢康來](https://web.archive.org/web/20250406071504/http://qiankanglai.me/)
@@ -36,6 +37,7 @@
 * [Create modular game architecture in Unity with ScriptableObjects](https://unity.com/resources/create-modular-game-architecture-with-scriptable-objects-ebook)
 * [Overthrowing the MonoBehaviour Tyranny in a Glorious ScriptableObject Revolution](https://youtu.be/6vmRwLYWNRo)
 ## ECS
+* [Introduction to the Data-Oriented Technology Stack for advanced Unity developers](https://unity.com/resources/introduction-to-dots-ebook)
 * [Entity system architecture with Unity](https://youtu.be/1wvMXur19M4)
 * [Unity 6 + ECS 1.3 で Boids シミュレーションを書き直してみた](https://tips.hecomi.com/entry/2025/01/30/235143)
 * [UnityECS NavMeshで経路探索](https://qiita.com/C-Sharp_is_GOD/items/6d423e939688efca77b3)
@@ -141,8 +143,12 @@
 # 內嵌
 * [flutter-unity-view-widget](https://github.com/juicycleff/flutter-unity-view-widget)
 * [Unity and Android — Connecting the dots](https://medium.com/android-news/unity-and-android-connecting-the-dots-6368b31e86c5)
+* [AndroidアプリにUnity as a Libraryを導入する](https://qiita.com/hayato-c18/items/ee04bb320161e3c09d1d)
+* [UnityでPicture in Pictureを実装する方法(Android編)](https://shibuya24.info/entry/unity-pip-android)
 
 # HTTP/2
+* [【Unity】YetAnotherHttpHandlerを用いてHTTP/2を扱えるHttpClientを作成する](https://www.hanachiru-blog.com/entry/2024/10/03/120000)
+* [HttpClient と YetAnotherHttpHandler で AssetBundle のダウンロードを HTTP/2 化してみる](https://zenn.dev/happy_elements/articles/eb64dd0a472a38)
 * [Unity(YetAnotherHttpHandler)とMagicOnionで自己署名証明書を使ったHTTPS&HTTP/2通信](https://zenn.dev/toutou/articles/2611fe24bd1939)
 
 # MagicOnion
@@ -184,6 +190,13 @@
 * [Unity Toy Path Tracer](https://theinstructionlimit.com/unity-toy-path-tracer)
 * [超基本編】URPを拡張する方法（RenderGraph版）](https://shibuya24.info/entry/unity-urp-add-pass-rendergraph)
 * [【Unity】MaterialのRenderQueueが2000に戻る罠](https://zenn.dev/r_ngtm/articles/unity-material-renderqueue-2000)
+* [【Unity】オブジェクト大量描画のスタート地点に立とう](https://zenn.dev/nigiri/articles/a94a92a3f50a2f)
+* [[Unity]崩壊スターレイルのキャラクターレンダリング再現](https://qiita.com/metaaa/items/c8968257e40dcfb7d0d8)
+* [【Unity】オブジェクトスペースでモザイクをかける](https://qiita.com/yuri_tsukimi/items/fd43005a5c27c4628f44)
+* [Unity6からRenderGraphを使いこなそう ー 基本機能編](https://blog.sge-coretech.com/entry/2024/06/04/171757)
+* [日本のインディーゲーム開発者の現場から Unity HDRPで描く6500万年後の海、開発者Studio Snowblind渋谷氏に聞くインディーゲーム『グレイシャード』メイキング。](https://cgworld.jp/regular/202408-Snowblind.html)
+* [2D Destructable Terrain in Unity using QuadTrees](https://medium.com/@hesmeron/2d-destructible-terrain-in-unity-using-quadtrees-09e99a161b96)
+* [Local UVs for Sprites in Sprite Sheet/Atlas](https://www.cyanilux.com/tutorials/sprite-local-uv/)
 ## Bgolus 教室
 * [Switching between regular alpha and alpha fade in shader pragma](https://discussions.unity.com/t/switching-between-regular-alpha-and-alpha-fade-in-shader-pragma/760622/2)
 * [Some more advanced shader questions](https://discussions.unity.com/t/some-more-advanced-shader-questions/866506/2)
@@ -227,6 +240,8 @@
 * [Is Vector3.one slow in Unity?](https://va.lent.in/is-vector3-one-slow/)
 * [Unite Europe 2017 - The AAA graphics of Spellsouls: achieving 60FPS on mobile](https://youtu.be/vJZcbscZ4-o)
 * [How on-demand rendering can improve mobile performance](https://unity.com/blog/technology/how-on-demand-rendering-can-improve-mobile-performance)
+* [Tackling profiling for mobile games with Unity and Arm](https://unity.com/blog/games/tackling-profiling-for-mobile-games-with-unity-and-arm)
+* [Optimizing performance of Unity games](https://www.m2h.nl/optimizing-performance-of-unity-games/)
 ## 記憶體
 * [Zero allocation code in C# and Unity](https://www.sebaslab.com/zero-allocation-code-in-unity/)
 * [Reducing Memory Usage in Unity, C# and .NET/Mono](https://andrewfray.wordpress.com/2013/02/04/reducing-memory-usage-in-unity-c-and-netmono/)
@@ -235,6 +250,7 @@
 * [C# memory and performance tips for Unity](https://www.gamedeveloper.com/programming/c-memory-and-performance-tips-for-unity)
 * [Unity 游戏的String interning优化](https://blog.uwa4d.com/archives/USparkle_String-interning.html)
 * [String.InternによるUnityでの省メモリ化ハック](https://grani-engineer.hatenablog.com/entry/2017/10/12/220409)
+* [アロケーションなしで文字列を分割（Split）](https://qiita.com/sator_imaging/items/1393aa0efa3b064d77ec)
 * [Unity MemoryProfiler 的工作机制及可能的改进](https://web.archive.org/web/20170726233105/http://gulu-dev.com/post/perf_assist/2017-01-25-unity-memoryprofiler)
 * [【C#】文字列の最適化手法について](https://annulusgames.com/blog/cs-string-optimization/)
 * [【求知探新】Unity中ShaderLab内存优化](https://blog.uwa4d.com/archives/2017.html)
@@ -242,8 +258,12 @@
 * [【Unity】CPUプロファイラでパフォーマンスを改善する 前編](https://tsubakit1.hateblo.jp/entry/2016/05/09/073000)
 ## GPU
 * [How to optimize game performance with Camera usage: Part 1](https://unity.com/blog/games/optimize-game-performance-with-camera-usage)
+* [【Unity】RenderMeshIndirectを使用して多量描画の負荷を抑えてみた](https://logicalbeat.jp/blog/15467/)
 ### Batching
+* [Unity Draw Call Batching: The Ultimate Guide [2021]](https://thegamedev.guru/unity-performance/draw-call-optimization/)
 * [Dynamic Batching Vertex Limit](https://discussions.unity.com/t/dynamic-batching-vertex-limit/56927)
+### Shader Variant
+* [GraphicsStateCollectionについて](https://note.com/wotakuro/n/n98ff2da237f9)
 ## UI
 * [【UGUI】利用CanvasRenderer.cull来实现低消耗界面显隐](https://zhuanlan.zhihu.com/p/30492759)
 ## Loading
@@ -251,6 +271,7 @@
 ## Compile Time
 * [The Clock’s Ticking: How to Optimize Compile Time in Unity](https://medium.com/the-unity-developers-handbook/the-clocks-ticking-how-to-optimize-compile-time-in-unity-45d1f200572b#.8ubeteewx)
 * [アセットバンドルビルドが長い問題](https://qiita.com/Nakamuro-unl/items/90ce378a2b4d1d3fed59#%E3%82%A2%E3%82%BB%E3%83%83%E3%83%88%E3%83%90%E3%83%B3%E3%83%89%E3%83%AB%E3%83%93%E3%83%AB%E3%83%89%E3%81%8C%E9%95%B7%E3%81%84%E5%95%8F%E9%A1%8C)
+* [ccache で Unity の生成する Xcode プロジェクトのビルドを高速化する](https://zenn.dev/pobo380/articles/1a5d838ee857e1)
 
 # CI
 * [Unity Scriptable Build Pipeline](https://docs.unity3d.com/Packages/com.unity.scriptablebuildpipeline@2.4/manual/index.html)
@@ -272,6 +293,7 @@
 * [Troubleshooting Unity build for Android platform](https://medium.com/@samzgamz/troubleshooting-unity-build-for-android-platform-17b16049f491)
 * [Investigating Unity iOS executable bloat](https://www.gamedeveloper.com/programming/investigating-unity-ios-executable-bloat)
 * [Unity Android下Streaming Assets特殊姿势](https://zhuanlan.zhihu.com/p/27990112)
+* [UnityでAndroidのCameraX APIを利用して動画撮影する](https://zenn.dev/meson_tech_blog/articles/android-camerax-library-for-unity)
 
 # 測試
 * [Tile 16 Effective unit testing in Unity](http://codensuch.com/tile-16)
@@ -322,6 +344,8 @@
 * [精彩回顾|第十二期西山居技术沙龙，LOD技术在Unity手游项目中的应用](https://mp.weixin.qq.com/s?srcid=1031Ny7ipYhknBMGsIqCG7bC&scene=1&mid=2247484545&sn=a1d2cd7c20e55792751614a026ac952f&idx=1&rd2werd=1&__biz=MzI1NTU5NDUzMA%3D%3D&chksm=ea32ddccdd4554dade7390f2289ed3bd03191ea6ff03ca849a96627206d8e8b49cb3cb1130f2&mpshare=1#wechat_redirect)
 * [【求知探新】《为谁而炼金》UI界面加载性能分析](https://blog.uwa4d.com/archives/2006.html)
 * [【求知探新】独立游戏《Abi》场景耗时分析](https://blog.uwa4d.com/archives/Analysis_Abi.html)
+* [『ドラゴンクエストモンスターズ３』で実践された、多種・大量の3Dキャラクターを制作するための工夫。鍵は「仕様の共通化」と「自動化」にあり](https://unity3d.jp/game/dragonquest-monsters-3/)
+* [『呪術廻戦 ファントムパレード』は、いかに“神を細部に宿した”のか？Unityで「史上最高峰の2Dグラフィック」に挑戦した開発環境](https://unity3d.jp/game/jujutsuphanpara/)
 
 # 雜項
 * [Unite 2014 - The Hack Spectrum: Tips, Tricks and Hacks for Unity](https://youtu.be/SyR4OYZpVqQ)
