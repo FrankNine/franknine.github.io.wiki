@@ -67,6 +67,7 @@
 
 # Editor
 * [Unity エディター拡張入門](https://web.archive.org/web/20190224083502/http://anchan828.github.io/editor-manual/web/)
+  * [Unity5.3で知識が止まっている人向けのUnity2017.2に合わせたエディター拡張アップデート](https://www.slideshare.net/slideshow/lt2017-79377287/79377287)
 * [Going deep with IMGUI and Editor Customization](https://unity.com/blog/engine-platform/imgui-and-editor-customization)
 * [Toolbar Overlays in Unity](https://web.archive.org/web/20220818111528/https://www.carbidefunction.co.uk/post/toolbar-overlays-in-unity)
 * [Unity ParticleSystem Preview 粒子系统预览工具](https://github.com/akof1314/UnityParticleSystemPreview)
@@ -80,6 +81,9 @@
 
 # Input System
 * [【Unity】Input Systemでキー割り当ての重複を調べる](https://nekojara.city/unity-input-system-binding-overlap)
+
+# Localization
+* [如何精简Unity中使用的字体文件](https://blog.uwa4d.com/archives/Sparkle_Font.html)
 
 # Serialization
 * [Serialization in Unity](https://web.archive.org/web/20140626031850/http://blogs.unity3d.com/2014/06/24/serialization-in-unity/)
@@ -117,6 +121,7 @@
 
 # 內嵌
 * [flutter-unity-view-widget](https://github.com/juicycleff/flutter-unity-view-widget)
+* [Unity and Android — Connecting the dots](https://medium.com/android-news/unity-and-android-connecting-the-dots-6368b31e86c5)
 
 # HTTP/2
 * [Unity(YetAnotherHttpHandler)とMagicOnionで自己署名証明書を使ったHTTPS&HTTP/2通信](https://zenn.dev/toutou/articles/2611fe24bd1939)
@@ -132,6 +137,7 @@
 * [Adventures in postprocessing with Unity](https://interplayoflight.wordpress.com/2015/07/03/adventures-in-postprocessing-with-unity/)
 * [Outline Post Process in Unity Shader Graph (URP)](https://danielilett.com/2023-03-21-tut7-1-fullscreen-outlines/)
 * [Utilising Unity shaders to recreate Photoshop blend modes](https://www.gamedeveloper.com/programming/utilising-unity-shaders-to-recreate-photoshop-blend-modes)
+* [Photoshop Blend Modes Without Backbuffer Copy](https://www.elopezr.com/photoshop-blend-modes-in-unity/)
 * [【Unity】Z-Fightingと計算誤差【RenderDoc】](https://zenn.dev/r_ngtm/articles/unity-z-fighting)
 * [HLSL data types in Unity](https://docs.unity3d.com/Manual/SL-DataTypesAndPrecision.html)
 * [Shader input](https://docs.unity3d.com/Manual/writing-shader-shader-input.html)
@@ -144,6 +150,8 @@
 * [Unity手游开发札记——2.5D大世界动态加载实战](https://www.jianshu.com/p/abfab0e6f2fc)
 * [Unity Particle System でメッシュの頂点番号順にパーティクルを発生させる方法](https://qiita.com/nukotyan2020/items/7885eaa7029251a09000)
 * [【Unity】FullScreen ShaderGraphで画面転換表現用Materialを作る](https://zenn.dev/simsimworld/articles/f014b9c0bd16c2)
+* [Implementing reflections with a local cubemap in Unity](https://developer.arm.com/documentation/100140/0100/advanced-techniques-in-unity/implementing-reflections-with-a-local-cubemap-in-unity)
+* [Unity5 PBR如何实现天气系统的雪景效果](https://news.16p.com/862772.html)
 ## Bgolus
 * [Switching between regular alpha and alpha fade in shader pragma](https://discussions.unity.com/t/switching-between-regular-alpha-and-alpha-fade-in-shader-pragma/760622/2)
 * [Some more advanced shader questions](https://discussions.unity.com/t/some-more-advanced-shader-questions/866506/2)
@@ -208,6 +216,8 @@
 * [Making a mobile game with motion sensors in Unity](https://blog.logrocket.com/making-mobile-game-motion-sensors-unity/)
 * [【Unity】iPhone アプリでの Haptic Feedback 入門](https://qiita.com/mao_/items/8bc9e646d6ca6185cda5)
 * [Using Play Asset Delivery in Unity games](https://developer.android.com/codelabs/unity-gamepad)
+* [Troubleshooting Unity build for Android platform](https://medium.com/@samzgamz/troubleshooting-unity-build-for-android-platform-17b16049f491)
+* [Investigating Unity iOS executable bloat](https://www.gamedeveloper.com/programming/investigating-unity-ios-executable-bloat)
 
 # 測試
 * [Tile 16 Effective unit testing in Unity](http://codensuch.com/tile-16)
@@ -215,6 +225,9 @@
 # Crash Handling
 ## Symbolicate
 * [iOS Crash Reports from Unity3D Games](https://web.archive.org/web/20190329101313/http://www.markj.net/ios-crash-reports-unity3d-symbolicate/)
+
+# Bug 回報
+* (使用 Discord Webhook 來實現遊戲內 Bug 回報系統)[https://qwe321qwe321qwe321.github.io/posts/13673/]
 
 # API
 * [StaticBatchingUtility](https://docs.unity3d.com/ScriptReference/StaticBatchingUtility.html)
@@ -226,6 +239,7 @@
 * [EditorGUIUtility.PingObject](https://docs.unity3d.com/ScriptReference/EditorGUIUtility.PingObject.html)
 * [Transform.SetSiblingIndex](https://docs.unity3d.com/ScriptReference/Transform.SetSiblingIndex.html)
 * [AnimatorController](https://docs.unity3d.com/ScriptReference/Animations.AnimatorController.html)
+* [Managing importers with scripts](https://docs.unity3d.com/Manual/ScriptedImporters.html)
 
 # Script
 * [Unity Patterns](https://web.archive.org/web/20150821045700/http://unitypatterns.com:80/)
@@ -248,6 +262,7 @@
 
 # 案例
 * [腾讯是如何利用Unity引擎技术实现首个3A级手游画面的？](https://xueqiu.com/1058212218/126673368)
+* [Spotlight Team best practices: Optimizing the hierarchy](https://unity.com/blog/engine-platform/best-practices-from-the-spotlight-team-optimizing-the-hierarchy)
 
 # 雜項
 * [Unite 2014 - The Hack Spectrum: Tips, Tricks and Hacks for Unity](https://youtu.be/SyR4OYZpVqQ)
