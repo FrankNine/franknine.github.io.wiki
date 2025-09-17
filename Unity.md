@@ -308,6 +308,7 @@
 * [A Journey Into Journey’s Sand Shader](https://www.alanzucconi.com/2019/10/08/journey-sand-shader-6/)
 * [_CameraDepthTexture迷思：为什么要用再渲染一边shadowcaster来实现](https://answer.uwa4d.com/question/5fa4f888dc477370c2c1f07f)
 * [Unity移动端动态阴影总结](https://blog.uwa4d.com/archives/sparkle_shadow.html)
+* [关于原神沙漠痕迹效果的完全解析](https://zhuanlan.zhihu.com/p/569687521)
 ## Bgolus 教室
 * [Switching between regular alpha and alpha fade in shader pragma](https://discussions.unity.com/t/switching-between-regular-alpha-and-alpha-fade-in-shader-pragma/760622/2)
 * [Some more advanced shader questions](https://discussions.unity.com/t/some-more-advanced-shader-questions/866506/2)
