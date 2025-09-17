@@ -74,6 +74,7 @@
 * [腾讯开源手游热更新方案，Unity3D 下的 Lua 编程](https://www.infoq.cn/news/2017/01/C-NET-Lua-Unity3D/)
 * [用好Lua+Unity，让性能飞起来——Lua与C#交互篇](https://blog.uwa4d.com/archives/USparkle_Lua.html)
 * [【Unity】Lua-CSharpを使ってアドベンチャーゲームの会話機能を作ってみた](https://qiita.com/amenone_games/items/7fd5ff97df22988cc955)
+* [UnityAndroidIl2cppPatchDemo](https://github.com/noodle1983/UnityAndroidIl2cppPatchDemo)
 
 # 替代語言
 * [Arcadia](https://arcadia-unity.github.io/)
@@ -246,6 +247,7 @@
 * [【Unity】GPUで3Dモデルをリアルタイムにボクセル化する](https://qiita.com/seyakara/items/b635939f6c6106a15d40)
 * [【渲染流程】Cluster_Unity实现详解三GpuDriven](https://zhuanlan.zhihu.com/p/72747058)
 * [Unityシェーダプログラム入門 UnlitShaderの要素を全て解説](https://amagamina.jp/blog/unity-shader/)
+* [Grid Shader in Unity LWRP](https://youtu.be/JgmIM7qhGh8)
 ## Bgolus 教室
 * [Switching between regular alpha and alpha fade in shader pragma](https://discussions.unity.com/t/switching-between-regular-alpha-and-alpha-fade-in-shader-pragma/760622/2)
 * [Some more advanced shader questions](https://discussions.unity.com/t/some-more-advanced-shader-questions/866506/2)
@@ -255,6 +257,7 @@
 * [Outline effect](https://discussions.unity.com/t/help-to-find-an-asset-solution/760550/3)
   * https://twitter.com/bgolus/status/1482863883626823683
 * [Correct use of UNITY_BRANCH](https://discussions.unity.com/t/correct-use-of-unity_branch/667931/3)
+* [How expensive is Smooth step in Shaders for Mobile?](https://discussions.unity.com/t/how-expensive-is-smooth-step-in-shaders-for-mobile/680914/7)
 ## CJCat
 * [High-accuracy dual contouring on the GPU](https://www.reddit.com/r/Unity3D/comments/ieenax/comment/g2fky0f/)
 * [Physics Constraints](https://github.com/TheAllenChou/unity-physics-constraints)
@@ -316,6 +319,8 @@
 * [【C#】文字列の最適化手法について](https://annulusgames.com/blog/cs-string-optimization/)
 * [【求知探新】Unity中ShaderLab内存优化](https://blog.uwa4d.com/archives/2017.html)
 * [FMOD热更新在安卓下的堆内存占用](https://blog.uwa4d.com/archives/TechSharing_202.html)
+* [Unity台北場優化分享 II](https://www.slideshare.net/slideshow/unity-ii/93897878)
+* [2019 Unity優化講座 III - TGDF](https://www.slideshare.net/slideshow/2019-unity-iii-tgdf/155851646#10)
 ## CPU
 * [【Unity】CPUプロファイラでパフォーマンスを改善する 前編](https://tsubakit1.hateblo.jp/entry/2016/05/09/073000)
 ## GPU
@@ -347,6 +352,7 @@
 * [Github ActionsでUnity製アプリをSteamにアップロードする](https://zenn.dev/nonchalant0303/articles/a1ff60963f59e7)
 * [Unity 2018-2019を見据えたDeNAのUnity開発のこれから [DeNA TechCon 2019]](https://www.slideshare.net/slideshow/unity-20182019denaunity-dena-techcon-2019/132192861)
 * [【Unity】Macアプリを、公証済みpkg（インストーラー）で配布する](https://zenn.dev/flamers/articles/253507ae7b3608)
+* [Exporting a project to Gradle and building/deploying on Android Studio](https://support.unity.com/hc/en-us/articles/115005695763-Exporting-a-project-to-Gradle-and-building-deploying-on-Android-Studio)
 
 # Scriptable Build Pipeline
 * [Unity Scriptable Build Pipeline](https://docs.unity3d.com/Packages/com.unity.scriptablebuildpipeline@2.4/manual/index.html)
@@ -411,6 +417,7 @@
 * [[Shader sharing] the most simple shadow shader (Planar projection shadowing)](https://discussions.unity.com/t/shader-sharing-the-most-simple-shadow-shader-planar-projection-shadowing/577060)
 * [Quit a Unity Android application](https://docs.unity3d.com/6000.0/Documentation/Manual/android-quit.html)
 * [Unityで非同期に行うスクリーンショットの取得・永続化・読み出し](https://zenn.dev/waz/articles/0a69c809439944)
+* [Unity-AssetDependencyGraph](https://github.com/Unity-Harry/Unity-AssetDependencyGraph)
 
 # Plugin
 * [UnityDenoiserPlugin](https://github.com/guoxx/UnityDenoiserPlugin)
