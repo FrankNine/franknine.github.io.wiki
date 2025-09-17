@@ -1,6 +1,11 @@
+# 電子報
+* [Yucchiy's Note](https://blog.yucchiy.com/)
+  * Unity 技術週報，週一出刊
+
 # Blog
 * [aras-p](https://aras-p.info/tags/unity/)
 * [Catlike Coding](https://catlikecoding.com/unity/tutorials/)
+  * 中文翻譯：[[教程汇总+持续更新]Unity从入门到入坟——收藏这一篇就够了](https://zhuanlan.zhihu.com/p/151238164)
 * [Ben Golus](https://bgolus.medium.com/)
 * [Sebastian Lague](https://www.youtube.com/@SebastianLague)
 * [Sebastian Schöner](https://blog.s-schoener.com/)
@@ -9,9 +14,14 @@
 * [UWA4D](https://blog.uwa4d.com/)
 * [錢康來](https://web.archive.org/web/20250406071504/http://qiankanglai.me/)
 * [逝水追风](https://blog.csdn.net/ZhangDi2017)
-## 離職感言
+## Unity 員工離職感言
 * [Random thoughts about Unity](https://aras-p.info/blog/2024/08/11/Random-thoughts-about-Unity/)
 * [My Work at Unity](https://runevision.com/tech/unitywork/)
+* [[2024 TGDF] 我在 Unity 的最後 Q&A (達哥)](https://youtu.be/zdd_znH1ka4)
+
+# 入門教學
+* [Brackeys](https://www.youtube.com/brackeys)
+* [Learn with Pathways](https://learn.unity.com/learn/pathways)
 
 # 架構
 ## Dependency Injection
