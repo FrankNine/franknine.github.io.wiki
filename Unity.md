@@ -59,6 +59,7 @@
 * [IL2CPP internals: Method calls](https://unity.com/blog/engine-platform/il2cpp-internals-method-calls)
 * [Instantly Boost Unity Game Performance With IL2CPP_USE_SPARSEHASH](https://gamedev.center/instantly-boost-unity-game-performance-with-il2cpp_use_sparsehash/)
 * [MethodImplOptions（インライン展開など）によるIL2CPPのふるまい](https://qiita.com/up-hash/items/c7d776bb028eb357a318)
+* [Unity 2018.1](https://garry.net/posts/2018/01/19/unity-2018-1/)
 
 # Burst
 * [Unity Burst - Interacting with managed code](https://blog.s-schoener.com/2024-10-28-burst-managed-code/)
@@ -75,6 +76,7 @@
 * [用好Lua+Unity，让性能飞起来——Lua与C#交互篇](https://blog.uwa4d.com/archives/USparkle_Lua.html)
 * [【Unity】Lua-CSharpを使ってアドベンチャーゲームの会話機能を作ってみた](https://qiita.com/amenone_games/items/7fd5ff97df22988cc955)
 * [UnityAndroidIl2cppPatchDemo](https://github.com/noodle1983/UnityAndroidIl2cppPatchDemo)
+* [Unity手游开发札记——基于累积差异的Patch系统实现](https://zhuanlan.zhihu.com/p/38863442)
 
 # 替代語言
 * [Arcadia](https://arcadia-unity.github.io/)
@@ -88,6 +90,7 @@
 * [Unity 引用查找](https://github.com/blueberryzzz/ReferenceFinder)
 * [Unityのエディタ拡張で使える「Tree View」が超絶便利なので実装方法を紹介したい！](https://qiita.com/yuyu0127/items/f6e1299e1fcb443d9d8b)
 * [Unity Searchを拡張する(QueryEngine編)](https://qiita.com/Trapezoid/items/609a86ddf8c1b50426b7)
+* [How can I modify Project Settings via scripting?](https://support.unity.com/hc/en-us/articles/115000177803-How-can-I-modify-Project-Settings-via-scripting)
 
 # UI
 * [Unity UGUI —— 鼠标穿透UI问题（Unity官方的解决方法）](https://www.cnblogs.com/fly-100/p/4570366.html)
@@ -120,11 +123,16 @@
 # Animation
 * [Unityではしごの昇り降りを実装する](https://qiita.com/mo-cover/items/17dbd5f301d145fc6614)
 
+# Playable
+* [Extending Timeline: A practical guide](https://unity.com/blog/engine-platform/extending-timeline-practical-guide)
+* [Animation C Jobs](https://web.archive.org/web/20190208201047/https://blogs.unity3d.com/2018/08/27/animation-c-jobs/)
+
 # Localization
 * [如何精简Unity中使用的字体文件](https://blog.uwa4d.com/archives/Sparkle_Font.html)
 * [Unity開発の新常識!? Localizationパッケージでアプリ内テキストを管理する](https://light11.hatenadiary.com/entry/2022/04/26/193017)
 
 # Serialization
+* [Unity文件、文件引用、Meta详解](https://blog.uwa4d.com/archives/USparkle_inf_UnityEngine.html)
 * [Serialization in Unity](https://web.archive.org/web/20140626031850/http://blogs.unity3d.com/2014/06/24/serialization-in-unity/)
 * [Unity Serialization and persistency](https://web.archive.org/web/20231022141756/http://domdomhaas.github.io/Unity%20Serialization/)
 * [Unity插件开发基础 - 浅谈序列化系统](https://github.com/jintiao/SerializationTest/blob/master/README.md)
@@ -140,10 +148,13 @@
 * [【Unity】AssetBundleのManifestファイルに書かれている内容について](https://tsubakit1.hateblo.jp/entry/2016/07/20/235900#ClassID%E3%81%8C114%E3%81%A7InstanceID%E3%81%8C0%E3%81%98%E3%82%83%E3%81%AA%E3%81%84%E5%A5%B4%E3%81%AF%E8%A6%81%E6%B3%A8%E6%84%8F)
 * [Unity道場スペシャル 2017京都】いまのAssetbundle、次のassetbundle](https://www.slideshare.net/slideshow/unity-2017assetbundleassetbundle/82436978)
 * [勉強会レポ : Unity AssetBundle 完全に理解した](https://raspberly.hateblo.jp/entry/AssetBundleComplete)
+* [Unity 特有のパフォーマンス劣化の落とし穴 2018歳末ふりかえり - part 1](https://hadashia.hatenablog.com/entry/2018/12/30/232838)
+* [The assetbundle build is different each time if I remove the Library folder](https://discussions.unity.com/t/the-assetbundle-build-is-different-each-time-if-i-remove-the-library-folder/676798)
 * [AssetGraph](https://docs.unity3d.com/Packages/com.unity.assetgraph@1.6/manual/index.html)
 
 # Addressable
 * [Unity Addressable 獨立資源包](https://arclee0117.wordpress.com/2020/09/10/unity-addressable-%E7%8D%A8%E7%AB%8B%E8%B3%87%E6%BA%90%E5%8C%85)
+* [ResourcesのシンプルさとAssetBundleの自由度を実現したAddressable Assetsとは【Unity】【Addressable Assets】【Unite 2018 Tokyo】](https://kan-kikuchi.hatenablog.com/entry/Addressable_Assets)
 
 # Plugin 開發
 * [Android Studio を利用して C++ のスタティックライブラリ（.a）をUnity（C#）向けに作成する](https://zenn.dev/meson_tech_blog/articles/make-library-for-unity-for-android)
@@ -248,6 +259,21 @@
 * [【渲染流程】Cluster_Unity实现详解三GpuDriven](https://zhuanlan.zhihu.com/p/72747058)
 * [Unityシェーダプログラム入門 UnlitShaderの要素を全て解説](https://amagamina.jp/blog/unity-shader/)
 * [Grid Shader in Unity LWRP](https://youtu.be/JgmIM7qhGh8)
+* [關於Unity Project Decal的做法分析](https://makedreamvsogre.blogspot.com/2019/07/unity-project-decal.html)
+* [GPU Lightmapper: A Technical Deep Dive](https://unity.com/blog/technology/gpu-lightmapper-a-technical-deep-dive)
+* [Isometric 2D environments with Tilemap](https://unity.com/blog/engine-platform/isometric-2d-environments-with-tilemap)
+* [2D Pixel Perfect: How to set up your Unity project for retro 8-bit games](https://unity.com/blog/games/2d-pixel-perfect-how-to-set-up-your-unity-project-for-retro-8-bits-games)
+* [Creating Assets with Photogrammetry using a rotating surface](https://docs.unity3d.com/2019.3/Documentation/uploads/ExpertGuides/Creating_Assets_with_Photogrammetry_using_a_rotating_surface.pdf)
+* [SRP Batcher: Speed up your rendering](https://unity.com/blog/engine-platform/srp-batcher-speed-up-your-rendering)
+* [Ray Marching Metaball in Unity3D](https://web.archive.org/web/20191113012106/https://medium.com/@avseoul/ray-marching-metaball-in-unity3d-fc6f83766c5d)
+* [SRP](https://web.archive.org/web/20190314203335/http://geekfaner.com/unity/blog13_SRP.html)
+* [Procedurally generated meshes in Unity without garbage](https://nothkedev.blogspot.com/2018/08/procedurally-generated-meshes-in-unity.html)
+* [初探Unity的SRP](https://makedreamvsogre.blogspot.com/2018/07/unitysrp.html)
+* [知乎 Unity Graphics](https://zhuanlan.zhihu.com/UnityGraphics)
+* [Unity Shader-遮挡处理（X-Ray，遮挡描边，遮挡半透，遮挡溶解）](https://blog.csdn.net/puppet_master/article/details/73478905)
+* [网易技术美术总监：深度解析次世代手游的贴图与着色技巧](https://zhuanlan.zhihu.com/p/149053944)
+* [Voronoi destruction effect](https://github.com/OskarSigvardsson/unity-delaunay)
+* [BlendShapeBuilder](https://twitter.com/unity_japan/status/953244274589450241)
 ## Bgolus 教室
 * [Switching between regular alpha and alpha fade in shader pragma](https://discussions.unity.com/t/switching-between-regular-alpha-and-alpha-fade-in-shader-pragma/760622/2)
 * [Some more advanced shader questions](https://discussions.unity.com/t/some-more-advanced-shader-questions/866506/2)
@@ -258,6 +284,10 @@
   * https://twitter.com/bgolus/status/1482863883626823683
 * [Correct use of UNITY_BRANCH](https://discussions.unity.com/t/correct-use-of-unity_branch/667931/3)
 * [How expensive is Smooth step in Shaders for Mobile?](https://discussions.unity.com/t/how-expensive-is-smooth-step-in-shaders-for-mobile/680914/7)
+* [Standard Shader (modified to be double sided) is very shiny on the underside](https://discussions.unity.com/t/standard-shader-modified-to-be-double-sided-is-very-shiny-on-the-underside/621204/2)
+* [Extracting depth value from camera projection matrix](https://discussions.unity.com/t/extracting-depth-value-from-camera-projection-matrix/678292/2)
+* [How to use fwidth?](https://discussions.unity.com/t/how-to-use-fwidth/622745/2)
+* [Renderer without overdraw?](https://discussions.unity.com/t/renderer-without-overdraw/630245/10)
 ## CJCat
 * [High-accuracy dual contouring on the GPU](https://www.reddit.com/r/Unity3D/comments/ieenax/comment/g2fky0f/)
 * [Physics Constraints](https://github.com/TheAllenChou/unity-physics-constraints)
@@ -306,6 +336,9 @@
 * [【Unityにおける大量描画のテクニック】ライフゲームタワーを使ったパフォーマンス比較](https://technote.qualiarts.jp/article/56/)
 * [【Unity】Mesh Rendererから卒業して爆速パフォーマンスをゲットしよう。BatchRendererGroup 2022の詳解](https://www.infiniteloop.co.jp/tech-blog/2023/06/unity_brg_06_2023/)
 * [【Unite Tokyo 2019】今すぐ現場で覚えておきたい最適化技法 ~「ゲシュタルト・オーディン」開発における最適化事例~](https://www.slideshare.net/slideshow/unite-tokyo-2019-175817968/175817968)
+* [Performance benchmarking in Unity: How to get started](https://unity.com/blog/engine-platform/performance-benchmarking-in-unity-how-to-get-started)
+* [Unity手游性能优化](https://gameinstitute.qq.com/course/detail/10085)
+* [Points of Interest — Profiling Unity with Xcode Instruments](https://medium.com/@gerogerber/points-of-interest-profiling-unity-with-xcode-instruments-cd2634ce704c)
 ## 記憶體
 * [Zero allocation code in C# and Unity](https://www.sebaslab.com/zero-allocation-code-in-unity/)
 * [Reducing Memory Usage in Unity, C# and .NET/Mono](https://andrewfray.wordpress.com/2013/02/04/reducing-memory-usage-in-unity-c-and-netmono/)
@@ -328,16 +361,22 @@
 * [【Unity】RenderMeshIndirectを使用して多量描画の負荷を抑えてみた](https://logicalbeat.jp/blog/15467/)
 * [UnityでRenderTextureのコピーを爆速にしたい件](https://qiita.com/ogix/items/f0d799da2ca16805acf8)
 * [【Unity】モバイルアプリ上で GPU 負荷を計測する](https://qiita.com/mao_/items/3b531d17cacb86036b7f)
+* [使用Simpleperf进行Unity Android性能分析](https://web.archive.org/web/20190322091114/https://www.dpull.com/blog/2018-02-22-simpleperf)
+* [Building a Unity Application with Mali Graphics Debugger Support](https://community.arm.com/arm-community-blogs/b/mobile-graphics-and-gaming-blog/posts/building-a-unity-application-with-mali-graphics-debugger-support)
 ### Batching
 * [Unity Draw Call Batching: The Ultimate Guide [2021]](https://thegamedev.guru/unity-performance/draw-call-optimization/)
 * [Dynamic Batching Vertex Limit](https://discussions.unity.com/t/dynamic-batching-vertex-limit/56927)
 ### Shader Variant
 * [GraphicsStateCollectionについて](https://note.com/wotakuro/n/n98ff2da237f9)
+## Audio
+* [Unity Audio Import Optimisation - getting more BAM for your RAM](https://www.gamedeveloper.com/audio/unity-audio-import-optimisation---getting-more-bam-for-your-ram)
 ## UI
+* [Optimization tips for Unity UI](https://unity.com/how-to/unity-ui-optimization-tips)
 * [【UGUI】利用CanvasRenderer.cull来实现低消耗界面显隐](https://zhuanlan.zhihu.com/p/30492759)
 ## Loading
 * [Unity加载模块深度解析（网格篇）](https://blog.uwa4d.com/archives/LoadingPerformance_Mesh.html)
 * [Accessing texture data efficiently](https://unity.com/blog/engine-platform/accessing-texture-data-efficiently)
+* [Optimizing loading performance: Understanding the Async Upload Pipeline](https://unity.com/blog/engine-platform/understanding-the-async-upload-pipeline)
 ## Compile Time
 * [The Clock’s Ticking: How to Optimize Compile Time in Unity](https://medium.com/the-unity-developers-handbook/the-clocks-ticking-how-to-optimize-compile-time-in-unity-45d1f200572b#.8ubeteewx)
 * [アセットバンドルビルドが長い問題](https://qiita.com/Nakamuro-unl/items/90ce378a2b4d1d3fed59#%E3%82%A2%E3%82%BB%E3%83%83%E3%83%88%E3%83%90%E3%83%B3%E3%83%89%E3%83%AB%E3%83%93%E3%83%AB%E3%83%89%E3%81%8C%E9%95%B7%E3%81%84%E5%95%8F%E9%A1%8C)
@@ -405,6 +444,10 @@
 * [AnimatorController](https://docs.unity3d.com/ScriptReference/Animations.AnimatorController.html)
 * [Managing importers with scripts](https://docs.unity3d.com/Manual/ScriptedImporters.html)
 * [PlayerLoopSystem](https://docs.unity3d.com/ScriptReference/LowLevel.PlayerLoopSystem.html)
+* [ComputeBuffer.GetData](https://docs.unity3d.com/ScriptReference/ComputeBuffer.GetData.html)
+* [RaycastCommand](https://docs.unity3d.com/ScriptReference/RaycastCommand.html)
+* [AssetModificationProcessor](https://docs.unity3d.com/ScriptReference/AssetModificationProcessor.html)
+* [ShaderVariantCollection.WarmUp](https://docs.unity3d.com/ScriptReference/ShaderVariantCollection.WarmUp.html)
 
 # Script
 * [Unity Patterns](https://web.archive.org/web/20150821045700/http://unitypatterns.com:80/)
@@ -444,6 +487,9 @@
 * [「原神」におけるコンソールプラットフォーム開発](http://docswell.com/s/UnityJapan/KWRPQ5-210617-unity-dojo20211mihoyozhenzhongyi)
 * [Rapid design iteration in Breachers using AssetPostprocessor and Blender](https://unity.com/blog/games/rapid-design-iteration-in-breachers-using-assetpostprocessor-and-blender)
 * [2D Pixel Perfect for a crisp conquest in Skul: The Hero Slayer](https://web.archive.org/web/20210121140652/https://blogs.unity3d.com/2021/01/21/2d-pixel-perfect-for-a-crisp-conquest-in-skul-the-hero-slayer/)
+* [Unite 2018 | 《崩坏3》：在Unity中实现高品质的卡通渲染（上）](https://mp.weixin.qq.com/s?__biz=MzkyMTM5Mjg3NQ==&mid=2247535606&idx=1&sn=ffbbc875211e7b8072a9921ec2f79d35&source=41&poc_token=HBR9ymijodOEcPNpByp7IMPlv8SGOrGmqQFCsdFA)
+* [Unite 2018 | 《崩坏3》：在Unity中实现高品质的卡通渲染（下）](https://mp.weixin.qq.com/s?__biz=MzkyMTM5Mjg3NQ==&mid=2247535607&idx=1&sn=b6767cabfa0cf5f2796e247c2e46c24e&source=41&poc_token=HEh9ymijZctKgiRbQMXk4j_lldga-tKwETWPiHq3)
+* [【開發經驗分享】專題系列－《原神》開發及其渲染技術](https://indie-guider.games/post/DevStudy-Genshin-Impact/)
 
 # 雜項
 * [Unite 2014 - The Hack Spectrum: Tips, Tricks and Hacks for Unity](https://youtu.be/SyR4OYZpVqQ)
@@ -456,3 +502,6 @@
 * [Mapbox](https://www.mapbox.com/unity)
 * [【Maya/MEL】法線をUVセットに格納し、Unityシェーダーでライティングに使う](https://developer.aiming-inc.com/unity/maya-normal-uv-unity-shader/)
 * [Building the Ohi' a Lehua tree in SpeedTree Games](https://youtu.be/ejEXJnEkBsY)
+* [A thread about some of the gears and cogs of the Unity release machine.](https://twitter.com/QAThomasNoUnity/status/1000713047995027456)
+* [Unity – generate SpriteSheets at runtime!](https://davikingcode.com/blog/unity-generate-spritesheets-at-runtime/)
+* https://github.com/unity3d-jp/MeshSync
