@@ -309,6 +309,8 @@
 * [_CameraDepthTexture迷思：为什么要用再渲染一边shadowcaster来实现](https://answer.uwa4d.com/question/5fa4f888dc477370c2c1f07f)
 * [Unity移动端动态阴影总结](https://blog.uwa4d.com/archives/sparkle_shadow.html)
 * [关于原神沙漠痕迹效果的完全解析](https://zhuanlan.zhihu.com/p/569687521)
+* [分享《生死狙击2》的大场景草渲染](https://zhuanlan.zhihu.com/p/368621046)
+* [分享《生死狙击2》的抖动半透明技术](https://zhuanlan.zhihu.com/p/363793724)
 ## Bgolus 教室
 * [Switching between regular alpha and alpha fade in shader pragma](https://discussions.unity.com/t/switching-between-regular-alpha-and-alpha-fade-in-shader-pragma/760622/2)
 * [Some more advanced shader questions](https://discussions.unity.com/t/some-more-advanced-shader-questions/866506/2)
@@ -382,6 +384,7 @@
 * [Unity Internals: Memory and Performance](https://www.slideshare.net/slideshow/unity-internals-memory-and-performance/35909332#6)
 * [C# memory and performance tips for Unity](https://www.gamedeveloper.com/programming/c-memory-and-performance-tips-for-unity)
 * [Unity 游戏的String interning优化](https://blog.uwa4d.com/archives/USparkle_String-interning.html)
+* [Unity 游戏的 string interning 优化](https://zhuanlan.zhihu.com/p/23877335)
 * [String.InternによるUnityでの省メモリ化ハック](https://grani-engineer.hatenablog.com/entry/2017/10/12/220409)
 * [アロケーションなしで文字列を分割（Split）](https://qiita.com/sator_imaging/items/1393aa0efa3b064d77ec)
 * [Unity MemoryProfiler 的工作机制及可能的改进](https://web.archive.org/web/20170726233105/http://gulu-dev.com/post/perf_assist/2017-01-25-unity-memoryprofiler)
