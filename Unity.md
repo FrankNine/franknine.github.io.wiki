@@ -33,6 +33,7 @@
 * [Dependency injection for Unity - Part 1: About dependency injection](https://web.archive.org/web/20171026211804/http://www.what-could-possibly-go-wrong.com/dependency-injection-for-unity-part-1/)
 * [VContainer](https://vcontainer.hadashikick.jp/)
 * [Unite 2016 - Unity Architecture in Pokémon Go](https://youtu.be/8hru629dkRY)
+* [【Unity】シンプルなDIコンテナを自作してみた](https://qiita.com/ogix/items/0e6e98a058a608cf712c)
 ## ScriptableObject
 * [Create modular game architecture in Unity with ScriptableObjects](https://unity.com/resources/create-modular-game-architecture-with-scriptable-objects-ebook)
 * [Overthrowing the MonoBehaviour Tyranny in a Glorious ScriptableObject Revolution](https://youtu.be/6vmRwLYWNRo)
@@ -49,6 +50,7 @@
 
 # [UniTask](https://github.com/Cysharp/UniTask)
 * [Unity - CancellationTokenの生成・使い方完全ガイド](https://yotiky.hatenablog.com/entry/unity_cancellationtoke-guide#-CancellationToken-%E3%81%AE%E7%94%9F%E6%88%90%E5%8F%96%E5%BE%97%E6%89%8B%E6%AE%B5%E5%AE%8C%E5%85%A8%E3%83%AA%E3%82%B9%E3%83%88)
+* [Async FSM using UniTask](https://www.jussituomi.com/posts/async-fsm-unitask/)
 
 # IL2CPP
 * [An introduction to IL2CPP internals](https://unity.com/blog/engine-platform/an-introduction-to-ilcpp-internals)
@@ -82,15 +84,19 @@
 * [Unity ParticleSystem Preview 粒子系统预览工具](https://github.com/akof1314/UnityParticleSystemPreview)
 * [Unity 引用查找](https://github.com/blueberryzzz/ReferenceFinder)
 * [Unityのエディタ拡張で使える「Tree View」が超絶便利なので実装方法を紹介したい！](https://qiita.com/yuyu0127/items/f6e1299e1fcb443d9d8b)
+* [Unity Searchを拡張する(QueryEngine編)](https://qiita.com/Trapezoid/items/609a86ddf8c1b50426b7)
 
 # UI
 * [Unity UGUI —— 鼠标穿透UI问题（Unity官方的解决方法）](https://www.cnblogs.com/fly-100/p/4570366.html)
 * [UnityのuGUIのレイアウト調整機能について解説してみる（RectTransform入門）](https://tsubakit1.hateblo.jp/entry/2014/12/19/033946)
 * [Unity项目中UI同学需知的程序相关要点](https://www.jianshu.com/p/5a11073e2b77)
 * [Unity UI Best Practices](https://discussions.unity.com/t/unity-ui-best-practices/573484)
+* [【Unity】TextMeshProのアウトラインを理解する](https://myudon.hatenablog.com/entry/2022/04/24/201020)
+* [【Unity】FontEngineで軽量テキスト描画](https://zenn.dev/ruccho/articles/f6413a1a71e2b4)
 
 # Input System
 * [【Unity】Input Systemでキー割り当ての重複を調べる](https://nekojara.city/unity-input-system-binding-overlap)
+* [【Unity】Input Systemを旧Inputのように扱う方法と注意点](https://nekojara.city/unity-input-system-legacy-like)
 
 # Character Controller
 ## 2D
@@ -102,9 +108,12 @@
   * [Character Controller package](https://docs.unity3d.com/Packages/com.unity.charactercontroller@1.0/manual/index.html)
     * ECS 版本
 
+# Animation
+* [Unityではしごの昇り降りを実装する](https://qiita.com/mo-cover/items/17dbd5f301d145fc6614)
 
 # Localization
 * [如何精简Unity中使用的字体文件](https://blog.uwa4d.com/archives/Sparkle_Font.html)
+* [Unity開発の新常識!? Localizationパッケージでアプリ内テキストを管理する](https://light11.hatenadiary.com/entry/2022/04/26/193017)
 
 # Serialization
 * [Serialization in Unity](https://web.archive.org/web/20140626031850/http://blogs.unity3d.com/2014/06/24/serialization-in-unity/)
@@ -132,6 +141,8 @@
 * [DesktopSamples](https://github.com/Unity-Technologies/DesktopSamples)
 * [How to Write Native Plugins for Unity](https://www.alanzucconi.com/2015/10/11/how-to-write-native-plugins-for-unity/)
 * [Unity Android平台下插件/SDK开发通用流程](https://blog.csdn.net/zhangdi2017/article/details/65629589)
+* [Unityで使うマルチプラットフォーム対応のPluginをRustで作る](https://zenn.dev/izm/articles/f900ba5671d722)
+* [Unityで使うマルチプラットフォーム対応PluginをRustで作るMacOSとiOS編](https://zenn.dev/izm/articles/5ea081e916156b)
 
 # WebExtract / Binary2Text
 * [UnityDataTool](https://github.com/Unity-Technologies/UnityDataTools)
@@ -153,6 +164,10 @@
 * [【Unity】YetAnotherHttpHandlerを用いてHTTP/2を扱えるHttpClientを作成する](https://www.hanachiru-blog.com/entry/2024/10/03/120000)
 * [HttpClient と YetAnotherHttpHandler で AssetBundle のダウンロードを HTTP/2 化してみる](https://zenn.dev/happy_elements/articles/eb64dd0a472a38)
 * [Unity(YetAnotherHttpHandler)とMagicOnionで自己署名証明書を使ったHTTPS&HTTP/2通信](https://zenn.dev/toutou/articles/2611fe24bd1939)
+
+# gRPC
+* [UnityとC#で簡単にgRPCする in 2023](https://zenn.dev/turing_motors/articles/7f5cc78c5d5b55)
+* [YetAnotherHttpHandlerを利用してUnityでgRPC通信を行う](https://qiita.com/mattak/items/0c5e6065459f251b87c5)
 
 # MagicOnion
 * [MagicOnion + NATS + LogicLooperでC#大統一！やってみた](https://qiita.com/Euglenach/items/bbafa918f114f51e4104)
@@ -201,6 +216,12 @@
 * [2D Destructable Terrain in Unity using QuadTrees](https://medium.com/@hesmeron/2d-destructible-terrain-in-unity-using-quadtrees-09e99a161b96)
 * [Local UVs for Sprites in Sprite Sheet/Atlas](https://www.cyanilux.com/tutorials/sprite-local-uv/)
 * [Sprite Outline Sample](https://github.com/keijiro/SpriteOutlineSample)
+* [【Unity】URPでPBRライティングをする基本的なシェーダの書き方まとめ](https://light11.hatenadiary.com/entry/2022/04/25/190849)
+* [UnityにおけるSDFを使った円の描画とアンチエイリアス](https://qiita.com/sune2/items/834b17f68f495c570c9f)
+* [Unityでステンシルシャドウボリューム](https://daiki-eguchi.hatenablog.com/entry/2023/10/31/191145)
+* [【Unity2022】スプラインをCompute Shaderから扱う方法](https://nekojara.city/unity-splines-compute-shader)
+* [Unity でボリュームレンダリングをしてみる - vol.6 ボリュームの内部](https://tips.hecomi.com/entry/2023/08/27/185303)
+* [[Unity]透明な板ポリゴンに影を落として2D背景に3Dキャラを馴染ませる](https://qiita.com/flankids/items/52eae45305464926f91e)
 ## Bgolus 教室
 * [Switching between regular alpha and alpha fade in shader pragma](https://discussions.unity.com/t/switching-between-regular-alpha-and-alpha-fade-in-shader-pragma/760622/2)
 * [Some more advanced shader questions](https://discussions.unity.com/t/some-more-advanced-shader-questions/866506/2)
@@ -246,6 +267,8 @@
 * [How on-demand rendering can improve mobile performance](https://unity.com/blog/technology/how-on-demand-rendering-can-improve-mobile-performance)
 * [Tackling profiling for mobile games with Unity and Arm](https://unity.com/blog/games/tackling-profiling-for-mobile-games-with-unity-and-arm)
 * [Optimizing performance of Unity games](https://www.m2h.nl/optimizing-performance-of-unity-games/)
+* [Why Cities: Skylines 2 performs poorly](https://blog.paavo.me/cities-skylines-2-performance/)
+* [BatchRendererGroup sample: Achieve high frame rate even on budget devices](https://unity.com/blog/engine-platform/batchrenderergroup-sample-high-frame-rate-on-budget-devices)
 ## 記憶體
 * [Zero allocation code in C# and Unity](https://www.sebaslab.com/zero-allocation-code-in-unity/)
 * [Reducing Memory Usage in Unity, C# and .NET/Mono](https://andrewfray.wordpress.com/2013/02/04/reducing-memory-usage-in-unity-c-and-netmono/)
@@ -264,6 +287,7 @@
 * [How to optimize game performance with Camera usage: Part 1](https://unity.com/blog/games/optimize-game-performance-with-camera-usage)
 * [【Unity】RenderMeshIndirectを使用して多量描画の負荷を抑えてみた](https://logicalbeat.jp/blog/15467/)
 * [UnityでRenderTextureのコピーを爆速にしたい件](https://qiita.com/ogix/items/f0d799da2ca16805acf8)
+* [【Unity】モバイルアプリ上で GPU 負荷を計測する](https://qiita.com/mao_/items/3b531d17cacb86036b7f)
 ### Batching
 * [Unity Draw Call Batching: The Ultimate Guide [2021]](https://thegamedev.guru/unity-performance/draw-call-optimization/)
 * [Dynamic Batching Vertex Limit](https://discussions.unity.com/t/dynamic-batching-vertex-limit/56927)
@@ -302,6 +326,8 @@
 
 # 測試
 * [Tile 16 Effective unit testing in Unity](http://codensuch.com/tile-16)
+* [Unit Testing Made Easy: Unity ECS Best Practices](https://gamedev.center/unit-testing-made-easy-unity-ecs-best-practices/)
+* [How I use Test Driven Development to make games](https://arielcoppes.dev/2023/10/29/tdd-to-make-games.html)
 
 # Crash Handling
 ## Symbolicate
@@ -331,6 +357,7 @@
   * [MeshMerger](https://web.archive.org/web/20120906034205/http://wiki.unity3d.com/index.php/MeshMerger)
 * [Simple Geometry Painter for Unity](https://gist.github.com/phosphoer/8cccb00e20d9892af1438a795779bee0)
 * [[Shader sharing] the most simple shadow shader (Planar projection shadowing)](https://discussions.unity.com/t/shader-sharing-the-most-simple-shadow-shader-planar-projection-shadowing/577060)
+* [Quit a Unity Android application](https://docs.unity3d.com/6000.0/Documentation/Manual/android-quit.html)
 
 # Plugin
 * [UnityDenoiserPlugin](https://github.com/guoxx/UnityDenoiserPlugin)
@@ -342,6 +369,7 @@
 ## WebView
 * [UniWebView](https://docs.uniwebview.com/)
 * [gree/unity-webview](https://github.com/gree/unity-webview)
+  * [【Unity】gree/unity-webviewを用いてUnityでWebViewを実装する](https://www.hanachiru-blog.com/entry/2023/12/15/120000)
 
 # 案例
 * [腾讯是如何利用Unity引擎技术实现首个3A级手游画面的？](https://xueqiu.com/1058212218/126673368)
@@ -352,6 +380,7 @@
 * [『ドラゴンクエストモンスターズ３』で実践された、多種・大量の3Dキャラクターを制作するための工夫。鍵は「仕様の共通化」と「自動化」にあり](https://unity3d.jp/game/dragonquest-monsters-3/)
 * [『呪術廻戦 ファントムパレード』は、いかに“神を細部に宿した”のか？Unityで「史上最高峰の2Dグラフィック」に挑戦した開発環境](https://unity3d.jp/game/jujutsuphanpara/)
 * [「IDOLY PRIDE」の着替えのカメラ実装の紹介](https://technote.qualiarts.jp/article/71/)
+* [Luaと自作ビューアで作り込んだ『ヘブンバーンズレッド』の裏側──Unityの拡張性を活かすWright Flyer Studiosの開発メソッド](https://web.archive.org/web/20220418072331/https://forpro.unity3d.jp/case_study/wright-flyer-studios/)
 
 # 雜項
 * [Unite 2014 - The Hack Spectrum: Tips, Tricks and Hacks for Unity](https://youtu.be/SyR4OYZpVqQ)
@@ -362,3 +391,4 @@
 * [The Unity Shader Bible](https://jettelly.com/store/the-unity-shaders-bible)
 * [50 Tips and Best Practices for Unity (2016 Edition)](https://www.gamedeveloper.com/design/50-tips-and-best-practices-for-unity-2016-edition-)
 * [Mapbox](https://www.mapbox.com/unity)
+* [【Maya/MEL】法線をUVセットに格納し、Unityシェーダーでライティングに使う](https://developer.aiming-inc.com/unity/maya-normal-uv-unity-shader/)
