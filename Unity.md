@@ -234,6 +234,7 @@
 * [Using Play Asset Delivery in Unity games](https://developer.android.com/codelabs/unity-gamepad)
 * [Troubleshooting Unity build for Android platform](https://medium.com/@samzgamz/troubleshooting-unity-build-for-android-platform-17b16049f491)
 * [Investigating Unity iOS executable bloat](https://www.gamedeveloper.com/programming/investigating-unity-ios-executable-bloat)
+* [Unity Android下Streaming Assets特殊姿势](https://zhuanlan.zhihu.com/p/27990112)
 
 # 測試
 * [Tile 16 Effective unit testing in Unity](http://codensuch.com/tile-16)
@@ -265,6 +266,7 @@
   * [MirrorReflection3](https://web.archive.org/web/20210506152640/http://wiki.unity3d.com/index.php/MirrorReflection3)
   * [MeshMerger](https://web.archive.org/web/20120906034205/http://wiki.unity3d.com/index.php/MeshMerger)
 * [Simple Geometry Painter for Unity](https://gist.github.com/phosphoer/8cccb00e20d9892af1438a795779bee0)
+* [[Shader sharing] the most simple shadow shader (Planar projection shadowing)](https://discussions.unity.com/t/shader-sharing-the-most-simple-shadow-shader-planar-projection-shadowing/577060)
 
 # Plugin
 * [UnityDenoiserPlugin](https://github.com/guoxx/UnityDenoiserPlugin)
@@ -282,6 +284,7 @@
 * [Spotlight Team best practices: Optimizing the hierarchy](https://unity.com/blog/engine-platform/best-practices-from-the-spotlight-team-optimizing-the-hierarchy)
 * [精彩回顾|第十二期西山居技术沙龙，LOD技术在Unity手游项目中的应用](https://mp.weixin.qq.com/s?srcid=1031Ny7ipYhknBMGsIqCG7bC&scene=1&mid=2247484545&sn=a1d2cd7c20e55792751614a026ac952f&idx=1&rd2werd=1&__biz=MzI1NTU5NDUzMA%3D%3D&chksm=ea32ddccdd4554dade7390f2289ed3bd03191ea6ff03ca849a96627206d8e8b49cb3cb1130f2&mpshare=1#wechat_redirect)
 * [【求知探新】《为谁而炼金》UI界面加载性能分析](https://blog.uwa4d.com/archives/2006.html)
+* [【求知探新】独立游戏《Abi》场景耗时分析](https://blog.uwa4d.com/archives/Analysis_Abi.html)
 
 # 雜項
 * [Unite 2014 - The Hack Spectrum: Tips, Tricks and Hacks for Unity](https://youtu.be/SyR4OYZpVqQ)
