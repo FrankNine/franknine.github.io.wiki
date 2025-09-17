@@ -221,6 +221,7 @@
 
 # Radiance Cascades
 * [Fundamentals of Radiance Cascades](https://m4xc.dev/articles/fundamental-rc/)
+* [Guest: Radiance Cascades](https://mini.gmshaders.com/p/radiance-cascades)
 * [Exploring a New Approach to Realistic Lighting: Radiance Cascades](https://youtu.be/3so7xdZHKxw)
 * [Demo 2D implementation of radiance cascade global illumination in Unity](https://twitter.com/unitycoder_com/status/1812069942017028576)
 * [2d Full Global Illumination #2 (working principle and perf tests)](https://youtu.be/o2kgW2TBpUo)
