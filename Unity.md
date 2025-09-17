@@ -1,22 +1,37 @@
 # 電子報
 * [Yucchiy's Note](https://blog.yucchiy.com/)
   * Unity 技術週報，週一出刊
-  * [ゆっち〜 (Yuichiro MUKAI)](https://twitter.com/yucchiy_)
+  * 作者：[ゆっち〜 (Yuichiro MUKAI)](https://twitter.com/yucchiy_)
 
 
 # Blog
 * [aras-p](https://aras-p.info/tags/unity/)
+  * 前 Unity 主程式，目前是 Blender contributor，依舊有很多 Unity 深層資料
 * [Catlike Coding](https://catlikecoding.com/unity/tutorials/)
+  * 詳盡的 Unity 教學，尤其是持續有更新的 Rendering Pipeline 底層教學
   * 中文翻譯：[[教程汇总+持续更新]Unity从入门到入坟——收藏这一篇就够了](https://zhuanlan.zhihu.com/p/151238164)
 * [Ben Golus](https://bgolus.medium.com/)
+  * Unity 論壇上的圖學之神
 * [Sebastian Lague](https://www.youtube.com/@SebastianLague)
-* [Sebastian Schöner](https://blog.s-schoener.com/)
+  * Coding Adventure 系列紀錄很多在 Unity 內實做高階繪圖的頻道
+* [Sebastian Schöner](https://blog.s-schoener.com/blog/)
+  * 前 Unity 工程師，有很多 IL2CPP 底層跟 C++ 的資料
 * [Seba's Lab](https://www.sebaslab.com/)
-* [Cyanilux](https://www.cyanilux.com/)
+  * Sebastiano Mandalà，開始 Unity Dependency Injection 的人，Zenject 是他的 IoC Container 的 Fork  
+    現在轉投入自己的 Svelto.ECS 框架
+* [Cyanilux](https://www.cyanilux.com/contents/)
+  * 特效方面的部落客
 * [Alan Zucconi](https://www.alanzucconi.com/category/unity/)
+  * 多產的 Unity 教學作家
 * [UWA4D](https://blog.uwa4d.com/)
+  * UWA 最佳化服務公司的官網，有很多資料
 * [錢康來](https://web.archive.org/web/20250406071504/http://qiankanglai.me/)
 * [逝水追风](https://blog.csdn.net/ZhangDi2017)
+  * 兩位涉獵廣泛的中國工程師
+* [Game Torrahod](https://gametorrahod.com/tag/unity/)
+  * 泰國的開發者，偏向音樂遊戲，會作曲，[Native Audio](https://exceed7.com/native-audio/) 的作者
+* [Jason Booth](https://www.youtube.com/@slipster216)
+  * [MicroSplat](https://assetstore.unity.com/packages/tools/terrain/microsplat-ultimate-bundle-180948)、[MicroVerse](https://assetstore.unity.com/packages/tools/terrain/microverse-core-collection-232976) 與 [Better Shader](https://assetstore.unity.com/packages/tools/visual-scripting/better-shaders-2021-standard-urp-hdrp-205770) 作者，Terrain 跟 Shader 專家
 ## Unity 員工離職感言
 * [Random thoughts about Unity](https://aras-p.info/blog/2024/08/11/Random-thoughts-about-Unity/)
 * [My Work at Unity](https://runevision.com/tech/unitywork/)
@@ -24,19 +39,30 @@
 
 # 入門教學
 * [Brackeys](https://www.youtube.com/brackeys)
+  * YouTube 最大教學頻道
 * [Learn with Pathways](https://learn.unity.com/learn/pathways)
+  * 官方網路課程
 
 # 架構
 ## Dependency Injection
 * [Inversion of Control with Unity](https://www.sebaslab.com/ioc-container-unity-part-1/)
-* [Dependency injection](https://web.archive.org/web/20210506125228/http://wiki.unity3d.com/index.php/Dependency_injection)
-* [Dependency injection for Unity - Part 1: About dependency injection](https://web.archive.org/web/20171026211804/http://www.what-could-possibly-go-wrong.com/dependency-injection-for-unity-part-1/)
+  * Sebastiano Mandalà 最初的 Dependency Injection 論文，與最早的 Unity IoC Container 實做
 * [VContainer](https://vcontainer.hadashikick.jp/)
+  * 由日本人開發的 IoC Container，目前慣用替代大又前景不明的 Zenject 系列
 * [Unite 2016 - Unity Architecture in Pokémon Go](https://youtu.be/8hru629dkRY)
+  * Pokémon Go 使用 Zenject 做 DI 的演講，算是有歷史意義
 * [【Unity】シンプルなDIコンテナを自作してみた](https://qiita.com/ogix/items/0e6e98a058a608cf712c)
-## ScriptableObject
+  * 自製 Container 教學
+## DI 不使用 Container 注入 ScriptableObject 流派
+* 不使用 Container Resolve 依賴，而是手動用 ScriptableObject 連接依賴
+  * Unity 保證 Loading 時依賴會存在
+  * 可以露出傳遞的值或是事件給設計師觸發或是修改
+* [獨立遊戲開發者分享會191201 Part1 - 健全碼農工作坊「拆解耦合」](https://youtu.be/nTpYyQOeuXk)
+  * [為何拆解耦合（decoupling）](https://github.com/lumpn/gamedev-workshop/blob/master/Decoupling/README-zh-TW.md)
 * [Create modular game architecture in Unity with ScriptableObjects](https://unity.com/resources/create-modular-game-architecture-with-scriptable-objects-ebook)
+  * 官方 ebook
 * [Overthrowing the MonoBehaviour Tyranny in a Glorious ScriptableObject Revolution](https://youtu.be/6vmRwLYWNRo)
+  * 早期代表性的演講
 ## ECS
 * [Introduction to the Data-Oriented Technology Stack for advanced Unity developers](https://unity.com/resources/introduction-to-dots-ebook)
 * [Entity system architecture with Unity](https://youtu.be/1wvMXur19M4)
