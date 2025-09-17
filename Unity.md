@@ -38,6 +38,7 @@
 ## ECS
 * [Entity system architecture with Unity](https://youtu.be/1wvMXur19M4)
 * [Unity 6 + ECS 1.3 で Boids シミュレーションを書き直してみた](https://tips.hecomi.com/entry/2025/01/30/235143)
+* [UnityECS NavMeshで経路探索](https://qiita.com/C-Sharp_is_GOD/items/6d423e939688efca77b3)
 
 # C#
 * [Custom == operator, should we keep it?](https://unity.com/blog/engine-platform/custom-operator-should-we-keep-it)
@@ -59,6 +60,7 @@
 
 # Incremental Source Generator
 * [【Unity】【Rider】Unity向けのIncremental Source GeneratorをイチからつくってUnityで動かすまでの手順まとめ](https://light11.hatenadiary.com/entry/2025/06/16/195338)
+* [MasterMemory v3 - Source Generator化したC#用の高速な読み込み専用インメモリデータベース](https://neue.cc/2024/12/20_mastermemory_v3.html)
 
 # 熱更新
 * [腾讯开源手游热更新方案，Unity3D 下的 Lua 编程](https://www.infoq.cn/news/2017/01/C-NET-Lua-Unity3D/)
@@ -84,6 +86,17 @@
 
 # Input System
 * [【Unity】Input Systemでキー割り当ての重複を調べる](https://nekojara.city/unity-input-system-binding-overlap)
+
+# Character Controller
+## 2D
+* [Platformer Game Kit](https://kybernetik.com.au/platformer)
+* [Platformer Toolkit](https://gmtk.itch.io/platformer-toolkit)
+* [How to Create a 2D Character Controller in Unity](https://hackernoon.com/how-to-create-a-2d-character-controller-in-unity-part-1)
+## 3D
+* [Kinematic Character Controller](https://assetstore.unity.com/packages/tools/physics/kinematic-character-controller-99131)
+  * [Character Controller package](https://docs.unity3d.com/Packages/com.unity.charactercontroller@1.0/manual/index.html)
+    * ECS 版本
+
 
 # Localization
 * [如何精简Unity中使用的字体文件](https://blog.uwa4d.com/archives/Sparkle_Font.html)
@@ -132,6 +145,12 @@
 # HTTP/2
 * [Unity(YetAnotherHttpHandler)とMagicOnionで自己署名証明書を使ったHTTPS&HTTP/2通信](https://zenn.dev/toutou/articles/2611fe24bd1939)
 
+# MagicOnion
+* [MagicOnion + NATS + LogicLooperでC#大統一！やってみた](https://qiita.com/Euglenach/items/bbafa918f114f51e4104)
+
+# Firebase
+* [サーバーサイドなんもわからんアナタに向けたハンズオン　Unity × gRPC × Go × Firebase × Docker 〜第一章、環境構築〜](https://qiita.com/4_mio_11/items/08e972ae361c55b317f0)
+
 # Rendering
 * [Rendering and Shading](https://learn.unity.com/tutorial/rendering-and-shading)
 * [Native code (C++) rendering plugin example for Unity](https://github.com/Unity-Technologies/NativeRenderingPlugin)
@@ -160,12 +179,20 @@
 * [Unity5 PBR如何实现天气系统的雪景效果](https://news.16p.com/862772.html)
 * [Mask的艺术 – 近似PBR的Dota2角色渲染](https://zhuanlan.zhihu.com/p/27254617)
 * [Unity Shader-深度相关知识总结与效果实现（LinearDepth，Reverse Z，世界坐标重建，软粒子，高度雾，运动模糊，扫描线效果）](https://blog.csdn.net/puppet_master/article/details/77489948)
-## Bgolus
+* [如何在Unity中造一个PBR Shader轮子](https://zhuanlan.zhihu.com/p/68025039)
+* [2D Sprite Outlines in Unity](https://nielson.dev/2016/04/2d-sprite-outlines-in-unity)
+* [Unity Toy Path Tracer](https://theinstructionlimit.com/unity-toy-path-tracer)
+* [超基本編】URPを拡張する方法（RenderGraph版）](https://shibuya24.info/entry/unity-urp-add-pass-rendergraph)
+* [【Unity】MaterialのRenderQueueが2000に戻る罠](https://zenn.dev/r_ngtm/articles/unity-material-renderqueue-2000)
+## Bgolus 教室
 * [Switching between regular alpha and alpha fade in shader pragma](https://discussions.unity.com/t/switching-between-regular-alpha-and-alpha-fade-in-shader-pragma/760622/2)
 * [Some more advanced shader questions](https://discussions.unity.com/t/some-more-advanced-shader-questions/866506/2)
 * [Questions on how to get and work with the depth/z-position of a fragment](https://discussions.unity.com/t/questions-on-how-to-get-and-work-with-the-depth-z-position-of-a-fragment/665811/2)
+* [Light distance in shader](https://discussions.unity.com/t/light-distance-in-shader/685998/2)
+* [Is Linear lighting more CPU intensive than Gamma lighting on mobile?](https://discussions.unity.com/t/is-linear-lighting-more-cpu-intensive-than-gamma-lighting-on-mobile/737131/2)
 ## CJCat
 * [High-accuracy dual contouring on the GPU](https://www.reddit.com/r/Unity3D/comments/ieenax/comment/g2fky0f/)
+* [Physics Constraints](https://github.com/TheAllenChou/unity-physics-constraints)
 ## Debug
 * [Debug shaders with Visual Studio](https://docs.unity3d.com/Manual/SL-DebuggingD3D11ShadersWithVS.html)
   * `#pragma enable_d3d11_debug_symbols`
@@ -199,7 +226,9 @@
 * [Arm Guide for Unity Developer](https://web.archive.org/web/20200629010158/https://developer.arm.com/solutions/graphics-and-gaming/gaming-engine/unity/arm-guide-for-unity-developers)
 * [Is Vector3.one slow in Unity?](https://va.lent.in/is-vector3-one-slow/)
 * [Unite Europe 2017 - The AAA graphics of Spellsouls: achieving 60FPS on mobile](https://youtu.be/vJZcbscZ4-o)
+* [How on-demand rendering can improve mobile performance](https://unity.com/blog/technology/how-on-demand-rendering-can-improve-mobile-performance)
 ## 記憶體
+* [Zero allocation code in C# and Unity](https://www.sebaslab.com/zero-allocation-code-in-unity/)
 * [Reducing Memory Usage in Unity, C# and .NET/Mono](https://andrewfray.wordpress.com/2013/02/04/reducing-memory-usage-in-unity-c-and-netmono/)
 * [C# Memory Management for Unity Developers (part 1 of 3)](https://www.gamedeveloper.com/programming/c-memory-management-for-unity-developers-part-1-of-3-)
 * [Unity Internals: Memory and Performance](https://www.slideshare.net/slideshow/unity-internals-memory-and-performance/35909332#6)
@@ -207,6 +236,7 @@
 * [Unity 游戏的String interning优化](https://blog.uwa4d.com/archives/USparkle_String-interning.html)
 * [String.InternによるUnityでの省メモリ化ハック](https://grani-engineer.hatenablog.com/entry/2017/10/12/220409)
 * [Unity MemoryProfiler 的工作机制及可能的改进](https://web.archive.org/web/20170726233105/http://gulu-dev.com/post/perf_assist/2017-01-25-unity-memoryprofiler)
+* [【C#】文字列の最適化手法について](https://annulusgames.com/blog/cs-string-optimization/)
 * [【求知探新】Unity中ShaderLab内存优化](https://blog.uwa4d.com/archives/2017.html)
 ## CPU
 * [【Unity】CPUプロファイラでパフォーマンスを改善する 前編](https://tsubakit1.hateblo.jp/entry/2016/05/09/073000)
@@ -223,10 +253,15 @@
 * [アセットバンドルビルドが長い問題](https://qiita.com/Nakamuro-unl/items/90ce378a2b4d1d3fed59#%E3%82%A2%E3%82%BB%E3%83%83%E3%83%88%E3%83%90%E3%83%B3%E3%83%89%E3%83%AB%E3%83%93%E3%83%AB%E3%83%89%E3%81%8C%E9%95%B7%E3%81%84%E5%95%8F%E9%A1%8C)
 
 # CI
+* [Unity Scriptable Build Pipeline](https://docs.unity3d.com/Packages/com.unity.scriptablebuildpipeline@2.4/manual/index.html)
 * [FAILED TO establish the default connection to the WindowServer](https://stackoverflow.com/questions/13966595/build-unity-project-with-jenkins-failed)
 * [Gitlab Runner as Windows service freezed when building Unity project](https://dxball.github.io/2020/05/gitlab-runner-service-unity-build-failed/)
 * [Automating Unity Builds with GitHub Actions](https://dev.to/virtualmaker/automating-unity-builds-with-github-actions-1inf)
 * [Github ActionsでUnity製アプリをSteamにアップロードする](https://zenn.dev/nonchalant0303/articles/a1ff60963f59e7)
+* [Unity 2018-2019を見据えたDeNAのUnity開発のこれから [DeNA TechCon 2019]](https://www.slideshare.net/slideshow/unity-20182019denaunity-dena-techcon-2019/132192861)
+
+# Lint
+* [Making our Unity Analyzers Open-Source](https://devblogs.microsoft.com/visualstudio/making-our-unity-analyzers-open-source/)
 
 # Mobile
 * [Unity3D移动平台动态读取外部文件全解析](https://www.cnblogs.com/murongxiaopifu/p/4199541.html)
