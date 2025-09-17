@@ -64,29 +64,43 @@
 * [Overthrowing the MonoBehaviour Tyranny in a Glorious ScriptableObject Revolution](https://youtu.be/6vmRwLYWNRo)
   * 早期代表性的演講
 ## ECS
+* 實在沒在用也被改版搞到昏頭沒有多少涉獵的資料
 * [Introduction to the Data-Oriented Technology Stack for advanced Unity developers](https://unity.com/resources/introduction-to-dots-ebook)
-* [Entity system architecture with Unity](https://youtu.be/1wvMXur19M4)
+  * 新的官方 ebook
 * [Unity 6 + ECS 1.3 で Boids シミュレーションを書き直してみた](https://tips.hecomi.com/entry/2025/01/30/235143)
-* [UnityECS NavMeshで経路探索](https://qiita.com/C-Sharp_is_GOD/items/6d423e939688efca77b3)
+  * 蠻新的教學，我有 Follow 過還蠻不錯的
 * [ECSを使ってTextMesh Proの文字を大量に描画する](https://edom18.hateblo.jp/entry/2024/04/13/105655)
 
 # C#
 * [Custom == operator, should we keep it?](https://unity.com/blog/engine-platform/custom-operator-should-we-keep-it)
+  * UnityEngine.Object == 有 Overload 會多檢查物件生命週期，造成比較時比預期中貴
+  * ?? operator 無法 overload，會退回一般 C# null 檢查，是一個坑
 * [Conditional compilation in Unity](https://docs.unity3d.com/Manual/platform-dependent-compilation.html)
+  * [Unity scripting symbol reference](https://docs.unity3d.com/Manual/scripting-symbol-reference.html)
+  * 條件編譯 Code 的資料，C# 原有 Conditional attribute 可使用
 * [Understanding C# Struct All Things](https://learning.unity3d.jp/3305/)
   * [【Unite Tokyo 2019】Understanding C# Struct All Things](https://www.slideshare.net/slideshow/unite-tokyo-2019understanding-c-struct-all-things/176223456)
 
 # [UniTask](https://github.com/Cysharp/UniTask)
+* 現在 Async 操作的預設工具
+* UniRx 跟 R3 比起來太過複雜（Steam 是 Hot? Cold? 搞不清楚），所以就沒用也沒有蒐集資料了
 * [Unity - CancellationTokenの生成・使い方完全ガイド](https://yotiky.hatenablog.com/entry/unity_cancellationtoke-guide#-CancellationToken-%E3%81%AE%E7%94%9F%E6%88%90%E5%8F%96%E5%BE%97%E6%89%8B%E6%AE%B5%E5%AE%8C%E5%85%A8%E3%83%AA%E3%82%B9%E3%83%88)
+  * Async 出去 CancellationToken 很重要的 
 * [Async FSM using UniTask](https://www.jussituomi.com/posts/async-fsm-unitask/)
 
 # IL2CPP
 * [An introduction to IL2CPP internals](https://unity.com/blog/engine-platform/an-introduction-to-ilcpp-internals)
 * [IL2CPP internals: Method calls](https://unity.com/blog/engine-platform/il2cpp-internals-method-calls)
+  * 官方掀蓋頭介紹，平常人不用看
+  * 不正常人想像我會去讀 IL2CPP 產出的 C++ Code 的人，這是不錯入門
 * [Instantly Boost Unity Game Performance With IL2CPP_USE_SPARSEHASH](https://gamedev.center/instantly-boost-unity-game-performance-with-il2cpp_use_sparsehash/)
+  * `IL2CPP_USE_SPARSEHASH` 改變 IL2CPP 行為狀態
 * [MethodImplOptions（インライン展開など）によるIL2CPPのふるまい](https://qiita.com/up-hash/items/c7d776bb028eb357a318)
-* [Unity 2018.1](https://garry.net/posts/2018/01/19/unity-2018-1/)
-* [ILの暗黒の魔術](https://qiita.com/pCYSl5EDgo/items/4a5cc446553f4d99a7f3)
+
+# IL
+* 不會讀 IL 收藏好玩的
+* [ILの暗黒の魔術　第２章「Unity反撃！●された静的委譲！」](https://qiita.com/pCYSl5EDgo/items/4a5cc446553f4d99a7f3)
+* [ILの暗黒の魔術　第３章「動的生成！そしてBurst挽歌へ」](https://qiita.com/pCYSl5EDgo/items/9af7f5f1efaf8cd4ccdc)
 
 # Burst
 * [Unity Burst - Interacting with managed code](https://blog.s-schoener.com/2024-10-28-burst-managed-code/)
