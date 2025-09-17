@@ -54,6 +54,9 @@
 # Burst
 * [Unity Burst - Interacting with managed code](https://blog.s-schoener.com/2024-10-28-burst-managed-code/)
 
+# Multi-Thread
+* [Simple Multithreading for Unity](https://richardmeredith.net/2017/07/simple-multithreading-for-unity/)
+
 # Incremental Source Generator
 * [【Unity】【Rider】Unity向けのIncremental Source GeneratorをイチからつくってUnityで動かすまでの手順まとめ](https://light11.hatenadiary.com/entry/2025/06/16/195338)
 
@@ -88,6 +91,7 @@
 # Serialization
 * [Serialization in Unity](https://web.archive.org/web/20140626031850/http://blogs.unity3d.com/2014/06/24/serialization-in-unity/)
 * [Unity Serialization and persistency](https://web.archive.org/web/20231022141756/http://domdomhaas.github.io/Unity%20Serialization/)
+* [Unity插件开发基础—浅谈序列化系统](https://blog.uwa4d.com/archives/2025.html)
 
 # AssetBundle
 * [Assets, Resources and AssetBundles](https://learn.unity.com/tutorial/assets-resources-and-assetbundles)
@@ -102,7 +106,7 @@
 # Addressable
 * [Unity Addressable 獨立資源包](https://arclee0117.wordpress.com/2020/09/10/unity-addressable-%E7%8D%A8%E7%AB%8B%E8%B3%87%E6%BA%90%E5%8C%85)
 
-# Plugin
+# Plugin 開發
 * [Android Studio を利用して C++ のスタティックライブラリ（.a）をUnity（C#）向けに作成する](https://zenn.dev/meson_tech_blog/articles/make-library-for-unity-for-android)
 * [Swift だけで Unity の iOS の Native Plugin を作る](https://qiita.com/fuziki/items/955c2b35514bcfc37969)
 * [【Unity】iOSネイティブプラグイン開発を完全に理解する - サンプルコードをSwiftだけで完結出来るように置き換える](https://qiita.com/mao_/items/07466e169d08cbeff221)
@@ -195,6 +199,7 @@
 * [Unity Internals: Memory and Performance](https://www.slideshare.net/slideshow/unity-internals-memory-and-performance/35909332#6)
 * [C# memory and performance tips for Unity](https://www.gamedeveloper.com/programming/c-memory-and-performance-tips-for-unity)
 * [Unity 游戏的String interning优化](https://blog.uwa4d.com/archives/USparkle_String-interning.html)
+* [String.InternによるUnityでの省メモリ化ハック](https://grani-engineer.hatenablog.com/entry/2017/10/12/220409)
 ## CPU
 * [【Unity】CPUプロファイラでパフォーマンスを改善する 前編](https://tsubakit1.hateblo.jp/entry/2016/05/09/073000)
 ## GPU
@@ -252,6 +257,7 @@
 
 # Plugin
 * [UnityDenoiserPlugin](https://github.com/guoxx/UnityDenoiserPlugin)
+* [ParticleEffectForUGUI](https://github.com/mob-sakai/ParticleEffectForUGUI)
 ## Lightmap
 * [Bakery](https://assetstore.unity.com/packages/tools/level-design/bakery-gpu-lightmapper-122218)
   * [Bakery Real-Time Preview](https://assetstore.unity.com/packages/tools/level-design/bakery-real-time-preview-164462)
