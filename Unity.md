@@ -28,7 +28,7 @@
 * [錢康來](https://web.archive.org/web/20250406071504/http://qiankanglai.me/)
 * [逝水追风](https://blog.csdn.net/ZhangDi2017)
   * 兩位涉獵廣泛的中國工程師
-* [Game Torrahod](https://gametorrahod.com/tag/unity/)
+* [Game Torrahod](https://gametorrahod.com/tag/unity/) / [5argon](https://medium.com/@5argon)
   * 泰國的開發者，偏向音樂遊戲，會作曲，[Native Audio](https://exceed7.com/native-audio/) 的作者
 * [Jason Booth](https://www.youtube.com/@slipster216)
   * [MicroSplat](https://assetstore.unity.com/packages/tools/terrain/microsplat-ultimate-bundle-180948)、[MicroVerse](https://assetstore.unity.com/packages/tools/terrain/microverse-core-collection-232976) 與 [Better Shader](https://assetstore.unity.com/packages/tools/visual-scripting/better-shaders-2021-standard-urp-hdrp-205770) 作者，Terrain 跟 Shader 專家
