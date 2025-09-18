@@ -679,27 +679,32 @@
 ## Android
 * [Using Play Asset Delivery in Unity games](https://developer.android.com/codelabs/unity-gamepad)
 * [Troubleshooting Unity build for Android platform](https://medium.com/@samzgamz/troubleshooting-unity-build-for-android-platform-17b16049f491)
-
 * [Unity Android下Streaming Assets特殊姿势](https://zhuanlan.zhihu.com/p/27990112)
 * [UnityでAndroidのCameraX APIを利用して動画撮影する](https://zenn.dev/meson_tech_blog/articles/android-camerax-library-for-unity)
 * [【Unity】アプリから他のアプリを起動する【Android】](https://zenn.dev/sunmax/articles/fae0a16f8a8703)
 
+
 # 測試
+* [Game Automated Testing Resource Hub](https://trello.com/b/nGE5yqZk/game-automated-testing-resource-hub)
 * [Tile 16 Effective unit testing in Unity](http://codensuch.com/tile-16)
 * [Unit Testing Made Easy: Unity ECS Best Practices](https://gamedev.center/unit-testing-made-easy-unity-ecs-best-practices/)
 * [How I use Test Driven Development to make games](https://arielcoppes.dev/2023/10/29/tdd-to-make-games.html)
 * [Unity Immediate and the Art of Automating Playthroughs](https://thegamedev.guru/unity-workflows/immediate-automated-playthroughs/)
 * [Unity Test Runnerを活用して内部品質を向上しよう](https://learning.unity3d.jp/3300/)
 
+
 # Crash Handling
 ## Symbolicate
 * [iOS Crash Reports from Unity3D Games](https://web.archive.org/web/20190329101313/http://www.markj.net/ios-crash-reports-unity3d-symbolicate/)
 
+
 # Bug 回報
-* (使用 Discord Webhook 來實現遊戲內 Bug 回報系統)[https://qwe321qwe321qwe321.github.io/posts/13673/]
+* [使用 Discord Webhook 來實現遊戲內 Bug 回報系統](https://qwe321qwe321qwe321.github.io/posts/13673/)
+
 
 # Telemetry
 * [Unityのための高速かつクラウドネイティブな構造化ロギング及びテレメトリ収集基盤](https://speakerdeck.com/dena_tech/unityfalsetamefalsegao-su-katukuraudoneiteibunagou-zao-hua-roginguji-biteremetorishou-ji-ji-pan-dena-techcon-2022)
+
 
 # API
 * [StaticBatchingUtility](https://docs.unity3d.com/ScriptReference/StaticBatchingUtility.html)
