@@ -47,6 +47,10 @@
 
 
 # 架構
+# Architecture
+* [Alexey Merzlikin - Architecture Behind Our Most Popular Unity Games](https://www.youtube.com/watch?v=-TlQAm8IZp4)
+  * 類似 Rayark 的 Generator Pattern
+  * 作者：[gamedev.center](https://gamedev.center/)
 ## Dependency Injection
 * [Inversion of Control with Unity](https://www.sebaslab.com/ioc-container-unity-part-1/)
   * Sebastiano Mandalà 最初的 Dependency Injection 論文，與最早的 Unity IoC Container 實做
@@ -641,6 +645,15 @@
 
 
 # CI
+* DeNA
+  * [大規模ゲーム開発における build 高速化と安定化](https://www.slideshare.net/dena_tech/build-87960933)
+    * git 歷史推導 AssetBundle Rebuild 範圍
+  * [Unity 2018-2019を見据えたDeNAのUnity開発のこれから](https://www.slideshare.net/dena_tech/unity-20182019denaunity-dena-techcon-2019)
+    * https://youtu.be/gCFmNZiOv9A
+  * [Deep-Dive into Scriptable Build Pipeline](https://youtu.be/iCrgOOFobng)
+  * [PCにあるアセットを 実機からホットリロードする](https://speakerdeck.com/dena_tech/pcniaruasetutowo-shi-ji-karahotutorirodosuru)
+    * Aladin / Abdool
+  * [モバイルゲームを支えるリソース管理基盤のつくりかた](https://speakerdeck.com/dena_tech/techcon2021-10)
 * [Exporting a project to Gradle and building/deploying on Android Studio](https://support.unity.com/hc/en-us/articles/115005695763-Exporting-a-project-to-Gradle-and-building-deploying-on-Android-Studio)
 ## GitHub Action
 * [Github ActionsでUnity製アプリをSteamにアップロードする](https://zenn.dev/nonchalant0303/articles/a1ff60963f59e7)
@@ -688,6 +701,11 @@
 
 # 測試
 * [Game Automated Testing Resource Hub](https://trello.com/b/nGE5yqZk/game-automated-testing-resource-hub)
+* [Dodging Bullets: Lightweight Automated Testing in Rollerdrome](https://youtu.be/e9dsX_VEz28)
+  * [Automated Testing Rollerdrome](https://trello.com/c/29lC43Wj/136-dodging-bullets-lightweight-automated-testing-in-rollerdrome-andrew-fray-develop-2023)
+* [リアルタイムリモートデバッグ環境によるゲーム開発イテレーションの高速化](https://www.slideshare.net/dena_tech/real-time-remote-debugging)
+  * gRPC 控制安裝在手機上的 Build
+  * Unity gRPC Build Patch: https://github.com/grpc/grpc/issues/22485#issuecomment-933666885
 * [Tile 16 Effective unit testing in Unity](http://codensuch.com/tile-16)
 * [Unit Testing Made Easy: Unity ECS Best Practices](https://gamedev.center/unit-testing-made-easy-unity-ecs-best-practices/)
 * [How I use Test Driven Development to make games](https://arielcoppes.dev/2023/10/29/tdd-to-make-games.html)
@@ -786,6 +804,9 @@
 * [『呪術廻戦 ファントムパレード』は、いかに“神を細部に宿した”のか？Unityで「史上最高峰の2Dグラフィック」に挑戦した開発環境](https://unity3d.jp/game/jujutsuphanpara/)
 * [「IDOLY PRIDE」の着替えのカメラ実装の紹介](https://technote.qualiarts.jp/article/71/)
 * [Luaと自作ビューアで作り込んだ『ヘブンバーンズレッド』の裏側──Unityの拡張性を活かすWright Flyer Studiosの開発メソッド](https://web.archive.org/web/20220418072331/https://forpro.unity3d.jp/case_study/wright-flyer-studios/)
+* Re:Dive 制作事例 ～UIを高速かつ高品質に作るためのプロトタイプ開発のススメ！
+  * https://tech.cygames.co.jp/archives/3141/
+  * https://jp.gamesindustry.biz/article/1808/18082801/
 
 ## MiHoYo
   * [From mobile to high-end PC: Achieving high quality anime style rendering on Unity](https://youtu.be/egHSE0dpWRw)
