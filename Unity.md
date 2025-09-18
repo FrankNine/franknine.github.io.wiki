@@ -81,13 +81,6 @@
 * [Understanding C# Struct All Things](https://learning.unity3d.jp/3305/)
   * [【Unite Tokyo 2019】Understanding C# Struct All Things](https://www.slideshare.net/slideshow/unite-tokyo-2019understanding-c-struct-all-things/176223456)
 
-# [UniTask](https://github.com/Cysharp/UniTask)
-* 現在 Async 操作的預設工具
-* UniRx 跟 R3 比起來太過複雜（Steam 是 Hot? Cold? 搞不清楚），所以就沒用也沒有蒐集資料了
-* [Unity - CancellationTokenの生成・使い方完全ガイド](https://yotiky.hatenablog.com/entry/unity_cancellationtoke-guide#-CancellationToken-%E3%81%AE%E7%94%9F%E6%88%90%E5%8F%96%E5%BE%97%E6%89%8B%E6%AE%B5%E5%AE%8C%E5%85%A8%E3%83%AA%E3%82%B9%E3%83%88)
-  * Async 出去 CancellationToken 很重要的 
-* [Async FSM using UniTask](https://www.jussituomi.com/posts/async-fsm-unitask/)
-
 # IL2CPP
 * [An introduction to IL2CPP internals](https://unity.com/blog/engine-platform/an-introduction-to-ilcpp-internals)
 * [IL2CPP internals: Method calls](https://unity.com/blog/engine-platform/il2cpp-internals-method-calls)
@@ -112,6 +105,13 @@
 # Incremental Source Generator
 * 編譯期程式生成
 * [【Unity】【Rider】Unity向けのIncremental Source GeneratorをイチからつくってUnityで動かすまでの手順まとめ](https://light11.hatenadiary.com/entry/2025/06/16/195338)
+
+# [UniTask](https://github.com/Cysharp/UniTask)
+* 現在 Async 操作的預設工具
+* UniRx 跟 R3 比起來太過複雜（Steam 是 Hot? Cold? 搞不清楚），所以就沒用也沒有蒐集資料了
+* [Unity - CancellationTokenの生成・使い方完全ガイド](https://yotiky.hatenablog.com/entry/unity_cancellationtoke-guide#-CancellationToken-%E3%81%AE%E7%94%9F%E6%88%90%E5%8F%96%E5%BE%97%E6%89%8B%E6%AE%B5%E5%AE%8C%E5%85%A8%E3%83%AA%E3%82%B9%E3%83%88)
+  * Async 出去 CancellationToken 很重要的 
+* [Async FSM using UniTask](https://www.jussituomi.com/posts/async-fsm-unitask/)
 
 # [MessagePipe](https://github.com/Cysharp/MessagePipe)
 * CySharp 的 Message Bus
@@ -197,6 +197,21 @@
 * [如何精简Unity中使用的字体文件](https://blog.uwa4d.com/archives/Sparkle_Font.html)
 * [Unity開発の新常識!? Localizationパッケージでアプリ内テキストを管理する](https://light11.hatenadiary.com/entry/2022/04/26/193017)
 
+# Plugin 開發
+## Android
+* [Android Studio を利用して C++ のスタティックライブラリ（.a）をUnity（C#）向けに作成する](https://zenn.dev/meson_tech_blog/articles/make-library-for-unity-for-android)
+* [Unity Android平台下插件/SDK开发通用流程](https://blog.csdn.net/zhangdi2017/article/details/65629589)
+* [Unity Androidのネイティブプラグイン（C++）でOpenGLのテクスチャデータをNativeArrayにコピーする](https://edom18.hateblo.jp/entry/2021/11/06/200037)
+# iOS
+* [Swift だけで Unity の iOS の Native Plugin を作る](https://qiita.com/fuziki/items/955c2b35514bcfc37969)
+* [【Unity】iOSネイティブプラグイン開発を完全に理解する - サンプルコードをSwiftだけで完結出来るように置き換える](https://qiita.com/mao_/items/07466e169d08cbeff221)
+# PC
+* [DesktopSamples](https://github.com/Unity-Technologies/DesktopSamples)
+* [How to Write Native Plugins for Unity](https://www.alanzucconi.com/2015/10/11/how-to-write-native-plugins-for-unity/)
+# Rust
+* [Unityで使うマルチプラットフォーム対応のPluginをRustで作る](https://zenn.dev/izm/articles/f900ba5671d722)
+* [Unityで使うマルチプラットフォーム対応PluginをRustで作るMacOSとiOS編](https://zenn.dev/izm/articles/5ea081e916156b)
+
 # Serialization
 ## 原理
 * [Asset、Object 與序列化](https://www.chunfuchao.com/posts/assets-resources-and-assetbundles/)
@@ -228,35 +243,32 @@
 
 # Addressable
 * [Unity Addressable 獨立資源包](https://arclee0117.wordpress.com/2020/09/10/unity-addressable-%E7%8D%A8%E7%AB%8B%E8%B3%87%E6%BA%90%E5%8C%85)
-* [ResourcesのシンプルさとAssetBundleの自由度を実現したAddressable Assetsとは【Unity】【Addressable Assets】【Unite 2018 Tokyo】](https://kan-kikuchi.hatenablog.com/entry/Addressable_Assets)
-
-# Plugin 開發
-* [Android Studio を利用して C++ のスタティックライブラリ（.a）をUnity（C#）向けに作成する](https://zenn.dev/meson_tech_blog/articles/make-library-for-unity-for-android)
-* [Swift だけで Unity の iOS の Native Plugin を作る](https://qiita.com/fuziki/items/955c2b35514bcfc37969)
-* [【Unity】iOSネイティブプラグイン開発を完全に理解する - サンプルコードをSwiftだけで完結出来るように置き換える](https://qiita.com/mao_/items/07466e169d08cbeff221)
-* [DesktopSamples](https://github.com/Unity-Technologies/DesktopSamples)
-* [How to Write Native Plugins for Unity](https://www.alanzucconi.com/2015/10/11/how-to-write-native-plugins-for-unity/)
-* [Unity Android平台下插件/SDK开发通用流程](https://blog.csdn.net/zhangdi2017/article/details/65629589)
-* [Unityで使うマルチプラットフォーム対応のPluginをRustで作る](https://zenn.dev/izm/articles/f900ba5671d722)
-* [Unityで使うマルチプラットフォーム対応PluginをRustで作るMacOSとiOS編](https://zenn.dev/izm/articles/5ea081e916156b)
-* [Unity Androidのネイティブプラグイン（C++）でOpenGLのテクスチャデータをNativeArrayにコピーする](https://edom18.hateblo.jp/entry/2021/11/06/200037)
+* [SmartAddresser](https://github.com/CyberAgentGameEntertainment/SmartAddresser)
+  * CyberAgent 的自動 Addressable 切分工具
 
 # WebExtract / Binary2Text
+* Unity 打出資源的最底層
 * [UnityDataTool](https://github.com/Unity-Technologies/UnityDataTools)
 * [[2018 TGDF] 刘伟贤 ─【Unity 議程】AssetBundle 細節解析](https://youtu.be/mMjcDjM8Fm8)
+  * 網路上唯一一場 WebExtract / Binary2Text 官方介紹
 
 # 破解
 * [A practical tutorial to hack (and protect) Unity games](https://www.alanzucconi.com/2015/09/02/a-practical-tutorial-to-hack-and-protect-unity-games/)
-## TypeTree
+## 拆 AssetBundle
+* [AssetRipper](https://github.com/AssetRipper/AssetRipper)
+* [AssetStudio](https://github.com/FrankNine/AssetStudio)
+### TypeTree
+* 更新 AssetStudio 等資源破解工具需要用的
 * [TypeTreeDumper](https://github.com/DaZombieKiller/TypeTreeDumper)
 * [TypeTreeDumps](https://github.com/AssetRipper/TypeTreeDumps)
 
-# 內嵌
+# 內嵌 Unity 到原生 App
 * [flutter-unity-view-widget](https://github.com/juicycleff/flutter-unity-view-widget)
+* [FlutterUnityWidgetを使ってUaaL(Flutter)を試す](https://qiita.com/K0uhe1D/items/611771ea0dae1de9d5fd)
+## Android
 * [Unity and Android — Connecting the dots](https://medium.com/android-news/unity-and-android-connecting-the-dots-6368b31e86c5)
 * [AndroidアプリにUnity as a Libraryを導入する](https://qiita.com/hayato-c18/items/ee04bb320161e3c09d1d)
 * [UnityでPicture in Pictureを実装する方法(Android編)](https://shibuya24.info/entry/unity-pip-android)
-* [FlutterUnityWidgetを使ってUaaL(Flutter)を試す](https://qiita.com/K0uhe1D/items/611771ea0dae1de9d5fd)
 
 # HTTP/2
 * [【Unity】YetAnotherHttpHandlerを用いてHTTP/2を扱えるHttpClientを作成する](https://www.hanachiru-blog.com/entry/2024/10/03/120000)
@@ -268,14 +280,18 @@
 * [UnityとC#で簡単にgRPCする in 2023](https://zenn.dev/turing_motors/articles/7f5cc78c5d5b55)
 * [YetAnotherHttpHandlerを利用してUnityでgRPC通信を行う](https://qiita.com/mattak/items/0c5e6065459f251b87c5)
 
-# MagicOnion
+# Client - Server
+## Firebase
+* [サーバーサイドなんもわからんアナタに向けたハンズオン　Unity × gRPC × Go × Firebase × Docker 〜第一章、環境構築〜](https://qiita.com/4_mio_11/items/08e972ae361c55b317f0)
+## [MagicOnion](https://github.com/Cysharp/MagicOnion)
+* Client 跟 Server 都寫 C# 共用 Project 的開發結構
+* [C#によるクライアント/サーバーの開発言語統一がもたらす高効率な開発体制](https://speakerdeck.com/cygames/sabanokai-fa-yan-yu-tong-gamotarasugao-xiao-lu-nakai-fa-ti-zhi-purikone-gurandomasutazukai-fa-shi-li)
 * [MagicOnion + NATS + LogicLooperでC#大統一！やってみた](https://qiita.com/Euglenach/items/bbafa918f114f51e4104)
 * [MagicOnion + MessagePack + YetAnotherHttpHandler でリアルタイム通信を行う](https://zenn.dev/toutou/articles/7918da3d1a9e1d)
 
-# Firebase
-* [サーバーサイドなんもわからんアナタに向けたハンズオン　Unity × gRPC × Go × Firebase × Docker 〜第一章、環境構築〜](https://qiita.com/4_mio_11/items/08e972ae361c55b317f0)
-
 # Texture
+* [PVRTC vs ASTC texture compression on an iOS device](https://medium.com/@5argon/pvrtc-vs-astc-texture-compression-on-an-ios-device-38278a2345d)
+  * 基本上都用 ASTC 了，只是這個實驗很詳盡想留著
 * [Compressed GPU texture formats – a review and compute shader decoders](https://themaister.net/blog/2020/08/12/compressed-gpu-texture-formats-a-review-and-compute-shader-decoders-part-1/)
 
 # Rendering
