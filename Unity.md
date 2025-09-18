@@ -559,6 +559,8 @@
 * [【Unite Tokyo 2019】今すぐ現場で覚えておきたい最適化技法 ~「ゲシュタルト・オーディン」開発における最適化事例~](https://www.slideshare.net/slideshow/unite-tokyo-2019-175817968/175817968)
 
 ## Coding
+* [10000 Update() calls](https://unity.com/blog/engine-platform/10000-update-calls)
+  * 直接 C# 呼叫替代由 Update callback
 * [Is Vector3.one slow in Unity?](https://va.lent.in/is-vector3-one-slow/)
 
 ## 記憶體
