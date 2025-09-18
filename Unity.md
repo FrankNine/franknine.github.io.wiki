@@ -357,17 +357,22 @@
 
 ## 效果
 * 實在太多了
+### Better Shaders
+* [Better Shaders](https://medium.com/@jasonbooth_86226/better-shaders-7c7b79ca66ec)
 ### 系列教學
 * [Outline Post Process in Unity Shader Graph (URP)](https://danielilett.com/2023-03-21-tut7-1-fullscreen-outlines/)
+* [Halftone Effect in URP Shader Graph](https://danielilett.com/2022-07-28-tut6-1-halftone/)
 * [【Unity Shader编程】浅墨 毛星云](https://blog.csdn.net/poem_qianmo/category_9264739.html)
 * [SRP](https://web.archive.org/web/20190314203335/http://geekfaner.com/unity/blog13_SRP.html)
 * [知乎 Unity Graphics](https://zhuanlan.zhihu.com/UnityGraphics)
+* [UnityのShader(ShaderLab/HLSL)入門その1 : Shaderの書き方](https://qiita.com/Yumuru/items/77a642004d015b83e0ce)
 ### Screen Space Reflections
 * [Screen Space Local Reflection](https://discussions.unity.com/t/screen-space-local-reflection/517596)
 * [Screen Space Reflections in Unity 5](https://www.kode80.com/blog/2015/03/11/screen-space-reflections-in-unity-5/index.html)
 ### Postprocessing
 * [Adventures in postprocessing with Unity](https://interplayoflight.wordpress.com/2015/07/03/adventures-in-postprocessing-with-unity/)
 * [【Unity】FullScreen ShaderGraphで画面転換表現用Materialを作る](https://zenn.dev/simsimworld/articles/f014b9c0bd16c2)
+* [【Unity ガンマ補正】フェードアニメーションの色の歪みについて考えてみる](https://zenn.dev/r_ngtm/articles/gamma-fade-animation)
 ### Photoshop 模擬
 * [Photoshop Blend Modes Without Backbuffer Copy](https://www.elopezr.com/photoshop-blend-modes-in-unity/)
 ### 水面
@@ -379,14 +384,17 @@
 * [2D Sprite Outlines in Unity](https://nielson.dev/2016/04/2d-sprite-outlines-in-unity)
 * [Sprite Outline Sample](https://github.com/keijiro/SpriteOutlineSample)
 * [【Unity】モデルインポート時にアウトライン用の法線を生成する](https://qiita.com/rittora/items/b3da1795958c7da0b627)
+* [Outline Shader](https://roystan.net/articles/outline-shader/)
 ### Compute
 * [Unity の DX11 向け機能のサンプルを読んでみた](https://tips.hecomi.com/entry/2016/06/06/003119)
 * [【Unity2022】スプラインをCompute Shaderから扱う方法](https://nekojara.city/unity-splines-compute-shader)
 * [Compute Shaders in Unity: Processing transforms with GPU](https://www.artstation.com/blogs/degged/KOre/compute-shaders-in-unity-processing-transforms-with-gpu)
 * [【Unity】実践！Compute Shaderを最適化してみよう](https://zenn.dev/ruccho/articles/f9a58ae9a48704)
 ### 陰影
-* [Unity移动端动态阴影总结](https://zhuanlan.zhihu.com/p/26662359)
+* [Unity移动端动态阴影总结](https://blog.uwa4d.com/archives/sparkle_shadow.html)
 * [Unityでステンシルシャドウボリューム](https://daiki-eguchi.hatenablog.com/entry/2023/10/31/191145)
+* [Unity上でスポットライトとシャドウマップを自作してみた](https://qiita.com/bino_rdl/items/2cee6e2bbfe77618d113)
+* [_CameraDepthTexture迷思：为什么要用再渲染一边shadowcaster来实现](https://answer.uwa4d.com/question/5fa4f888dc477370c2c1f07f)
 ### 深度重建
 * [Unity Shader-深度相关知识总结与效果实现（LinearDepth，Reverse Z，世界坐标重建，软粒子，高度雾，运动模糊，扫描线效果）](https://blog.csdn.net/puppet_master/article/details/77489948)
 * [Unity のシェーダ内でスクリーンの色と深度を取得するときの注意点](https://blog.oimo.io/2022/07/19/unity-ss/)
@@ -399,9 +407,11 @@
 ### 角色
 * [Mask的艺术 – 近似PBR的Dota2角色渲染](https://zhuanlan.zhihu.com/p/27254617)
 * [[Unity]崩壊スターレイルのキャラクターレンダリング再現](https://qiita.com/metaaa/items/c8968257e40dcfb7d0d8)
+* [【令和最新版】原神MMDをUnityで動かす話 ~URP対応を添えて~](https://zenn.dev/matsuataru/articles/c9605392a12b77)
 * [Advanced tips for character art production in Unity](https://unity.com/blog/games/advanced-tips-for-character-art-production-in-unity)
   * Sakura Rabbit
 * [【Unity URP】キャラクタートゥーンシェーダの表現手法をまとめる その２(明暗境界線の彩度上げ)](https://zenn.dev/inpro/articles/6e380445a3f98f)
+* [学園アイドルマスターの眉毛のShaderをUnityで再現してみた](https://gam0022.net/blog/2024/05/29/gakumasu-mayuge-shader/)
 ### PBR
 * [如何在Unity中造一个PBR Shader轮子](https://zhuanlan.zhihu.com/p/68025039)
 * [【Unity】URPでPBRライティングをする基本的なシェーダの書き方まとめ](https://light11.hatenadiary.com/entry/2022/04/25/190849)
@@ -415,12 +425,15 @@
 * [【Unity】MaterialのRenderQueueが2000に戻る罠](https://zenn.dev/r_ngtm/articles/unity-material-renderqueue-2000)
 ### Instancing
 * [【Unity】オブジェクト大量描画のスタート地点に立とう](https://zenn.dev/nigiri/articles/a94a92a3f50a2f)
+* [そろそろShaderをやるパート91 -URP編- GPU Instancingで大量に草を生やす](https://zenn.dev/kento_o/articles/4b9166e1ed5fba)
 ### Grab
 * [【Unity】オブジェクトスペースでモザイクをかける](https://qiita.com/yuri_tsukimi/items/fd43005a5c27c4628f44)
 ### 破壞
 * [2D Destructable Terrain in Unity using QuadTrees](https://medium.com/@hesmeron/2d-destructible-terrain-in-unity-using-quadtrees-09e99a161b96)
+* [Voronoi destruction effect](https://github.com/OskarSigvardsson/unity-delaunay)
 ### 切割
 * [A Cool Method for Slicing Meshes in Unity](https://80.lv/articles/a-cool-method-for-slicing-meshes-in-unity)
+* [画面を切断するポストプロセスのシェーダコード](https://qiita.com/ScreenPocket/items/60c52ed97d659028541f)
 ### UV
 * [Local UVs for Sprites in Sprite Sheet/Atlas](https://www.cyanilux.com/tutorials/sprite-local-uv/)
 ### SDF
@@ -455,30 +468,21 @@
 * [Procedurally generated meshes in Unity without garbage](https://nothkedev.blogspot.com/2018/08/procedurally-generated-meshes-in-unity.html)
 ### 深度遮擋
 * [Unity Shader-遮挡处理（X-Ray，遮挡描边，遮挡半透，遮挡溶解）](https://blog.csdn.net/puppet_master/article/details/73478905)
-
+### 案例
 * [网易技术美术总监：深度解析次世代手游的贴图与着色技巧](https://zhuanlan.zhihu.com/p/149053944)
-* [Voronoi destruction effect](https://github.com/OskarSigvardsson/unity-delaunay)
-* [BlendShapeBuilder](https://twitter.com/unity_japan/status/953244274589450241)
-* [Unity上でスポットライトとシャドウマップを自作してみた](https://qiita.com/bino_rdl/items/2cee6e2bbfe77618d113)
-* [画面を切断するポストプロセスのシェーダコード](https://qiita.com/ScreenPocket/items/60c52ed97d659028541f)
-* [[Unity]3Dモデルを凍らせる表現](https://qiita.com/flankids/items/5af1ddbe5ac3e83803fe)
-* [UnityのShader(ShaderLab/HLSL)入門その1 : Shaderの書き方](https://qiita.com/Yumuru/items/77a642004d015b83e0ce)
-* [【Unity】【URP】あらゆる描画のデバッグをできるRendering Debuggerの概要&よく使う機能まとめ](https://light11.hatenadiary.com/entry/2023/05/30/193111)
-* [【Unity】URPでDeferred Renderingの概要を学んでサクッと使う](https://light11.hatenadiary.com/entry/2021/09/13/195925)
-* [【令和最新版】原神MMDをUnityで動かす話 ~URP対応を添えて~](https://zenn.dev/matsuataru/articles/c9605392a12b77)
-* [そろそろShaderをやるパート91 -URP編- GPU Instancingで大量に草を生やす](https://zenn.dev/kento_o/articles/4b9166e1ed5fba)
-* [【Unity ガンマ補正】フェードアニメーションの色の歪みについて考えてみる](https://zenn.dev/r_ngtm/articles/gamma-fade-animation)
-* [Halftone Effect in URP Shader Graph](https://danielilett.com/2022-07-28-tut6-1-halftone/)
-* [学園アイドルマスターの眉毛のShaderをUnityで再現してみた](https://gam0022.net/blog/2024/05/29/gakumasu-mayuge-shader/)
-* [Better Shaders](https://medium.com/@jasonbooth_86226/better-shaders-7c7b79ca66ec)
-* [Outline Shader](https://roystan.net/articles/outline-shader/)
-* [A Journey Into Journey’s Sand Shader](https://www.alanzucconi.com/2019/10/08/journey-sand-shader-6/)
-* [_CameraDepthTexture迷思：为什么要用再渲染一边shadowcaster来实现](https://answer.uwa4d.com/question/5fa4f888dc477370c2c1f07f)
-* [Unity移动端动态阴影总结](https://blog.uwa4d.com/archives/sparkle_shadow.html)
-* [关于原神沙漠痕迹效果的完全解析](https://zhuanlan.zhihu.com/p/569687521)
 * [分享《生死狙击2》的大场景草渲染](https://zhuanlan.zhihu.com/p/368621046)
 * [分享《生死狙击2》的抖动半透明技术](https://zhuanlan.zhihu.com/p/363793724)
-## Bgolus 教室
+### BlendShape
+* [BlendShapeBuilder](https://twitter.com/unity_japan/status/953244274589450241)
+### 冰凍
+* [[Unity]3Dモデルを凍らせる表現](https://qiita.com/flankids/items/5af1ddbe5ac3e83803fe)
+### Deferred Rendering
+* [【Unity】URPでDeferred Renderingの概要を学んでサクッと使う](https://light11.hatenadiary.com/entry/2021/09/13/195925)
+### 沙
+* [A Journey Into Journey’s Sand Shader](https://www.alanzucconi.com/2019/10/08/journey-sand-shader-6/)
+* [关于原神沙漠痕迹效果的完全解析](https://zhuanlan.zhihu.com/p/569687521)
+
+## Bgolus 的 Unity 教室
 * [Switching between regular alpha and alpha fade in shader pragma](https://discussions.unity.com/t/switching-between-regular-alpha-and-alpha-fade-in-shader-pragma/760622/2)
 * [Some more advanced shader questions](https://discussions.unity.com/t/some-more-advanced-shader-questions/866506/2)
 * [Questions on how to get and work with the depth/z-position of a fragment](https://discussions.unity.com/t/questions-on-how-to-get-and-work-with-the-depth-z-position-of-a-fragment/665811/2)
@@ -492,19 +496,21 @@
 * [Extracting depth value from camera projection matrix](https://discussions.unity.com/t/extracting-depth-value-from-camera-projection-matrix/678292/2)
 * [How to use fwidth?](https://discussions.unity.com/t/how-to-use-fwidth/622745/2)
 * [Renderer without overdraw?](https://discussions.unity.com/t/renderer-without-overdraw/630245/10)
+
 ## CJCat
 * [High-accuracy dual contouring on the GPU](https://www.reddit.com/r/Unity3D/comments/ieenax/comment/g2fky0f/)
 * [Physics Constraints](https://github.com/TheAllenChou/unity-physics-constraints)
-## Debug
+
+## Rendering Debug
 * [Debug shaders with Visual Studio](https://docs.unity3d.com/Manual/SL-DebuggingD3D11ShadersWithVS.html)
   * `#pragma enable_d3d11_debug_symbols`
 * [Debug shaders with PIX](https://docs.unity3d.com/Manual/DebuggingShadersWithPIX.html)
-* [Intro to PIX on Windows, 5/5 - Debug Tab](https://youtu.be/jRflMYmXv2g)
 * [ShaderDebugPrint.hlsl](https://github.com/Unity-Technologies/Graphics/blob/master/Packages/com.unity.render-pipelines.core/ShaderLibrary/ShaderDebugPrint.hlsl)
+* [【Unity】【URP】あらゆる描画のデバッグをできるRendering Debuggerの概要&よく使う機能まとめ](https://light11.hatenadiary.com/entry/2023/05/30/193111)
 ### RenderDoc
 * [RenderDoc integration](https://docs.unity3d.com/6000.2/Documentation/Manual/RenderDocIntegration.html)
 * [When Unity's Frame Debugger is not enough: RenderDoc](https://www.gamedeveloper.com/programming/when-unity-s-frame-debugger-is-not-enough-renderdoc)
-* RenderDoc 可用 `#pragma enable_d3d11_debug_symbols`
+  * RenderDoc 可用 `#pragma enable_d3d11_debug_symbols`
 * [10万オブジェクトを低レイヤーの力で描画する](https://zenn.dev/ebimonaca/articles/508462b7fb9594)
 * [【Unity】Z-Fightingと計算誤差【RenderDoc】](https://zenn.dev/r_ngtm/articles/unity-z-fighting)
 
