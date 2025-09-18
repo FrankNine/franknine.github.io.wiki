@@ -556,6 +556,8 @@
 * [Performance benchmarking in Unity: How to get started](https://unity.com/blog/engine-platform/performance-benchmarking-in-unity-how-to-get-started)
 
 ## 演講
+* [Unite 2016 - Let's Talk (Content) Optimization](https://youtu.be/n-oZa4Fb12U)
+* [Unite Europe 2017 - Squeezing Unity: Tips for raising performance](https://youtu.be/_wxitgdx-UI)
 * [Unity台北場優化分享 II](https://www.slideshare.net/slideshow/unity-ii/93897878)
 * [2019 Unity優化講座 III - TGDF](https://www.slideshare.net/slideshow/2019-unity-iii-tgdf/155851646#10)
 
@@ -774,6 +776,8 @@
 
 
 # 案例
+* [Unity Creator Spotlight](https://www.youtube.com/playlist?list=PLX2vGYjWbI0S44qONl7OmB5tpq1YaFN8F)
+  * [The Art of Outer Wilds | Unity Creator Spotlight](https://youtu.be/Ww12q6HsmJA)
 * [『ドラゴンクエストモンスターズ３』で実践された、多種・大量の3Dキャラクターを制作するための工夫。鍵は「仕様の共通化」と「自動化」にあり](https://unity3d.jp/game/dragonquest-monsters-3/)
 * [Spotlight Team best practices: Optimizing the hierarchy](https://unity.com/blog/engine-platform/best-practices-from-the-spotlight-team-optimizing-the-hierarchy)
 * [2D Pixel Perfect for a crisp conquest in Skul: The Hero Slayer](https://web.archive.org/web/20210121140652/https://blogs.unity3d.com/2021/01/21/2d-pixel-perfect-for-a-crisp-conquest-in-skul-the-hero-slayer/)
@@ -784,6 +788,7 @@
 * [Luaと自作ビューアで作り込んだ『ヘブンバーンズレッド』の裏側──Unityの拡張性を活かすWright Flyer Studiosの開発メソッド](https://web.archive.org/web/20220418072331/https://forpro.unity3d.jp/case_study/wright-flyer-studios/)
 
 ## MiHoYo
+  * [From mobile to high-end PC: Achieving high quality anime style rendering on Unity](https://youtu.be/egHSE0dpWRw)
   * [「原神」におけるコンソールプラットフォーム開発](http://docswell.com/s/UnityJapan/KWRPQ5-210617-unity-dojo20211mihoyozhenzhongyi)
   * [【開發經驗分享】專題系列－《原神》開發及其渲染技術](https://indie-guider.games/post/DevStudy-Genshin-Impact/)
     * [Unite 2018 | 《崩坏3》：在Unity中实现高品质的卡通渲染（上）](https://mp.weixin.qq.com/s?__biz=MzkyMTM5Mjg3NQ==&mid=2247535606&idx=1&sn=ffbbc875211e7b8072a9921ec2f79d35&source=41&poc_token=HBR9ymijodOEcPNpByp7IMPlv8SGOrGmqQFCsdFA)
