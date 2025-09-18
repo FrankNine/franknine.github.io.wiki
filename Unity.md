@@ -81,6 +81,12 @@
 * [ECSを使ってTextMesh Proの文字を大量に描画する](https://edom18.hateblo.jp/entry/2024/04/13/105655)
 
 
+## DOTS
+* [DOTS Samples](https://github.com/Unity-Technologies/EntityComponentSystemSamples)
+  * [Misconceptions about DOTS and Entities](https://docs.google.com/document/d/18hFIQipNxTsKsWk9eRroRwkGgswWs6m40X8N4Kkjhy4)
+  * [Performance checklist](https://docs.google.com/document/d/1QQZz6xzmWpe6NMdL3t2o7RXmya6UFyl_Xgo3KPfGxzQ)
+
+
 # C#
 * [Custom == operator, should we keep it?](https://unity.com/blog/engine-platform/custom-operator-should-we-keep-it)
   * UnityEngine.Object == 有 Overload 會多檢查物件生命週期，造成比較時比預期中貴
