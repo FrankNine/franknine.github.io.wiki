@@ -554,14 +554,26 @@
 * [Unity优化百科（UWA 博客目录）](https://blog.uwa4d.com/archives/Index.html)
 * [Unity手游性能优化](https://gameinstitute.qq.com/course/detail/10085)
 * [Diagnosing Performance Problems - Unity Learn](https://learn.unity.com/tutorial/diagnosing-performance-problems-2019-3)
+* [Optimize your game performance for consoles and PCs in Unity](https://unity.com/resources/console-pc-game-performance-optimization-unity-6)
+* [Unity Performance Tuning Bible](https://github.com/CyberAgentGameEntertainment/UnityPerformanceTuningBible)
+* [So your code is slow: General C# and DOTS-specific performance tips](https://discussions.unity.com/t/so-your-code-is-slow-general-c-and-dots-specific-performance-tips/1654372)
 * [Arm Guide for Unity Developer](https://web.archive.org/web/20200629010158/https://developer.arm.com/solutions/graphics-and-gaming/gaming-engine/unity/arm-guide-for-unity-developers)
 * [Tackling profiling for mobile games with Unity and Arm](https://unity.com/blog/games/tackling-profiling-for-mobile-games-with-unity-and-arm)
 * [Optimizing performance of Unity games](https://www.m2h.nl/optimizing-performance-of-unity-games/)
 * [Performance benchmarking in Unity: How to get started](https://unity.com/blog/engine-platform/performance-benchmarking-in-unity-how-to-get-started)
+* [Fix your (Unity) Timestep!](https://johnaustin.io/articles/2019/fix-your-unity-timestep)
+* [Fast Domain Reloads in Unity](https://johnaustin.io/articles/2020/domain-reloads-in-unity)
 
 ## 演講
 * [Unite 2016 - Let's Talk (Content) Optimization](https://youtu.be/n-oZa4Fb12U)
+* [Unite 2016 - Tools, Tricks and Technologies for Reaching Stutter Free 60 FPS in INSIDE](https://youtu.be/mQ2KTRn4BMI)
+* [Unite Europe 2016 - Optimizing Mobile Applications](https://youtu.be/j4YAY36xjwE)
 * [Unite Europe 2017 - Squeezing Unity: Tips for raising performance](https://youtu.be/_wxitgdx-UI)
+* [Bringing Call of Duty to mobile - Unite Copenhagen](https://youtu.be/r-kICWS-XWI)
+* [Ori And The Will of the Wisps Switch Analysis: Inside An 'Impossible' Port](https://youtu.be/kH6wTpIObxE)
+* [Too Close to Draw Call: Pushing Unity to Max Performance on Mobile VR](https://youtu.be/belVA1C013A)
+* [Unity Developer Summit: Performance Tips & Tricks from a Unity Consultant](https://gdcvault.com/play/1035397/Unity-Developer-Summit-Performance-Tips)
+* [Oculus Connect 5 | Reinforcing Mobile Performance with RenderDoc](https://youtu.be/CQxkE_56xMU)
 * [Unity台北場優化分享 II](https://www.slideshare.net/slideshow/unity-ii/93897878)
 * [2019 Unity優化講座 III - TGDF](https://www.slideshare.net/slideshow/2019-unity-iii-tgdf/155851646#10)
 
@@ -587,6 +599,7 @@
 * [Unity Internals: Memory and Performance](https://www.slideshare.net/slideshow/unity-internals-memory-and-performance/35909332#6)
 * [C# memory and performance tips for Unity](https://www.gamedeveloper.com/programming/c-memory-and-performance-tips-for-unity)
 * [【求知探新】Unity中ShaderLab内存优化](https://blog.uwa4d.com/archives/2017.html)
+* [Memory allocator customization](https://docs.unity3d.com/Manual/memory-allocator-customization.html)
 ### String
 * [Unity 游戏的String interning优化](https://blog.uwa4d.com/archives/USparkle_String-interning.html)
 * [Unity 游戏的 string interning 优化](https://zhuanlan.zhihu.com/p/23877335)
@@ -599,6 +612,17 @@
 ### Xcode Instruments
 * [Points of Interest — Profiling Unity with Xcode Instruments](https://medium.com/@gerogerber/points-of-interest-profiling-unity-with-xcode-instruments-cd2634ce704c)
 ### Unity MemoryProfiler
+* [Analyzing your application’s physical memory footprint using Memory Profiler](https://blog.unity.com/engine-platform/analyzing-physical-memory-footprint-using-memory-profiler)
+  * Memory State
+    * Committed：OS 派發了 Virtual Memory，但不一定有使用到 Physical Memory，沒有 Assignment 就 Lazily
+    * Resident: Access Virtual Memeory -> Page Fault -> 作業系統配給 Physical Memory
+    * Swap: 降低 Resident，移到 Page File 或是 Compressed Memory Storage
+    * Physical memory footprint = Application resident memory + Application compressed memory pages
+  * Memory Type
+    * Managed memory: C#
+    * Graphics memory (estimated): 從圖的長寬與壓縮格式推估
+    * Untracked: OS reported 但 Unity 沒有資訊，像是 Native Plugin
+    * Native memory -> Reserved memory: allocated by Unity Memory Manager but not used by any Unity object during capture
 * [Unity MemoryProfiler 的工作机制及可能的改进](https://web.archive.org/web/20170726233105/http://gulu-dev.com/post/perf_assist/2017-01-25-unity-memoryprofiler)
 ### Mali Graphics Debugger
 * [Building a Unity Application with Mali Graphics Debugger Support](https://community.arm.com/arm-community-blogs/b/mobile-graphics-and-gaming-blog/posts/building-a-unity-application-with-mali-graphics-debugger-support)
