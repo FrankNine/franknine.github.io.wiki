@@ -355,6 +355,10 @@
 * [Google Spreadsheet を簡易 Webサーバーとして動かして、手軽にWebHookを受け取る方法](https://qiita.com/kunichiko/items/7f64c7c80b44b15371a3)
 
 
+# 版本控制
+* [Unity 和 git](https://www.chunfuchao.com/posts/unity-git/)
+
+
 # Texture
 * [PVRTC vs ASTC texture compression on an iOS device](https://medium.com/@5argon/pvrtc-vs-astc-texture-compression-on-an-ios-device-38278a2345d)
   * 基本上都用 ASTC 了，只是這個實驗很詳盡想留著
@@ -714,6 +718,8 @@
 
 
 # Mobile
+* [[2019 TGDF] Unity 手機遊戲開發防火指南](https://youtu.be/kdnm_osNZ9s)
+* [手機營運類遊戲筆記](https://www.chunfuchao.com/posts/gatcha-game-notes/)
 * [Unity3D移动平台动态读取外部文件全解析](https://www.cnblogs.com/murongxiaopifu/p/4199541.html)
 * [Making a mobile game with motion sensors in Unity](https://blog.logrocket.com/making-mobile-game-motion-sensors-unity/)
 
