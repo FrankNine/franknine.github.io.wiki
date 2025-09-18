@@ -94,10 +94,6 @@
 * [胡灵运游戏动画](https://space.bilibili.com/391714050)
 * [3D Game Shaders For Beginners](https://lettier.github.io/3d-game-shaders-for-beginners/index.html)
 * [アークシステムワークスアカデミー](https://www.youtube.com/@Arc_Academy_0920)
-## UI
-* Re:Dive 制作事例 ～UIを高速かつ高品質に作るためのプロトタイプ開発のススメ！
-  * https://tech.cygames.co.jp/archives/3141/
-  * https://jp.gamesindustry.biz/article/1808/18082801/
 
 
 # Pipeline
@@ -204,12 +200,6 @@
 * [Bioshock Infinite 麵包小孩](https://twitter.com/direGoldfish/status/1490719398138630149)
 * [Kingdom Come: Deliverance II NPC 撿拾行為](https://twitter.com/BlueX_ow/status/1890444455028600836)
   * [玩家實驗《天國降臨：救贖2》NPC身份地位有行為差別，貴族不屑便宜貨，乞丐什麼都撿](https://www.4gamers.com.tw/news/detail/70232/-kingdom-come-deliverance-2-showing-npcs-scavenging-and-a-dev-explaining)
-
-
-# Architecture
-* [Alexey Merzlikin - Architecture Behind Our Most Popular Unity Games](https://www.youtube.com/watch?v=-TlQAm8IZp4)
-  * 類似 Rayark 的 Generator Pattern
-  * [gamedev.center](https://gamedev.center/)
 
 
 # Wave Function Collapse
