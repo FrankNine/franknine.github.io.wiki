@@ -109,36 +109,52 @@
 # Multi-Thread
 * [Simple Multithreading for Unity](https://richardmeredith.net/2017/07/simple-multithreading-for-unity/)
 
-# MessagePipe
+# Incremental Source Generator
+* 編譯期程式生成
+* [【Unity】【Rider】Unity向けのIncremental Source GeneratorをイチからつくってUnityで動かすまでの手順まとめ](https://light11.hatenadiary.com/entry/2025/06/16/195338)
+
+# [MessagePipe](https://github.com/Cysharp/MessagePipe)
+* CySharp 的 Message Bus
 * [【Unity】MessagePipeを触ってみる1 ~概要・導入編~](https://qiita.com/toRisouP/items/4775f15a6612ab765892)
 
-# Incremental Source Generator
-* [【Unity】【Rider】Unity向けのIncremental Source GeneratorをイチからつくってUnityで動かすまでの手順まとめ](https://light11.hatenadiary.com/entry/2025/06/16/195338)
+# [MasterMemory](https://github.com/Cysharp/MasterMemory)
 * [MasterMemory v3 - Source Generator化したC#用の高速な読み込み専用インメモリデータベース](https://neue.cc/2024/12/20_mastermemory_v3.html)
 
 # 熱更新
+## 更新邏輯
+### Lua
 * [腾讯开源手游热更新方案，Unity3D 下的 Lua 编程](https://www.infoq.cn/news/2017/01/C-NET-Lua-Unity3D/)
 * [用好Lua+Unity，让性能飞起来——Lua与C#交互篇](https://blog.uwa4d.com/archives/USparkle_Lua.html)
 * [【Unity】Lua-CSharpを使ってアドベンチャーゲームの会話機能を作ってみた](https://qiita.com/amenone_games/items/7fd5ff97df22988cc955)
-* [UnityAndroidIl2cppPatchDemo](https://github.com/noodle1983/UnityAndroidIl2cppPatchDemo)
-* [Unity手游开发札记——基于累积差异的Patch系统实现](https://zhuanlan.zhihu.com/p/38863442)
 * [Lua性能优化—Lua内存优化](https://blog.uwa4d.com/archives/usparkle_luaperformance.html)
+### 其他
+* [UnityAndroidIl2cppPatchDemo](https://github.com/noodle1983/UnityAndroidIl2cppPatchDemo)
+## 更新資源
+* [Unity手游开发札记——基于累积差异的Patch系统实现](https://zhuanlan.zhihu.com/p/38863442)
 
 # Networking
 * [帧同步优化难点及解决方案](https://blog.uwa4d.com/archives/USparkle_frame-alignment.html)
 
-# 替代語言
+# 替代 C# 語言
 * [Arcadia](https://arcadia-unity.github.io/)
+  * Clojure
+* [Lisp based scripting in Unity 3D](https://docs.google.com/document/d/13kocjneV_tprPBXm6q63QQnCqmofRMBCJ8qjzHmxvgk/pub)
 
-# Editor
+# Editor 工具
 * [Unity エディター拡張入門](https://web.archive.org/web/20190224083502/http://anchan828.github.io/editor-manual/web/)
+  * 蠻早蠻詳盡的書，雖然因為舊了被作者下架，但是還是很有參考價值
   * [Unity5.3で知識が止まっている人向けのUnity2017.2に合わせたエディター拡張アップデート](https://www.slideshare.net/slideshow/lt2017-79377287/79377287)
 * [Going deep with IMGUI and Editor Customization](https://unity.com/blog/engine-platform/imgui-and-editor-customization)
+## 特定功能
+### 搜尋
+* [Unity 引用查找](https://github.com/blueberryzzz/ReferenceFinder)
+  * 穩定且超高速的 Reference 尋找工具
+* [Unity Searchを拡張する(QueryEngine編)](https://qiita.com/Trapezoid/items/609a86ddf8c1b50426b7)
+  * 使用 `UnityEditor.Search.QueryEngine`
+### 其他
 * [Toolbar Overlays in Unity](https://web.archive.org/web/20220818111528/https://www.carbidefunction.co.uk/post/toolbar-overlays-in-unity)
 * [Unity ParticleSystem Preview 粒子系统预览工具](https://github.com/akof1314/UnityParticleSystemPreview)
-* [Unity 引用查找](https://github.com/blueberryzzz/ReferenceFinder)
 * [Unityのエディタ拡張で使える「Tree View」が超絶便利なので実装方法を紹介したい！](https://qiita.com/yuyu0127/items/f6e1299e1fcb443d9d8b)
-* [Unity Searchを拡張する(QueryEngine編)](https://qiita.com/Trapezoid/items/609a86ddf8c1b50426b7)
 * [How can I modify Project Settings via scripting?](https://support.unity.com/hc/en-us/articles/115000177803-How-can-I-modify-Project-Settings-via-scripting)
 * [Editor拡張を使ってAnimationCurveをプリセット化する](https://qiita.com/haw2fregel/items/765fa7046111f3b76c09)
 
@@ -182,27 +198,33 @@
 * [Unity開発の新常識!? Localizationパッケージでアプリ内テキストを管理する](https://light11.hatenadiary.com/entry/2022/04/26/193017)
 
 # Serialization
+## 原理
+* [Asset、Object 與序列化](https://www.chunfuchao.com/posts/assets-resources-and-assetbundles/)
 * [Unity文件、文件引用、Meta详解](https://blog.uwa4d.com/archives/USparkle_inf_UnityEngine.html)
-* [Serialization in Unity](https://web.archive.org/web/20140626031850/http://blogs.unity3d.com/2014/06/24/serialization-in-unity/)
-* [Unity Serialization and persistency](https://web.archive.org/web/20231022141756/http://domdomhaas.github.io/Unity%20Serialization/)
 * [Unity插件开发基础 - 浅谈序列化系统](https://github.com/jintiao/SerializationTest/blob/master/README.md)
-* [FlexBuffers for Unity3D](https://mzaks.medium.com/flexbuffers-for-unity3d-4d1ab5c53fbe)
+## 非 Unity 的 Serialization
+### [MessagePack](https://github.com/MessagePack-CSharp/MessagePack-CSharp)
 * [MacのUnityでMessagePack-CSharpのAOT Code Generationが動かない場合の対処](https://qiita.com/nekomimi-daimao/items/cd1e59c71b78bf5afda8)
+### FlexBuffers
+* [FlexBuffers for Unity3D](https://mzaks.medium.com/flexbuffers-for-unity3d-4d1ab5c53fbe)
 
 # AssetBundle
-* [Assets, Resources and AssetBundles](https://learn.unity.com/tutorial/assets-resources-and-assetbundles)
+* [AssetBundle fundamentals](https://learn.unity.com/tutorial/assets-resources-and-assetbundles#5c7f8528edbc2a002053b5a8)
 * [Unity3D asset bundle 格式简析](https://blog.codingnow.com/2014/08/unity3d_asset_bundle.html)
+* [你应该知道的AssetBundle管理机制](https://blog.uwa4d.com/archives/ABTheory.html)
 * [Unity Asset Bundles tips and pitfalls](https://unity.com/blog/engine-platform/unity-asset-bundles-tips-pitfalls)
 * [How can I check which Assets are included in an Asset bundle?](https://support.unity.com/hc/en-us/articles/115000355246-How-can-I-check-which-Assets-are-included-in-an-Asset-bundle)
 * [Learn to save memory usage by improving the way you use AssetBundles](https://unity.com/blog/engine-platform/learn-to-save-memory-usage-by-improving-the-way-you-use-assetbundles)
-* [How can I check which Assets are included in an Asset bundle?](https://support.unity.com/hc/en-us/articles/115000355246-How-can-I-check-which-Assets-are-included-in-an-Asset-bundle)
 * [【Unity】AssetBundleのManifestファイルに書かれている内容について](https://tsubakit1.hateblo.jp/entry/2016/07/20/235900#ClassID%E3%81%8C114%E3%81%A7InstanceID%E3%81%8C0%E3%81%98%E3%82%83%E3%81%AA%E3%81%84%E5%A5%B4%E3%81%AF%E8%A6%81%E6%B3%A8%E6%84%8F)
 * [Unity道場スペシャル 2017京都】いまのAssetbundle、次のassetbundle](https://www.slideshare.net/slideshow/unity-2017assetbundleassetbundle/82436978)
 * [勉強会レポ : Unity AssetBundle 完全に理解した](https://raspberly.hateblo.jp/entry/AssetBundleComplete)
-* [Unity 特有のパフォーマンス劣化の落とし穴 2018歳末ふりかえり - part 1](https://hadashia.hatenablog.com/entry/2018/12/30/232838)
+## AssetBundle 不穩定
 * [The assetbundle build is different each time if I remove the Library folder](https://discussions.unity.com/t/the-assetbundle-build-is-different-each-time-if-i-remove-the-library-folder/676798)
-* [你应该知道的AssetBundle管理机制](https://blog.uwa4d.com/archives/ABTheory.html)
+## AssetBundle 打包工具
 * [AssetGraph](https://docs.unity3d.com/Packages/com.unity.assetgraph@1.6/manual/index.html)
+## AssetBundle 瀏覽工具
+* [AssetStudio](https://github.com/FrankNine/AssetStudio)
+* [AssetBundles-Browser](https://github.com/Unity-Technologies/AssetBundles-Browser)
 
 # Addressable
 * [Unity Addressable 獨立資源包](https://arclee0117.wordpress.com/2020/09/10/unity-addressable-%E7%8D%A8%E7%AB%8B%E8%B3%87%E6%BA%90%E5%8C%85)
