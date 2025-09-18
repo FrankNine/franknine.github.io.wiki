@@ -120,10 +120,15 @@
 
 # [UniTask](https://github.com/Cysharp/UniTask)
 * 現在 Async 操作的預設工具
-* UniRx 跟 R3 比起來太過複雜（Steam 是 Hot? Cold? 搞不清楚），所以就沒用也沒有蒐集資料了
+* 比起來 UniRx 跟 R3 太過複雜（Steam 是 Hot? Cold? 搞不清楚），所以就沒用也沒有蒐集資料了
 * [Unity - CancellationTokenの生成・使い方完全ガイド](https://yotiky.hatenablog.com/entry/unity_cancellationtoke-guide#-CancellationToken-%E3%81%AE%E7%94%9F%E6%88%90%E5%8F%96%E5%BE%97%E6%89%8B%E6%AE%B5%E5%AE%8C%E5%85%A8%E3%83%AA%E3%82%B9%E3%83%88)
   * Async 出去 CancellationToken 很重要的 
 * [Async FSM using UniTask](https://www.jussituomi.com/posts/async-fsm-unitask/)
+
+
+# [UniRx](https://github.com/neuecc/UniRx)
+* 雖然沒用 UniRx 但是看到文章很可愛還是書籤了
+* [街づくりゲームの住民管理システムを設計した話](https://qiita.com/john95206/items/968bfeefccb469a682f1)
 
 
 # [MessagePipe](https://github.com/Cysharp/MessagePipe)
@@ -336,6 +341,9 @@
 * [MagicOnion + NATS + LogicLooperでC#大統一！やってみた](https://qiita.com/Euglenach/items/bbafa918f114f51e4104)
 * [MagicOnion + MessagePack + YetAnotherHttpHandler でリアルタイム通信を行う](https://zenn.dev/toutou/articles/7918da3d1a9e1d)
 
+## Apps Script
+* [Google Spreadsheet を簡易 Webサーバーとして動かして、手軽にWebHookを受け取る方法](https://qiita.com/kunichiko/items/7f64c7c80b44b15371a3)
+
 
 # Texture
 * [PVRTC vs ASTC texture compression on an iOS device](https://medium.com/@5argon/pvrtc-vs-astc-texture-compression-on-an-ios-device-38278a2345d)
@@ -366,6 +374,7 @@
 * [SRP](https://web.archive.org/web/20190314203335/http://geekfaner.com/unity/blog13_SRP.html)
 * [知乎 Unity Graphics](https://zhuanlan.zhihu.com/UnityGraphics)
 * [UnityのShader(ShaderLab/HLSL)入門その1 : Shaderの書き方](https://qiita.com/Yumuru/items/77a642004d015b83e0ce)
+* [The Unity Shader Bible](https://jettelly.com/store/the-unity-shaders-bible)
 ### Screen Space Reflections
 * [Screen Space Local Reflection](https://discussions.unity.com/t/screen-space-local-reflection/517596)
 * [Screen Space Reflections in Unity 5](https://www.kode80.com/blog/2015/03/11/screen-space-reflections-in-unity-5/index.html)
@@ -395,6 +404,8 @@
 * [Unityでステンシルシャドウボリューム](https://daiki-eguchi.hatenablog.com/entry/2023/10/31/191145)
 * [Unity上でスポットライトとシャドウマップを自作してみた](https://qiita.com/bino_rdl/items/2cee6e2bbfe77618d113)
 * [_CameraDepthTexture迷思：为什么要用再渲染一边shadowcaster来实现](https://answer.uwa4d.com/question/5fa4f888dc477370c2c1f07f)
+#### Planar Shadow
+* [[Shader sharing] the most simple shadow shader (Planar projection shadowing)](https://discussions.unity.com/t/shader-sharing-the-most-simple-shadow-shader-planar-projection-shadowing/577060)
 ### 深度重建
 * [Unity Shader-深度相关知识总结与效果实现（LinearDepth，Reverse Z，世界坐标重建，软粒子，高度雾，运动模糊，扫描线效果）](https://blog.csdn.net/puppet_master/article/details/77489948)
 * [Unity のシェーダ内でスクリーンの色と深度を取得するときの注意点](https://blog.oimo.io/2022/07/19/unity-ss/)
@@ -599,44 +610,56 @@
 * [Dynamic Batching Vertex Limit](https://discussions.unity.com/t/dynamic-batching-vertex-limit/56927)
 ### Shader Variant
 * [GraphicsStateCollectionについて](https://note.com/wotakuro/n/n98ff2da237f9)
+* [Scriptable Shader Variant Stripping：Reduce 80% Build Time – 可編程著色器變體剔除：減少 80% 建置時間](https://tedsieblog.wordpress.com/2019/09/18/scriptable_shader_variant_stripping/)
 * [一种Shader变体收集和打包编译优化的思路](https://github.com/lujian101/ShaderVariantCollector/blob/master/readme.md)
 
 ## Audio
 * [Unity Audio Import Optimisation - getting more BAM for your RAM](https://www.gamedeveloper.com/audio/unity-audio-import-optimisation---getting-more-bam-for-your-ram)
 * [FMOD热更新在安卓下的堆内存占用](https://blog.uwa4d.com/archives/TechSharing_202.html)
 
-## UI
+## uGUI
 * [Optimization tips for Unity UI](https://unity.com/how-to/unity-ui-optimization-tips)
 * [【UGUI】利用CanvasRenderer.cull来实现低消耗界面显隐](https://zhuanlan.zhihu.com/p/30492759)
+* [【求知探新】《为谁而炼金》UI界面加载性能分析](https://blog.uwa4d.com/archives/2006.html)
 
-## Loading
+## 讀取
 * [Unity加载模块深度解析（网格篇）](https://blog.uwa4d.com/archives/LoadingPerformance_Mesh.html)
 * [Accessing texture data efficiently](https://unity.com/blog/engine-platform/accessing-texture-data-efficiently)
 * [Optimizing loading performance: Understanding the Async Upload Pipeline](https://unity.com/blog/engine-platform/understanding-the-async-upload-pipeline)
 
-## Compile Time
+## 建置時間
 * [The Clock’s Ticking: How to Optimize Compile Time in Unity](https://medium.com/the-unity-developers-handbook/the-clocks-ticking-how-to-optimize-compile-time-in-unity-45d1f200572b#.8ubeteewx)
 * [アセットバンドルビルドが長い問題](https://qiita.com/Nakamuro-unl/items/90ce378a2b4d1d3fed59#%E3%82%A2%E3%82%BB%E3%83%83%E3%83%88%E3%83%90%E3%83%B3%E3%83%89%E3%83%AB%E3%83%93%E3%83%AB%E3%83%89%E3%81%8C%E9%95%B7%E3%81%84%E5%95%8F%E9%A1%8C)
 * [【Unity】コンパイル時間計測&プラットフォーム毎のコンパイルエラーチェックできるOSS『Compilation Visualizer for Unity』紹介](https://light11.hatenadiary.com/entry/2022/08/09/195601)
 * [ccache で Unity の生成する Xcode プロジェクトのビルドを高速化する](https://zenn.dev/pobo380/articles/1a5d838ee857e1)
-
-## Build Size
 * [Unityシーン容量削減勉強会 第1回 ～容量順でソートする編～](https://qiita.com/segur/items/c766b0512ab51b6bed4a)
+
+## 建置容量
+* [Investigating Unity iOS executable bloat](https://www.gamedeveloper.com/programming/investigating-unity-ios-executable-bloat)
 
 
 # CI
+* [Exporting a project to Gradle and building/deploying on Android Studio](https://support.unity.com/hc/en-us/articles/115005695763-Exporting-a-project-to-Gradle-and-building-deploying-on-Android-Studio)
+## GitHub Action
+* [Github ActionsでUnity製アプリをSteamにアップロードする](https://zenn.dev/nonchalant0303/articles/a1ff60963f59e7)
+* [Automating Unity Builds with GitHub Actions](https://dev.to/virtualmaker/automating-unity-builds-with-github-actions-1inf)
+
+## Troubleshooting
 * [FAILED TO establish the default connection to the WindowServer](https://stackoverflow.com/questions/13966595/build-unity-project-with-jenkins-failed)
 * [Gitlab Runner as Windows service freezed when building Unity project](https://dxball.github.io/2020/05/gitlab-runner-service-unity-build-failed/)
-* [Automating Unity Builds with GitHub Actions](https://dev.to/virtualmaker/automating-unity-builds-with-github-actions-1inf)
-* [Github ActionsでUnity製アプリをSteamにアップロードする](https://zenn.dev/nonchalant0303/articles/a1ff60963f59e7)
+
+## AssetBundle 建置
 * [Unity 2018-2019を見据えたDeNAのUnity開発のこれから [DeNA TechCon 2019]](https://www.slideshare.net/slideshow/unity-20182019denaunity-dena-techcon-2019/132192861)
+
+## Notarization
 * [【Unity】Macアプリを、公証済みpkg（インストーラー）で配布する](https://zenn.dev/flamers/articles/253507ae7b3608)
-* [Exporting a project to Gradle and building/deploying on Android Studio](https://support.unity.com/hc/en-us/articles/115005695763-Exporting-a-project-to-Gradle-and-building-deploying-on-Android-Studio)
+
 
 # Scriptable Build Pipeline
 * [Unity Scriptable Build Pipeline](https://docs.unity3d.com/Packages/com.unity.scriptablebuildpipeline@2.4/manual/index.html)
 * [初めてのScriptableBuildPipeline](https://learning.unity3d.jp/1718/)
 * [Deep-Dive into Scriptable Build Pipeline](https://learning.unity3d.jp/2527/)
+
 
 # Lint
 * [Making our Unity Analyzers Open-Source](https://devblogs.microsoft.com/visualstudio/making-our-unity-analyzers-open-source/)
@@ -644,14 +667,19 @@
 * [【Unity】Unityに既存のRoslyn Analyzerを導入する手順まとめ](https://light11.hatenadiary.com/entry/2022/11/01/193339)
 * [GitHub Actions で unity-meta-check を利用して Unity の meta ファイルの commit 忘れを防止する](https://xrdnk.hateblo.jp/entry/unity_meta_check)
 
+
 # Mobile
 * [Unity3D移动平台动态读取外部文件全解析](https://www.cnblogs.com/murongxiaopifu/p/4199541.html)
-* [【Unity】iOS で HealthKit から歩数を取得する NativePlugin 開発](https://qiita.com/Teach/items/44af894e625ec3918708)
 * [Making a mobile game with motion sensors in Unity](https://blog.logrocket.com/making-mobile-game-motion-sensors-unity/)
+
+## iOS
+* [【Unity】iOS で HealthKit から歩数を取得する NativePlugin 開発](https://qiita.com/Teach/items/44af894e625ec3918708)
 * [【Unity】iPhone アプリでの Haptic Feedback 入門](https://qiita.com/mao_/items/8bc9e646d6ca6185cda5)
+
+## Android
 * [Using Play Asset Delivery in Unity games](https://developer.android.com/codelabs/unity-gamepad)
 * [Troubleshooting Unity build for Android platform](https://medium.com/@samzgamz/troubleshooting-unity-build-for-android-platform-17b16049f491)
-* [Investigating Unity iOS executable bloat](https://www.gamedeveloper.com/programming/investigating-unity-ios-executable-bloat)
+
 * [Unity Android下Streaming Assets特殊姿势](https://zhuanlan.zhihu.com/p/27990112)
 * [UnityでAndroidのCameraX APIを利用して動画撮影する](https://zenn.dev/meson_tech_blog/articles/android-camerax-library-for-unity)
 * [【Unity】アプリから他のアプリを起動する【Android】](https://zenn.dev/sunmax/articles/fae0a16f8a8703)
@@ -690,6 +718,7 @@
 * [AssetModificationProcessor](https://docs.unity3d.com/ScriptReference/AssetModificationProcessor.html)
 * [ShaderVariantCollection.WarmUp](https://docs.unity3d.com/ScriptReference/ShaderVariantCollection.WarmUp.html)
 
+
 # Script
 * [Unity Patterns](https://web.archive.org/web/20150821045700/http://unitypatterns.com:80/)
 * [Unity Gems](https://web.archive.org/web/20140626101041/http://unitygems.com/)
@@ -698,55 +727,67 @@
   * [MirrorReflection3](https://web.archive.org/web/20210506152640/http://wiki.unity3d.com/index.php/MirrorReflection3)
   * [MeshMerger](https://web.archive.org/web/20120906034205/http://wiki.unity3d.com/index.php/MeshMerger)
 * [Simple Geometry Painter for Unity](https://gist.github.com/phosphoer/8cccb00e20d9892af1438a795779bee0)
-* [[Shader sharing] the most simple shadow shader (Planar projection shadowing)](https://discussions.unity.com/t/shader-sharing-the-most-simple-shadow-shader-planar-projection-shadowing/577060)
 * [Quit a Unity Android application](https://docs.unity3d.com/6000.0/Documentation/Manual/android-quit.html)
 * [Unityで非同期に行うスクリーンショットの取得・永続化・読み出し](https://zenn.dev/waz/articles/0a69c809439944)
 * [Unity-AssetDependencyGraph](https://github.com/Unity-Harry/Unity-AssetDependencyGraph)
+* [Unity – generate SpriteSheets at runtime!](https://davikingcode.com/blog/unity-generate-spritesheets-at-runtime/)
+
 
 # Plugin
 * [UnityDenoiserPlugin](https://github.com/guoxx/UnityDenoiserPlugin)
 * [ParticleEffectForUGUI](https://github.com/mob-sakai/ParticleEffectForUGUI)
+
 ## Lightmap
 * [Bakery](https://assetstore.unity.com/packages/tools/level-design/bakery-gpu-lightmapper-122218)
   * [Bakery Real-Time Preview](https://assetstore.unity.com/packages/tools/level-design/bakery-real-time-preview-164462)
 * https://x.com/guycalledfrank
+
 ## WebView
 * [UniWebView](https://docs.uniwebview.com/)
 * [gree/unity-webview](https://github.com/gree/unity-webview)
   * [【Unity】gree/unity-webviewを用いてUnityでWebViewを実装する](https://www.hanachiru-blog.com/entry/2023/12/15/120000)
 
+
+# 外部工具整合
+* https://github.com/unity3d-jp/MeshSync
+## Maya
+* [【Maya/MEL】法線をUVセットに格納し、Unityシェーダーでライティングに使う](https://developer.aiming-inc.com/unity/maya-normal-uv-unity-shader/)
+
+## Blender
+* [Blender Pythonでドット絵を3Dモデルに自動変換してUnityへ持っていく](https://qiita.com/ttttpzm/items/3a25d7d68c9ccd4b2605)
+* [Rapid design iteration in Breachers using AssetPostprocessor and Blender](https://unity.com/blog/games/rapid-design-iteration-in-breachers-using-assetpostprocessor-and-blender)
+
+## Houdini
+* [Houdini for Unity](https://www.sidefx.com/products/houdini-engine/plug-ins/unity-plug-in/)
+* [実践 Houdini Engine for Unity](https://note.com/aoi/n/n8fbfd54c349f)
+
+## Figma
+* [FigmaからUnityの画面を作りたい](https://zenn.dev/happy_elements/articles/66c199160b017d)
+
+## Speed Tree
+* [Building the Ohi' a Lehua tree in SpeedTree Games](https://youtu.be/ejEXJnEkBsY)
+
+
 # 案例
-* [腾讯是如何利用Unity引擎技术实现首个3A级手游画面的？](https://xueqiu.com/1058212218/126673368)
-* [Spotlight Team best practices: Optimizing the hierarchy](https://unity.com/blog/engine-platform/best-practices-from-the-spotlight-team-optimizing-the-hierarchy)
-* [精彩回顾|第十二期西山居技术沙龙，LOD技术在Unity手游项目中的应用](https://mp.weixin.qq.com/s?srcid=1031Ny7ipYhknBMGsIqCG7bC&scene=1&mid=2247484545&sn=a1d2cd7c20e55792751614a026ac952f&idx=1&rd2werd=1&__biz=MzI1NTU5NDUzMA%3D%3D&chksm=ea32ddccdd4554dade7390f2289ed3bd03191ea6ff03ca849a96627206d8e8b49cb3cb1130f2&mpshare=1#wechat_redirect)
-* [【求知探新】《为谁而炼金》UI界面加载性能分析](https://blog.uwa4d.com/archives/2006.html)
-* [【求知探新】独立游戏《Abi》场景耗时分析](https://blog.uwa4d.com/archives/Analysis_Abi.html)
 * [『ドラゴンクエストモンスターズ３』で実践された、多種・大量の3Dキャラクターを制作するための工夫。鍵は「仕様の共通化」と「自動化」にあり](https://unity3d.jp/game/dragonquest-monsters-3/)
+* [Spotlight Team best practices: Optimizing the hierarchy](https://unity.com/blog/engine-platform/best-practices-from-the-spotlight-team-optimizing-the-hierarchy)
+* [2D Pixel Perfect for a crisp conquest in Skul: The Hero Slayer](https://web.archive.org/web/20210121140652/https://blogs.unity3d.com/2021/01/21/2d-pixel-perfect-for-a-crisp-conquest-in-skul-the-hero-slayer/)
+* [腾讯是如何利用Unity引擎技术实现首个3A级手游画面的？](https://xueqiu.com/1058212218/126673368)
+* [精彩回顾|第十二期西山居技术沙龙，LOD技术在Unity手游项目中的应用](https://mp.weixin.qq.com/s?srcid=1031Ny7ipYhknBMGsIqCG7bC&scene=1&mid=2247484545&sn=a1d2cd7c20e55792751614a026ac952f&idx=1&rd2werd=1&__biz=MzI1NTU5NDUzMA%3D%3D&chksm=ea32ddccdd4554dade7390f2289ed3bd03191ea6ff03ca849a96627206d8e8b49cb3cb1130f2&mpshare=1#wechat_redirect)
 * [『呪術廻戦 ファントムパレード』は、いかに“神を細部に宿した”のか？Unityで「史上最高峰の2Dグラフィック」に挑戦した開発環境](https://unity3d.jp/game/jujutsuphanpara/)
 * [「IDOLY PRIDE」の着替えのカメラ実装の紹介](https://technote.qualiarts.jp/article/71/)
 * [Luaと自作ビューアで作り込んだ『ヘブンバーンズレッド』の裏側──Unityの拡張性を活かすWright Flyer Studiosの開発メソッド](https://web.archive.org/web/20220418072331/https://forpro.unity3d.jp/case_study/wright-flyer-studios/)
-* [「原神」におけるコンソールプラットフォーム開発](http://docswell.com/s/UnityJapan/KWRPQ5-210617-unity-dojo20211mihoyozhenzhongyi)
-* [Rapid design iteration in Breachers using AssetPostprocessor and Blender](https://unity.com/blog/games/rapid-design-iteration-in-breachers-using-assetpostprocessor-and-blender)
-* [2D Pixel Perfect for a crisp conquest in Skul: The Hero Slayer](https://web.archive.org/web/20210121140652/https://blogs.unity3d.com/2021/01/21/2d-pixel-perfect-for-a-crisp-conquest-in-skul-the-hero-slayer/)
-* [Unite 2018 | 《崩坏3》：在Unity中实现高品质的卡通渲染（上）](https://mp.weixin.qq.com/s?__biz=MzkyMTM5Mjg3NQ==&mid=2247535606&idx=1&sn=ffbbc875211e7b8072a9921ec2f79d35&source=41&poc_token=HBR9ymijodOEcPNpByp7IMPlv8SGOrGmqQFCsdFA)
-* [Unite 2018 | 《崩坏3》：在Unity中实现高品质的卡通渲染（下）](https://mp.weixin.qq.com/s?__biz=MzkyMTM5Mjg3NQ==&mid=2247535607&idx=1&sn=b6767cabfa0cf5f2796e247c2e46c24e&source=41&poc_token=HEh9ymijZctKgiRbQMXk4j_lldga-tKwETWPiHq3)
-* [【開發經驗分享】專題系列－《原神》開發及其渲染技術](https://indie-guider.games/post/DevStudy-Genshin-Impact/)
+
+## MiHoYo
+  * [「原神」におけるコンソールプラットフォーム開発](http://docswell.com/s/UnityJapan/KWRPQ5-210617-unity-dojo20211mihoyozhenzhongyi)
+  * [【開發經驗分享】專題系列－《原神》開發及其渲染技術](https://indie-guider.games/post/DevStudy-Genshin-Impact/)
+    * [Unite 2018 | 《崩坏3》：在Unity中实现高品质的卡通渲染（上）](https://mp.weixin.qq.com/s?__biz=MzkyMTM5Mjg3NQ==&mid=2247535606&idx=1&sn=ffbbc875211e7b8072a9921ec2f79d35&source=41&poc_token=HBR9ymijodOEcPNpByp7IMPlv8SGOrGmqQFCsdFA)
+    * [Unite 2018 | 《崩坏3》：在Unity中实现高品质的卡通渲染（下）](https://mp.weixin.qq.com/s?__biz=MzkyMTM5Mjg3NQ==&mid=2247535607&idx=1&sn=b6767cabfa0cf5f2796e247c2e46c24e&source=41&poc_token=HEh9ymijZctKgiRbQMXk4j_lldga-tKwETWPiHq3)
+
 
 # 雜項
 * [Unite 2014 - The Hack Spectrum: Tips, Tricks and Hacks for Unity](https://youtu.be/SyR4OYZpVqQ)
 * [Unity Tip](https://web.archive.org/web/20231015061417/https://unitytip.com/)
 * [The Knight of U](https://theknightsofu.com/blog)
-* [Houdini for Unity](https://www.sidefx.com/products/houdini-engine/plug-ins/unity-plug-in/)
-* [実践 Houdini Engine for Unity](https://note.com/aoi/n/n8fbfd54c349f)
-* [The Unity Shader Bible](https://jettelly.com/store/the-unity-shaders-bible)
 * [50 Tips and Best Practices for Unity (2016 Edition)](https://www.gamedeveloper.com/design/50-tips-and-best-practices-for-unity-2016-edition-)
-* [Mapbox](https://www.mapbox.com/unity)
-* [【Maya/MEL】法線をUVセットに格納し、Unityシェーダーでライティングに使う](https://developer.aiming-inc.com/unity/maya-normal-uv-unity-shader/)
-* [Building the Ohi' a Lehua tree in SpeedTree Games](https://youtu.be/ejEXJnEkBsY)
 * [A thread about some of the gears and cogs of the Unity release machine.](https://twitter.com/QAThomasNoUnity/status/1000713047995027456)
-* [Unity – generate SpriteSheets at runtime!](https://davikingcode.com/blog/unity-generate-spritesheets-at-runtime/)
-* https://github.com/unity3d-jp/MeshSync
-* [Blender Pythonでドット絵を3Dモデルに自動変換してUnityへ持っていく](https://qiita.com/ttttpzm/items/3a25d7d68c9ccd4b2605)
-* [街づくりゲームの住民管理システムを設計した話](https://qiita.com/john95206/items/968bfeefccb469a682f1)
-* [Google Spreadsheet を簡易 Webサーバーとして動かして、手軽にWebHookを受け取る方法](https://qiita.com/kunichiko/items/7f64c7c80b44b15371a3)
-* [FigmaからUnityの画面を作りたい](https://zenn.dev/happy_elements/articles/66c199160b017d)
