@@ -605,13 +605,10 @@
 * [Is Vector3.one slow in Unity?](https://va.lent.in/is-vector3-one-slow/)
 
 ## 記憶體
-* [Zero allocation code in C# and Unity](https://www.sebaslab.com/zero-allocation-code-in-unity/)
-* [Reducing Memory Usage in Unity, C# and .NET/Mono](https://andrewfray.wordpress.com/2013/02/04/reducing-memory-usage-in-unity-c-and-netmono/)
-* [C# Memory Management for Unity Developers (part 1 of 3)](https://www.gamedeveloper.com/programming/c-memory-management-for-unity-developers-part-1-of-3-)
+* [Memory usage on devices](https://docs.unity3d.com/Packages/com.unity.memoryprofiler@1.1/manual/memory-on-device.html)
 * [Unity Internals: Memory and Performance](https://www.slideshare.net/slideshow/unity-internals-memory-and-performance/35909332#6)
-* [C# memory and performance tips for Unity](https://www.gamedeveloper.com/programming/c-memory-and-performance-tips-for-unity)
-* [【求知探新】Unity中ShaderLab内存优化](https://blog.uwa4d.com/archives/2017.html)
 * [Memory allocator customization](https://docs.unity3d.com/Manual/memory-allocator-customization.html)
+* [Memory Arenas in Unity: Heap Allocation Without the GC](https://youtu.be/qIJxPAJ3R-I)
 ### String
 * [Unity 游戏的String interning优化](https://blog.uwa4d.com/archives/USparkle_String-interning.html)
 * [Unity 游戏的 string interning 优化](https://zhuanlan.zhihu.com/p/23877335)
