@@ -157,6 +157,8 @@
 * [用好Lua+Unity，让性能飞起来——Lua与C#交互篇](https://blog.uwa4d.com/archives/USparkle_Lua.html)
 * [【Unity】Lua-CSharpを使ってアドベンチャーゲームの会話機能を作ってみた](https://qiita.com/amenone_games/items/7fd5ff97df22988cc955)
 * [Lua性能优化—Lua内存优化](https://blog.uwa4d.com/archives/usparkle_luaperformance.html)
+### InjectFix
+* [InjectFix](https://github.com/Tencent/InjectFix)
 ### 其他
 * [UnityAndroidIl2cppPatchDemo](https://github.com/noodle1983/UnityAndroidIl2cppPatchDemo)
 
@@ -749,6 +751,8 @@
 * [How I use Test Driven Development to make games](https://arielcoppes.dev/2023/10/29/tdd-to-make-games.html)
 * [Unity Immediate and the Art of Automating Playthroughs](https://thegamedev.guru/unity-workflows/immediate-automated-playthroughs/)
 * [Unity Test Runnerを活用して内部品質を向上しよう](https://learning.unity3d.jp/3300/)
+* [Airtest](https://airtest.netease.com/)
+  * Python 介面不錯，但是影像識別 false negative 太高變成測試不可信任
 
 
 # Crash Handling
