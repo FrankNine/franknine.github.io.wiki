@@ -1,3 +1,7 @@
+# Profiler
+## Radeon
+* [Advanced Graphics Techniques Tutorial: "Surfing the Wave(front)s with Radeon GPU Profiler" & "Debugging and Profiling DXR & Vulkan Ray Tracing"](https://gdcvault.com/play/1025816/Advanced-Graphics-Techniques-Tutorial-Surfing)
+
 # Shader
 * [The Hidden Cost of Shader Instructions](https://interplayoflight.wordpress.com/2025/01/19/the-hidden-cost-of-shader-instructions/)
   * [不使用 atan2 Snap 45 度](https://twitter.com/iquilezles/status/1878967410272965053)
