@@ -69,8 +69,10 @@
   * [為何拆解耦合（decoupling）](https://github.com/lumpn/gamedev-workshop/blob/master/Decoupling/README-zh-TW.md)
 * [Create modular game architecture in Unity with ScriptableObjects](https://unity.com/resources/create-modular-game-architecture-with-scriptable-objects-ebook)
   * 官方 ebook
-* [Overthrowing the MonoBehaviour Tyranny in a Glorious ScriptableObject Revolution](https://youtu.be/6vmRwLYWNRo)
+* [Unite Austin 2017 - Game Architecture with Scriptable Objects](https://youtu.be/raQ3iHhE_Kk)
   * 早期代表性的演講
+* [Overthrowing the MonoBehaviour Tyranny in a Glorious ScriptableObject Revolution](https://youtu.be/6vmRwLYWNRo)
+* [Improve your Game Architecture with Scriptable Objects](https://youtu.be/bO8WOHCxPq8)
 
 ## ECS
 * 實在沒在用也被改版搞到昏頭沒有多少涉獵的資料
