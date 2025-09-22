@@ -64,7 +64,7 @@
 ## DI 不使用 Container 注入 ScriptableObject 流派
 * 不使用 Container Resolve 依賴，而是手動用 ScriptableObject 連接依賴
   * Unity 保證 Loading 時依賴會存在
-  * 可以露出傳遞的值或是事件給設計師觸發或是修改
+  * 可以露出傳遞的 值 或是 事件 給設計師觸發或是修改
 * [獨立遊戲開發者分享會191201 Part1 - 健全碼農工作坊「拆解耦合」](https://youtu.be/nTpYyQOeuXk)
   * [為何拆解耦合（decoupling）](https://github.com/lumpn/gamedev-workshop/blob/master/Decoupling/README-zh-TW.md)
 * [Create modular game architecture in Unity with ScriptableObjects](https://unity.com/resources/create-modular-game-architecture-with-scriptable-objects-ebook)
