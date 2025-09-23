@@ -295,7 +295,7 @@
 * [AssetGraph](https://docs.unity3d.com/Packages/com.unity.assetgraph@1.6/manual/index.html)
 
 ## AssetBundle 瀏覽工具
-* [AssetStudio](https://github.com/FrankNine/AssetStudio)
+* [AssetStudio](https://github.com/FrankNine/AssetStudio/tree/main)
 * [AssetBundles-Browser](https://github.com/Unity-Technologies/AssetBundles-Browser)
 
 
