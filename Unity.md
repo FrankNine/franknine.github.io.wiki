@@ -132,7 +132,7 @@
 
 # [UniTask](https://github.com/Cysharp/UniTask)
 * 現在 Async 操作的預設工具
-* 比起來 UniRx 跟 R3 太過複雜（Steam 是 Hot? Cold? 搞不清楚），所以就沒用也沒有蒐集資料了
+* 比起來 UniRx 跟 R3 太過複雜（Stream 是 Hot? Cold? 搞不清楚），所以就沒用也沒有蒐集資料了
 * [Unity - CancellationTokenの生成・使い方完全ガイド](https://yotiky.hatenablog.com/entry/unity_cancellationtoke-guide#-CancellationToken-%E3%81%AE%E7%94%9F%E6%88%90%E5%8F%96%E5%BE%97%E6%89%8B%E6%AE%B5%E5%AE%8C%E5%85%A8%E3%83%AA%E3%82%B9%E3%83%88)
   * Async 出去 CancellationToken 很重要的 
 * [Async FSM using UniTask](https://www.jussituomi.com/posts/async-fsm-unitask/)
