@@ -295,7 +295,13 @@
 * [AssetGraph](https://docs.unity3d.com/Packages/com.unity.assetgraph@1.6/manual/index.html)
 
 ## AssetBundle 瀏覽工具
-* [AssetStudio](https://github.com/FrankNine/AssetStudio/tree/main)
+* [Perfare/AssetStudio](https://github.com/Perfare/AssetStudio)
+  * [RazTools/Studio](https://github.com/RazTools/Studio) [Studio](https://gitlab.com/RazTools/Studio)
+    * [Escartem/AnimeStudio](https://github.com/Escartem/AnimeStudio)
+    * [Modder4869/StudioDev](https://github.com/Modder4869/StudioDev)
+    * [aelurum/AssetStudio](https://github.com/aelurum/AssetStudio)
+      * [FrankNine/AssetStudio](https://github.com/FrankNine/AssetStudio/tree/main)
+        * 6.2 Shader 格式 patch
 * [AssetBundles-Browser](https://github.com/Unity-Technologies/AssetBundles-Browser)
 
 
