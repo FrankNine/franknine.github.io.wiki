@@ -801,13 +801,21 @@
 
 
 # Plugin
-* [UnityDenoiserPlugin](https://github.com/guoxx/UnityDenoiserPlugin)
 * [ParticleEffectForUGUI](https://github.com/mob-sakai/ParticleEffectForUGUI)
+  * uGUI 上畫粒子
+* [Recyclable Scroll Rect](https://github.com/MdIqubal/Recyclable-Scroll-Rect)
+  * 自動重用元件的 Scroll Rect
+* [Animancer](https://kybernetik.com.au/animancer/)
+  * 使用 Playable API 的 Animator 替代
+* [BestHttp 系列](https://assetstore.unity.com/publishers/4137)
+  * UnityWebRequest 的替代，用來迴避 Unity [POST 問題](https://discussions.unity.com/t/unitywebrequest-post-url-jsondata-sending-broken-json/632685)
+* [UnityDenoiserPlugin](https://github.com/guoxx/UnityDenoiserPlugin)
 
 ## Lightmap
 * [Bakery](https://assetstore.unity.com/packages/tools/level-design/bakery-gpu-lightmapper-122218)
   * [Bakery Real-Time Preview](https://assetstore.unity.com/packages/tools/level-design/bakery-real-time-preview-164462)
 * https://x.com/guycalledfrank
+* [Manual](https://geom.io/bakery/wiki/index.php)
 
 ## WebView
 * [UniWebView](https://docs.uniwebview.com/)
