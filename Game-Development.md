@@ -150,6 +150,7 @@
 ## Steam Wishlist
 * [Indie Dev Marketing - Part 5 - How to get 10k Wishlists](https://twitter.com/sgs__games/status/1826703630969319602)
 * https://twitter.com/davidwehle/status/1836085621741555771
+* [How to get your game category on Twitch and YouTube](https://piratepr.com/treasure-trove/how-to-get-your-game-category-on-youtube-twitch)
 
 
 # 行業入門
