@@ -529,6 +529,7 @@
 * [Renderer without overdraw?](https://discussions.unity.com/t/renderer-without-overdraw/630245/10)
 
 ## CJCat
+* [MudBun: Volumetric VFX & Modeling](https://assetstore.unity.com/packages/tools/particles-effects/mudbun-volumetric-vfx-modeling-177891)
 * [High-accuracy dual contouring on the GPU](https://www.reddit.com/r/Unity3D/comments/ieenax/comment/g2fky0f/)
 * [Physics Constraints](https://github.com/TheAllenChou/unity-physics-constraints)
 
@@ -809,6 +810,10 @@
   * 使用 Playable API 的 Animator 替代
 * [BestHttp 系列](https://assetstore.unity.com/publishers/4137)
   * UnityWebRequest 的替代，用來迴避 Unity [POST 問題](https://discussions.unity.com/t/unitywebrequest-post-url-jsondata-sending-broken-json/632685)
+* https://assetstore.unity.com/publishers/14941
+  * Upscaler 集合
+* [GPU Instancer Pro](https://assetstore.unity.com/packages/tools/utilities/gpu-instancer-pro-290293)
+  * GPU Instancing 套件
 * [UnityDenoiserPlugin](https://github.com/guoxx/UnityDenoiserPlugin)
 
 ## Lightmap
