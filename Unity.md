@@ -466,6 +466,7 @@
 * [【Unityにおける大量描画のテクニック】ライフゲームタワーを使ったパフォーマンス比較](https://technote.qualiarts.jp/article/56/)
 * [【Unity】オブジェクト大量描画のスタート地点に立とう](https://zenn.dev/nigiri/articles/a94a92a3f50a2f)
 * [そろそろShaderをやるパート91 -URP編- GPU Instancingで大量に草を生やす](https://zenn.dev/kento_o/articles/4b9166e1ed5fba)
+* [在 Unity URP 打造跨平台的 GPU 程序式草地系統](https://medium.com/@pioneering_catawba_cheetah_996/%E5%9C%A8-unity-urp-%E6%89%93%E9%80%A0%E8%B7%A8%E5%B9%B3%E5%8F%B0%E7%9A%84-gpu-%E7%A8%8B%E5%BA%8F%E5%BC%8F%E8%8D%89%E5%9C%B0%E7%B3%BB%E7%B5%B1-da9a4abae8dd)
 ### Grab
 * [【Unity】オブジェクトスペースでモザイクをかける](https://qiita.com/yuri_tsukimi/items/fd43005a5c27c4628f44)
 ### 破壞
