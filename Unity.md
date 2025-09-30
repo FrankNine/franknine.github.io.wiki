@@ -319,6 +319,7 @@
 
 
 # 破解
+* [Unity Game Hacking Guide](https://github.com/imadr/Unity-game-hacking)
 * [A practical tutorial to hack (and protect) Unity games](https://www.alanzucconi.com/2015/09/02/a-practical-tutorial-to-hack-and-protect-unity-games/)
 
 ## 拆 AssetBundle
