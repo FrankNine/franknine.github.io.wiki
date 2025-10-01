@@ -11,3 +11,5 @@
     * 原來的創作者會無法以創作為生
     * 但他們還是會去創作
 * [我們用AI製作了一部電影，看起來很離譜還有點驚悚](https://www.wsj.com/video/china/zh-hant/19E65E34-82EE-4EF2-AAEE-4359F5F22E56.html)
+* [iRobot Founder: Don’t Believe The (AI & Robotics) Hype!](https://crazystupidtech.com/2025/09/29/irobot-founder-dont-believe-the-ai-robotics-hype/)
+  > The Roomba was this little disc on the floor. It didn’t promise much—you saw it and thought, that’s not going to clean the windows. But you can imagine it cleaning the floor. But the human form sort of promises it can do anything a human can. And that’s why it’s so attractive to people—it’s selling a promise that is amazing.
