@@ -269,6 +269,7 @@
 * [Unity文件、文件引用、Meta详解](https://blog.uwa4d.com/archives/USparkle_inf_UnityEngine.html)
 * [Unity插件开发基础 - 浅谈序列化系统](https://github.com/jintiao/SerializationTest/blob/master/README.md)
 * [AssetDatabase.Refresh() refresher - Unite Copenhagen](https://youtu.be/S2P9n5U9xVw)
+* [Unite Europe 2017 - How Unity's Serialization system works](https://youtu.be/N-HJvfVuKRw)
 
 ## 非 Unity 的 Serialization
 ### [MessagePack](https://github.com/MessagePack-CSharp/MessagePack-CSharp)
