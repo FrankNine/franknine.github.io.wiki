@@ -266,6 +266,7 @@
 * [What is category theory?](https://www.youtube.com/watch?v=eXBwU9ieLL0)
 * [The Mathematician's Weapon](https://www.youtube.com/watch?v=FQYOpD7tv30)
 * [Pragmatic Category Theory](https://dev.to/chshersh/pragmatic-category-theory-part-1-semigroup-intro-1ign)
+* [Category Theory Illustrated](https://abuseofnotation.github.io/category-theory-illustrated/)
 
 # Optimization
 * [Practical Optimizations - Jason Booth](https://www.youtube.com/watch?v=NAVbI1HIzCE)
