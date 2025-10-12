@@ -321,6 +321,11 @@
   * > [Twitter](https://twitter.com/aaefiikmnnnr/status/1451920480139575299)：處理器跟記憶體的速度落差越來越大，已經是以前的 400 倍差距。當初覺得 Random Access Object 造成 Cache miss 是可接受的妥協，現在是無比的浪費。後面也拋出由語言做 AoS 變 SoA 的可能
 * [Legacy • Chad Fowler](https://youtu.be/YruzQgWdv48)
 
+# 計算機結構
+* [Why do CPUs have multiple cache levels?](https://fgiesen.wordpress.com/2016/08/07/why-do-cpus-have-multiple-cache-levels/)
+* [Memory access is O(N^[1/3])](https://vitalik.eth.limo/general/2025/10/05/memory13.html)
+* [Why We Need SIMD (The Real Reason)](https://parallelprogrammer.substack.com/p/why-we-need-simd-the-real-reason)
+
 # Functional
 * [What is functional programming](https://github.com/enricopolanski/functional-programming)
 * [John Carmack on Functional Programming in C++](http://www.sevangelatos.com/john-carmack-on/)
