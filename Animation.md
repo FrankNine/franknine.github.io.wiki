@@ -15,3 +15,7 @@
 # TA
 * Toy Story 4 AI spiders
   * https://twitter.com/RassoulEdji/status/1847276092756726109
+
+# Reel
+* [Student Accomplice](https://youtu.be/Vn0QWdiWLqk)
+  * https://www.therookies.co/entries/32526
