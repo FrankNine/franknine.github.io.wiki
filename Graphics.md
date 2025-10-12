@@ -312,3 +312,19 @@
 * https://twitter.com/br00t4lism/status/1481667163031277571
 ## 創意軟體定價
 * [For-Profit (Creative) Software](https://www.youtube.com/watch?v=I4mdMMu-3fc)
+### Softimage XSI
+* 與日本業界消沉的關聯：https://twitter.com/TheCartelDel/status/1975407767709249882
+* Sonic Adventure
+  * https://twitter.com/KakarottaLeah/status/1975617367033192494
+  * https://twitter.com/KazuyukiHoshino/status/1406089115569774597
+* Silent Hill
+  * https://twitter.com/Corto10424/status/1975964010521727449
+* Klonoa 2
+  * https://twitter.com/GameAnim/status/1440707515042332675
+* Zone of the Enders
+  * https://twitter.com/GameAnim/status/1616111580315262976
+* Street Fighter IV
+  * https://twitter.com/GameAnim/status/1392292350387396608
+* Metal Gear Solid 4
+  * https://twitter.com/GameAnim/status/1134489721747386368
+ 
