@@ -610,6 +610,7 @@
 * [【Unity】Mesh Rendererから卒業して爆速パフォーマンスをゲットしよう。BatchRendererGroup 2022の詳解](https://www.infiniteloop.co.jp/tech-blog/2023/06/unity_brg_06_2023/)
 
 ## 案例
+* [《恋与深空》首次深度技术分享](https://www.youxituoluo.com/533928)
 * [Unite Europe 2017 - The AAA graphics of Spellsouls: achieving 60FPS on mobile](https://youtu.be/vJZcbscZ4-o)
 * [Why Cities: Skylines 2 performs poorly](https://blog.paavo.me/cities-skylines-2-performance/)
 * [【Unite Tokyo 2019】今すぐ現場で覚えておきたい最適化技法 ~「ゲシュタルト・オーディン」開発における最適化事例~](https://www.slideshare.net/slideshow/unite-tokyo-2019-175817968/175817968)
