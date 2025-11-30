@@ -170,6 +170,13 @@
   * TDD 對 Kent 來說比較是心理方面安定要素
   * Agile Manifesto 他參與不多，比較想命名為 Collaborative Manifesto
 
+## Martin Fowler
+* [How AI will change software engineering](https://youtu.be/CQmI4XKTa0U)
+  * AI 是組合語言到高階語言等級的改變，寫程式從 Deterministic 變成 Non-deterministic
+  * Vibe coding，不看產出結果地用 AI，移除了循環中的學習
+  * Refactor 應該小步到個別不值得做，Compose 起來有價值
+  * 工程師的價值還是在理解人並實作，AI 不會取代這點
+
 # 名人對談（戰）
 * [Is TDD Dead? - DHH vs Kent Beck - TDD or not](https://martinfowler.com/articles/is-tdd-dead/)
 * ["Clean" Code, Horrible Performance - Casey Muratori vs Uncle Bob - Is clean code bad](https://github.com/cmuratori/misc/blob/main/cleancodeqa.md)
