@@ -138,6 +138,9 @@
 * [DOS Game: Gender Wars](https://youtu.be/Bd5m6Dwj-e4)
 * [Star Command Revolution](https://youtu.be/BPBttfLpER4)
 * [Kojima and The Real Metal Gear Solid](https://www.youtube.com/watch?v=KuCRvr6R8Lc)
+* [Why Do So Many Gacha Games Pretend to Be Japanese? || The East Asian War for Soft Power](https://youtu.be/WSMl4c59I9Y)
+  * 為什麼中國跟韓國持續製造出日本風的課金遊戲
+  * 文化軟實力因為日本國力衰退出現的真空被占據
 
 
 # 音樂
