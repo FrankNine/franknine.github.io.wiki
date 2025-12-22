@@ -41,6 +41,8 @@
   * 找到硬體彩蛋
 * [So powerful, it's kind of ridiculous](https://www.abortretry.fail/p/so-powerful-its-kind-of-ridiculous)
   * 3dfx 歷史
+* https://twitter.com/dreamboum/status/2002882752094654754
+  * SCPH-1002 與 SCPH-5502 差異
 
 ## Nintendo Playstation
 * [PlayStation co-creator Ken Kutaragi has one of the fabled Nintendo PlayStation prototypes](https://twitter.com/vgc_news/status/1902728023389909315)
