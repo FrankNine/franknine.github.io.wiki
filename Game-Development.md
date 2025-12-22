@@ -201,7 +201,6 @@
 * [Bioshock Infinite 麵包小孩](https://twitter.com/direGoldfish/status/1490719398138630149)
 * [Kingdom Come: Deliverance II NPC 撿拾行為](https://twitter.com/BlueX_ow/status/1890444455028600836)
   * [玩家實驗《天國降臨：救贖2》NPC身份地位有行為差別，貴族不屑便宜貨，乞丐什麼都撿](https://www.4gamers.com.tw/news/detail/70232/-kingdom-come-deliverance-2-showing-npcs-scavenging-and-a-dev-explaining)
-* [Avalanche Studios NYC Retrospective](https://probablydance.com/2025/09/28/avalanche-studios-nyc-retrospective-an-ambitious-company-ruined-by-bad-development-practices/)
 * [A time-travelling door bug in Half Life 2](https://mastodon.gamedev.place/@TomF/115589875974658415)
   * 開發 Half Life 2 VR 時遇到 Cutscene bug，遊戲無法進行
   * 士兵的腳小指頭擋到門，但是 Build 舊的 Code 發現一樣觸發 Cutscene bug
