@@ -19,7 +19,7 @@
     * [Blocktober](Blocktober)
     * [Engine](Engine)
       * [Unity](Unity)
-    *Art
+    * Art
       * [Pixel Art](Pixel-Art)
       * [Motion Capture](Motion-Capture)
     * [Optimization](Optimization)
