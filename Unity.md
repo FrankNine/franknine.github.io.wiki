@@ -119,6 +119,9 @@
 # Burst
 * [Unity Burst - Interacting with managed code](https://blog.s-schoener.com/2024-10-28-burst-managed-code/)
 * [Burstでポータブルかつ確実にSIMD化を行うにはどうすればいいのか](https://qiita.com/Trapezoid/items/461c058a0feadb7ccefe)
+  * Intrinsics
+    * [Supercharging Mobile Performance with Arm Neon and Unity Burst Compiler](https://youtu.be/8KCq9iRbwUE)
+    * [Burst Intrinsics Common class](https://docs.unity3d.com/Packages/com.unity.burst@1.8/manual/csharp-burst-intrinsics-common.html)
 
 
 # Multi-Thread
