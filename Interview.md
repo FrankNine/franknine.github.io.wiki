@@ -12,3 +12,5 @@
 * Bruce Straley
   * [The Last of Us director explains why he left Naughty Dog](https://www.polygon.com/bruce-straley-naughty-dog-exit-interview/)
     * ‘I was working really, really hard at something that wasn’t mine.’
+* [Avalanche Studios NYC Retrospective](https://probablydance.com/2025/09/28/avalanche-studios-nyc-retrospective-an-ambitious-company-ruined-by-bad-development-practices/)
+  * Excellence is mundane.
