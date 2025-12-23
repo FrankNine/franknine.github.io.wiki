@@ -122,3 +122,6 @@
 * [how does an indie game get made?](https://youtu.be/69Ukg2BqIk0)
 * [Blizzcon 開發影像](https://www.youtube.com/c/progammer)
 * [『アビス』は、ひとつの奇跡だった──膨大な開発資料とともに『テイルズ オブ ジ アビス』開発陣に聞く、「生まれた意味を知るRPG」が生まれた理由【ゲームの企画書】](https://news.denfaminicogamer.jp/projectbook/251215a)
+* Easy Delivery Co. Devlog
+  * [Easy Delivery Co. Devlog 1 - Behind the Scenes](https://youtu.be/J9s5ziLdycQ)
+  * [Easy Delivery Co. Devlog 2 - Art Style and Scope](https://youtu.be/iK6v53sX-h8)
