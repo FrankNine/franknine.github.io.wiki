@@ -121,3 +121,4 @@
 * [Project Feline Devlog](https://youtu.be/e54VbphftBM)
 * [how does an indie game get made?](https://youtu.be/69Ukg2BqIk0)
 * [Blizzcon 開發影像](https://www.youtube.com/c/progammer)
+* [『アビス』は、ひとつの奇跡だった──膨大な開発資料とともに『テイルズ オブ ジ アビス』開発陣に聞く、「生まれた意味を知るRPG」が生まれた理由【ゲームの企画書】](https://news.denfaminicogamer.jp/projectbook/251215a)
