@@ -141,6 +141,7 @@
 * [Why Do So Many Gacha Games Pretend to Be Japanese? || The East Asian War for Soft Power](https://youtu.be/WSMl4c59I9Y)
   * 為什麼中國跟韓國持續製造出日本風的課金遊戲
   * 文化軟實力因為日本國力衰退出現的真空被占據
+* [GLaDOS Actor Reacts to Your Comments](https://youtu.be/wimXeVpT8PA)
 
 
 # 音樂
