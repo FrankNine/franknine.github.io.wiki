@@ -242,8 +242,8 @@
 ## C++
 * [EASTL -- Electronic Arts Standard Template Library](https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2007/n2271.html)
 * [ThinLTO: Scalable and Incremental Link-Time Optimization](https://youtu.be/p9nH2vZ2mNo)
-  * Link time optimization
-  * Profile data 引導 inline
+  * Link Time Optimization
+  * Profile Guided Optimization data 引導 inline
 
 ## Erlang
 * [Learn you some Erlang for great good](https://learnyousomeerlang.com/content)
