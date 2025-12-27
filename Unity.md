@@ -87,7 +87,10 @@
 * [DOTS Samples](https://github.com/Unity-Technologies/EntityComponentSystemSamples)
   * [Misconceptions about DOTS and Entities](https://docs.google.com/document/d/18hFIQipNxTsKsWk9eRroRwkGgswWs6m40X8N4Kkjhy4)
   * [Performance checklist](https://docs.google.com/document/d/1QQZz6xzmWpe6NMdL3t2o7RXmya6UFyl_Xgo3KPfGxzQ)
-
+* [Using DOTS to optimize GameObject gameplay: A case study from Survival Kids](https://youtu.be/ZkvK0mX-id4)
+  * Manually call update function, Sort Update type
+  * 在 Worker 上計算 Transform 量，Main thread Apply
+  * Worker 上維護 KD-Tree
 
 # C#
 * [Custom == operator, should we keep it?](https://unity.com/blog/engine-platform/custom-operator-should-we-keep-it)
