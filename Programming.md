@@ -227,7 +227,7 @@
 ## Python
 * [Python Tutor code visualizer](https://pythontutor.com/visualize.html)
 * [What the f*ck Python!](https://colab.research.google.com/github/satwikkansal/wtfpython/blob/master/irrelevant/wtf.ipynb)
-* [Using Python for Scripting](https://hypirion.com/musings/use-python-for-scripting)
+* [Using Python for Scripting](https://news.ycombinator.com/item?id=46189962)
 
 ## Kotlin
 * [Kotlin DSL: A smart way to describe](https://engineering.linecorp.com/zh-hant/blog/kotlin-dsl-at-jcconf-2022)
