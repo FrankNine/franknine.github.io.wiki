@@ -236,6 +236,9 @@
 ## C
 * [How I program C](https://youtu.be/443UNeGrFoM)
 * [comp.lang.c Frequently Asked Questions](https://c-faq.com/)
+* [I've been writing ring buffers wrong all these years](https://www.snellman.net/blog/archive/2016-12-13-ring-buffers/)
+  * Power of 2
+  * Int overflow
 
 ## C#
 * [Deep .NET: Writing async/await from scratch in C# with Stephen Toub and Scott Hanselman](https://youtu.be/R-z2Hv-7nxk)
