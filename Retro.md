@@ -65,6 +65,7 @@
 * [Fin Fin, the 1996 Voice-Activated Virtual Pet for PCs](https://youtu.be/U0vm-BOKzlI)
 * [Bogus Software](https://minesweepergame.com/history/bogus-software.php)
   * Windows 小遊戲開發團隊
+* [The Rise of Computer Games, Part I: Adventure](https://technicshistory.com/2025/12/13/the-rise-of-computer-games-part-i-adventure/)
 
 
 # Speed Run
