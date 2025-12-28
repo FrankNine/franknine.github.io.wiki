@@ -285,6 +285,8 @@
 ### FlexBuffers
 * [FlexBuffers for Unity3D](https://mzaks.medium.com/flexbuffers-for-unity3d-4d1ab5c53fbe)
 
+# AssetDatabase
+* [Changes to Assetdatabase APIs](https://discussions.unity.com/t/changes-to-assetdatabase-apis-when-called-during-import/1689358)
 
 # AssetBundle
 * [AssetBundle fundamentals](https://learn.unity.com/tutorial/assets-resources-and-assetbundles#5c7f8528edbc2a002053b5a8)
