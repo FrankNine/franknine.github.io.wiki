@@ -21,5 +21,7 @@
 ## Dead Space
 * https://twitter.com/deadspace/status/1737525812927373463
 * https://twitter.com/deadspace/status/1727008979254218983
+## Assassin's Creed Unity
+* https://twitter.com/assassinscreed/status/1987580950822207701
 # 其他
 * [震惊！机器人的剩蛋攻势](https://www.bilibili.com/video/BV1FNBDBiEM3)
