@@ -20,7 +20,9 @@
     * 幾乎喪失視力
     * 2020 生大病後對於製作作品的急切
     * [小島秀夫：「我想在創作過程中死去。」](https://www.gq.com.tw/article/gq-hype%E5%B0%8F%E5%B3%B6%E7%A7%80%E5%A4%AB)
-* [Final Fantasy 35 週年訪談](https://www.youtube.com/watch?v=HgngEQOFcWs)
+  * [Hideo Kojima Answers Hideo Kojima Questions](https://youtu.be/02Ah5VQrzvA)
+  * [小島秀夫的10件人生必備品](https://youtu.be/T_e1KkKwdMk)
+* [Final Fantasy 35 週年訪談](https://youtu.be/HgngEQOFcWs)
   * 坂口確認了 Final Fantasy 是先想好要 FF 的縮寫（模仿 DQ）然後湊字出來的，本來想用 Fighting Fantasy 但已經被 [占用](https://en.wikipedia.org/wiki/Fighting_Fantasy)。最後想不出來採用 Final Fantasy。
   * 因為有學生粉絲問說是不是「最終幻想」的意思，坂口不戳破導致這個版本流傳
 * [Avalanche Studios NYC Retrospective](https://probablydance.com/2025/09/28/avalanche-studios-nyc-retrospective-an-ambitious-company-ruined-by-bad-development-practices/)
