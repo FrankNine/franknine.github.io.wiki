@@ -684,6 +684,9 @@
 * [GraphicsStateCollectionについて](https://note.com/wotakuro/n/n98ff2da237f9)
 * [Scriptable Shader Variant Stripping：Reduce 80% Build Time – 可編程著色器變體剔除：減少 80% 建置時間](https://tedsieblog.wordpress.com/2019/09/18/scriptable_shader_variant_stripping/)
 * [一种Shader变体收集和打包编译优化的思路](https://github.com/lujian101/ShaderVariantCollector/blob/master/readme.md)
+### LoD
+* [HLODSystem](https://github.com/Unity-Technologies/HLODSystem/)
+  * [Draw Call Reducer (HLOD) | Unity Tutorial](https://youtu.be/f6KaJHUfE2M)
 
 ## Audio
 * [Unity Audio Import Optimisation - getting more BAM for your RAM](https://www.gamedeveloper.com/audio/unity-audio-import-optimisation---getting-more-bam-for-your-ram)
