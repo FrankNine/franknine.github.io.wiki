@@ -609,6 +609,7 @@
 
 ## 演講
 * [Advanced performance tips and tricks from a Unity consultant | Unite 2025](https://youtu.be/wCPDgyR0nSc)
+* [Performance tips & tricks from a Unity consultant | Unite 2024](https://youtu.be/CmD8MVGkDxQ)
 * [Unite 2016 - Let's Talk (Content) Optimization](https://youtu.be/n-oZa4Fb12U)
 * [Unite 2016 - Tools, Tricks and Technologies for Reaching Stutter Free 60 FPS in INSIDE](https://youtu.be/mQ2KTRn4BMI)
 * [Unite Europe 2016 - Optimizing Mobile Applications](https://youtu.be/j4YAY36xjwE)
