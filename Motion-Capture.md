@@ -23,5 +23,7 @@
 * https://twitter.com/deadspace/status/1727008979254218983
 ## Assassin's Creed Unity
 * https://twitter.com/assassinscreed/status/1987580950822207701
+## 鳴潮
+* https://twitter.com/xixiyusakana/status/1981173961645052175
 # 其他
 * [震惊！机器人的剩蛋攻势](https://www.bilibili.com/video/BV1FNBDBiEM3)
