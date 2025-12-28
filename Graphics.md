@@ -90,6 +90,7 @@
 * [Vulkan Tutorial](https://vulkan-tutorial.com/Introduction)
 * [API without Secrets: Introduction to Vulkan* Part 1: The Beginning](https://www.intel.com/content/www/us/en/developer/articles/training/api-without-secrets-introduction-to-vulkan-part-1.html)
 * [What is the difference between framebuffer and image in Vulkan?](https://stackoverflow.com/questions/39557141/what-is-the-difference-between-framebuffer-and-image-in-vulkan)
+* [How I learned Vulkan and wrote a small game engine with it](https://edw.is/learning-vulkan/)
 
 
 # 數學
