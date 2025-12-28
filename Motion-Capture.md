@@ -21,3 +21,5 @@
 ## Dead Space
 * https://twitter.com/deadspace/status/1737525812927373463
 * https://twitter.com/deadspace/status/1727008979254218983
+# 其他
+* [震惊！机器人的剩蛋攻势](https://www.bilibili.com/video/BV1FNBDBiEM3)
