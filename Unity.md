@@ -276,7 +276,6 @@
 * [Asset、Object 與序列化](https://www.chunfuchao.com/posts/assets-resources-and-assetbundles/)
 * [Unity文件、文件引用、Meta详解](https://blog.uwa4d.com/archives/USparkle_inf_UnityEngine.html)
 * [Unity插件开发基础 - 浅谈序列化系统](https://github.com/jintiao/SerializationTest/blob/master/README.md)
-* [AssetDatabase.Refresh() refresher - Unite Copenhagen](https://youtu.be/S2P9n5U9xVw)
 * [Unite Europe 2017 - How Unity's Serialization system works](https://youtu.be/N-HJvfVuKRw)
 
 ## 非 Unity 的 Serialization
@@ -287,6 +286,7 @@
 
 # AssetDatabase
 * [Changes to Assetdatabase APIs](https://discussions.unity.com/t/changes-to-assetdatabase-apis-when-called-during-import/1689358)
+* [AssetDatabase.Refresh() refresher - Unite Copenhagen](https://youtu.be/S2P9n5U9xVw)
 
 # AssetBundle
 * [AssetBundle fundamentals](https://learn.unity.com/tutorial/assets-resources-and-assetbundles#5c7f8528edbc2a002053b5a8)
