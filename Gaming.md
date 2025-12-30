@@ -114,6 +114,7 @@
   * 為什麼中國跟韓國持續製造出日本風的課金遊戲
   * 文化軟實力因為日本國力衰退出現的真空被占據
 * [GLaDOS Actor Reacts to Your Comments](https://youtu.be/wimXeVpT8PA)
+* [All Delisted Steam Games](https://delistedgames.com/all-delisted-steam-games/)
 
 
 # 音樂
