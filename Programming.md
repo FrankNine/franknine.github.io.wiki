@@ -177,6 +177,9 @@
   * Refactor 應該小步到個別不值得做，Compose 起來有價值
   * 工程師的價值還是在理解人並實作，AI 不會取代這點
 
+## Bryan Cantrill
+* [The history of servers, the cloud, and what’s next](https://youtu.be/Kn_P9nG0zsA)
+
 # 名人對談（戰）
 * [Is TDD Dead? - DHH vs Kent Beck - TDD or not](https://martinfowler.com/articles/is-tdd-dead/)
 * ["Clean" Code, Horrible Performance - Casey Muratori vs Uncle Bob - Is clean code bad](https://github.com/cmuratori/misc/blob/main/cleancodeqa.md)
