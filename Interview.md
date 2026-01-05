@@ -10,6 +10,14 @@
     * [The Most Dangerous Gamer](https://www.theatlantic.com/magazine/archive/2012/05/the-most-dangerous-gamer/308928/)
       * [最危险的游戏开发者：对话 Jonathan Blow](https://indienova.com/indie-game-news/the-most-dangerous-gamer/)
         * > 探索之路把你带离了人群，在这条路上走得越远，你与他人之间的距离就愈发遥远，世间就越不能理解你的所想所为。当你终于意识到真相时才发现，真相就是你所寻求的东西带来了毁灭性的后果，它们像原子弹一样，彻底毁了你的人生。
+  * Order of the Sinking Star
+    * [Why Jonathan Blow Spent 10 Years On One Game, Writing A New Language & Engine](https://youtu.be/yNdRv5LFuQk)
+      * 約 10 全職 10 兼職，加不定人數外包
+      * Burn Rate 在 1.8M 到 4.4M 之間，平均約 3M 跑了九年
+      * Braid 成本約 220,000
+      * Witness 上市銷量 PC 跟主機約 1:1，之後 Steam 維持比較好
+      * Quake 1 引擎 License Fee 約 500,000
+      * 之後 Jai 寫的引擎會 Open Source
 * Ken Levine
   * [Ken Levine and the Infinite Idaho](https://www.polygon.com/features/2013/1/10/3853198/ken-levine-bioshock-infinite-vgas/)
 * Bruce Straley
