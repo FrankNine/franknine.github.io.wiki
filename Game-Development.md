@@ -156,7 +156,7 @@
 
 # 行業入門
 * [Make and release lots of small games before making a big one](https://tylerglaiel.substack.com/p/make-and-release-lots-of-small-games)
-
+* [15 Years of Indie Dev In 4 Bits of Advice](https://www.pentadact.com/2026-01-08-15-years-of-indie-dev-in-4-bits-of-advice/)
 
 # Burnout
 * [Occupational Burnout in Games: Causes, Impact, and Solutions](https://youtu.be/xvAS6Req0q8)
