@@ -252,6 +252,9 @@
   * Link Time Optimization
   * Profile Guided Optimization data 引導 inline
 
+## LLVM
+* [From Swift to Mojo and high-performance AI Engineering with Chris Lattner](https://youtu.be/Fxp3131i1yE)
+
 ## Erlang
 * [Learn you some Erlang for great good](https://learnyousomeerlang.com/content)
 
