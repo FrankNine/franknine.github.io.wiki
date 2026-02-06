@@ -126,3 +126,4 @@
   * [Easy Delivery Co. Devlog 1 - Behind the Scenes](https://youtu.be/J9s5ziLdycQ)
   * [Easy Delivery Co. Devlog 2 - Art Style and Scope](https://youtu.be/iK6v53sX-h8)
     * [Blockbench](https://www.blockbench.net/)
+* [知識アンロック系パズルゲーム『Öoo』の講演](https://gamemakers.jp/article/2026_02_06_130389/)
