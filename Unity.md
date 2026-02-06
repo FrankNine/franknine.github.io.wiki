@@ -600,6 +600,9 @@
 * [Unityで物理演算ゲームの作り方](https://qiita.com/divideby_zero/items/491d18cbc91d7fabd700)
 * [The Fundamentals of Unity 2D colliders](https://diegogiacomelli.com.br/the-fundamentals-of-unity-2d-colliders/)
 
+# Video
+* [【Unity】VideoPlayerで発生するメモリリークを徹底検証してみた](https://qiita.com/marcy_st_tech/items/0301198f39167df0a6b4)
+
 # 數學
 ## Quaternion
 * [【Unity】面に対象なクォータニオンを求める](https://nekojara.city/unity-quaternion-reflect)
