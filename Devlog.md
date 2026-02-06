@@ -1,6 +1,7 @@
 # 開發日誌 Devlog
 * Lucas Pope
   * [Topic: Return of the Obra Dinn [Releasing Oct 18]](https://forums.tigsource.com/index.php?topic=40832)
+    * [Return of the Obra Dinn - Narrated Modeling Mega Timelapse](https://youtu.be/90vqCKEEj3s)
   * [Topic: Papers, Please [Available 8/8]](https://forums.tigsource.com/index.php?topic=29750)
     * [Localizing Papers, Please](https://dukope.tumblr.com/post/83177288060/localizing-papers-please-papers-please-was)
   * [Mars After Midnight](https://dukope.itch.io/mars-after-midnight/devlog/506740/sound-design)
