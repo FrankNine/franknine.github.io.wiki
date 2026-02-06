@@ -217,7 +217,12 @@
 
 
 # Smearing
-* [how Overwatch broke everything to animate its characters](https://www.youtube.com/watch?v=CQ0YSQFDLLw)
+* [how Overwatch broke everything to animate its characters](https://youtu.be/CQ0YSQFDLLw)
+
+
+# Dithering
+* [Ditherpunk — The article I wish I had about monochrome image dithering](https://surma.dev/things/ditherpunk/)
+* [Return of the Obra Dinn](https://forums.tigsource.com/index.php?topic=40832.msg1363742#msg1363742)
 
 
 # Optimization
