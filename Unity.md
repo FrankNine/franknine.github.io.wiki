@@ -406,6 +406,7 @@
 * Renderer C++ 介面
 * [Native plug-in API for graphics and rendering](https://docs.unity3d.com/Manual/low-level-native-plugin-rendering-extensions.html)
 * [Native code (C++) rendering plugin example for Unity](https://github.com/Unity-Technologies/NativeRenderingPlugin)
+* [DX12 Bindless Plugin for Unity3D](https://github.com/Meetem/DX12BindlessUnity)
 * [在Unity中使用NativePlugin接入移动端Vulkan光追RayQuery](https://zhuanlan.zhihu.com/p/25578376917)
   * [Unity Ray Tracing Plugin](https://github.com/afuzzyllama/UnityRayTracingPlugin)
 
