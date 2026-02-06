@@ -416,6 +416,7 @@
 * [Unity6からRenderGraphを使いこなそう ー 基本機能編](https://blog.sge-coretech.com/entry/2024/06/04/171757)
 * [サイバーエージェントSGEコア技術本部、Unity 6.3のRenderGraph新機能・変更点をブログにて紹介](https://gamemakers.jp/article/2026_01_30_129836/)
   * [RenderGraph](https://blog.sge-coretech.com/archive/category/RenderGraph)
+* [Unity 6 Render Graph入門～Render Graphの仕組みと簡単なポストプロセス実装～](https://github.com/CyberAgentGameEntertainment/RenderGraphTutorial)
 * [Custom Renderer Features](https://www.cyanilux.com/tutorials/custom-renderer-features/?tab=Unity6)
 
 
