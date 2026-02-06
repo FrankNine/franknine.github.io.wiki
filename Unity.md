@@ -511,6 +511,8 @@
 ### Cluster Renderer
 * [【渲染流程】Cluster_Unity实现详解三GpuDriven](https://zhuanlan.zhihu.com/p/72747058)
 ### Decal
+* Screen Space vs DBuffer (需要 Normal Pass)
+* [Decal Renderer Feature](https://docs.unity3d.com/Packages/com.unity.render-pipelines.universal@12.0/manual/renderer-feature-decal.html)
 * [UnityURP-Unlit ScreenSpaceDecal Shader](https://github.com/ColinLeung-NiloCat/UnityURPUnlitScreenSpaceDecalShader)
 * [【URP】屏幕空间贴花（ScreenSpaceDecal）学习笔记](https://zhuanlan.zhihu.com/p/361927374)
 * [關於Unity Project Decal的做法分析](https://makedreamvsogre.blogspot.com/2019/07/unity-project-decal.html)
