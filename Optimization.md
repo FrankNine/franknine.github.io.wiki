@@ -1,3 +1,5 @@
+* [How to optimize (almost) anything](https://youtu.be/phbaxNPJxss)
+
 # Profiler
 ## Radeon
 * [Advanced Graphics Techniques Tutorial: "Surfing the Wave(front)s with Radeon GPU Profiler" & "Debugging and Profiling DXR & Vulkan Ray Tracing"](https://gdcvault.com/play/1025816/Advanced-Graphics-Techniques-Tutorial-Surfing)
