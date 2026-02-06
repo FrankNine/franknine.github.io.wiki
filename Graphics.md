@@ -237,7 +237,6 @@
 
 
 # Optimization
-* [How to optimize (almost) anything](https://youtu.be/phbaxNPJxss)
 * [Branching on a GPU](https://medium.com/@jasonbooth_86226/branching-on-a-gpu-18bfc83694f2)
 
 
