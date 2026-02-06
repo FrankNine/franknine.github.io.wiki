@@ -223,6 +223,7 @@
 * [【Unity】Input Systemからマウスカーソルを操作する](https://nekojara.city/unity-input-system-virtual-mouse)
 * [【Unity】Input SystemのAxis／Vector系Compositeのモードによる挙動の違い](https://nekojara.city/unity-input-system-axis-vector-composite)
 * [【Unity】Input Systemでキーコンフィグを実装する](https://nekojara.city/unity-input-system-rebinding)
+* [【Unity】Input Systemのボタンがデジタル入力か否かを調べる](https://nekojara.city/unity-input-system-control-format)
 
 
 # Character Controller
