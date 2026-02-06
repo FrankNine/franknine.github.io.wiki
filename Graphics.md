@@ -34,6 +34,7 @@
 
 
 # GPU
+* [No Graphics API](https://www.sebastianaaltonen.com/blog/no-graphics-api)
 * [Arm Mali GPU Training Series](https://www.youtube.com/watch?v=tnR4mExVClY&list=PLKjl7IFAwc4QUTejaX2vpIwXstbgf8Ik7)
   * 有中文字幕 by Owen
 * [A trip through the Graphics Pipeline 2011](https://fgiesen.wordpress.com/2011/07/09/a-trip-through-the-graphics-pipeline-2011-index/)
