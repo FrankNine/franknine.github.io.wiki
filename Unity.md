@@ -511,10 +511,12 @@
 ### Cluster Renderer
 * [【渲染流程】Cluster_Unity实现详解三GpuDriven](https://zhuanlan.zhihu.com/p/72747058)
 ### Decal
+* [UnityURP-Unlit ScreenSpaceDecal Shader](https://github.com/ColinLeung-NiloCat/UnityURPUnlitScreenSpaceDecalShader)
+* [【URP】屏幕空间贴花（ScreenSpaceDecal）学习笔记](https://zhuanlan.zhihu.com/p/361927374)
 * [關於Unity Project Decal的做法分析](https://makedreamvsogre.blogspot.com/2019/07/unity-project-decal.html)
 ### Lightmap
 * [GPU Lightmapper: A Technical Deep Dive](https://unity.com/blog/technology/gpu-lightmapper-a-technical-deep-dive)
-  * 以經被 Unity 放生，留作紀錄
+  * 已經被 Unity 放生，留作紀錄
 ### Isometric
 * [Isometric 2D environments with Tilemap](https://unity.com/blog/engine-platform/isometric-2d-environments-with-tilemap)
 ### Pixel Perfect
