@@ -236,6 +236,10 @@
 * [Branching on a GPU](https://medium.com/@jasonbooth_86226/branching-on-a-gpu-18bfc83694f2)
 
 
+# Debugging
+* [Shader To Human (S2H) - HLSL/GLSL library for debugging shaders](https://github.com/electronicarts/ShaderToHuman)
+
+
 # Radiance Cascades
 * [Fundamentals of Radiance Cascades](https://m4xc.dev/articles/fundamental-rc/)
 * [Guest: Radiance Cascades](https://mini.gmshaders.com/p/radiance-cascades)
