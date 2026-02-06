@@ -265,6 +265,10 @@
 * [Walking Dead](https://twitter.com/boundarybreak/status/1949170064994824327)
 
 
+# Blur
+* [Video Game Blurs (and how the best one works)](https://blog.frost.kiwi/dual-kawase/)
+
+
 # 手作
 ## Rasterizer
 * [Tiny Renderer or how OpenGL works](https://github.com/ssloy/tinyrenderer/wiki/Lesson-0:-getting-started)
