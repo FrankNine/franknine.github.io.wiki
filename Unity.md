@@ -443,6 +443,8 @@
 * [Photoshop Blend Modes Without Backbuffer Copy](https://www.elopezr.com/photoshop-blend-modes-in-unity/)
 ### 水面
 * [Dynamic flowing foam in Unity](https://medium.com/@jmprocco/dynamic-flowing-foam-in-unity-11811775043e)
+### 頭髮
+* [runevision/HairShader](https://github.com/runevision/HairShader)
 ### 傳送門
 * [Stencil Portal in Unity — VFX Breakdown](https://shahriyarshahrabi.medium.com/stencil-portal-in-unity-vfx-breakdown-3dd76b60ad07)
 ### Outline
