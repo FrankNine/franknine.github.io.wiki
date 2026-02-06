@@ -89,6 +89,7 @@
 * [The Book of Shaders](https://thebookofshaders.com/)
 * [The Illusion of Motion: Making Magic with Textures in the Vertex Shader](https://youtu.be/EUTE1SoOGrk)
 * [Shader Fundamentals - Normal Mapping](https://youtu.be/6_-NNKc4lrk)
+* [Shaders](https://www.makingsoftware.com/chapters/shaders)
 * [Removing Banding in Linelight](https://pixelmager.github.io/linelight/banding)
   * 蓄意加入 Noise
 
