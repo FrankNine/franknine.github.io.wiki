@@ -920,6 +920,7 @@
 * Re:Dive 制作事例 ～UIを高速かつ高品質に作るためのプロトタイプ開発のススメ！
   * https://tech.cygames.co.jp/archives/3141/
   * https://jp.gamesindustry.biz/article/1808/18082801/
+* [作家性を拡張する技術ドリブンの開発スタイル『Dreams of Another』](https://cgworld.jp/article/202601-cgw329-dreams.html)
 
 ## MiHoYo
   * [From mobile to high-end PC: Achieving high quality anime style rendering on Unity](https://youtu.be/egHSE0dpWRw)
