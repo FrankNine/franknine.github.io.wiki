@@ -17,6 +17,7 @@
 
 # Conference
 * [Graphics Programming Conference](https://graphicsprogrammingconference.com/archive/)
+* [SIGGRAPH 2025 Course: Physically Based Shading in Theory and Practice](https://blog.selfshadow.com/publications/s2025-shading-course/)
 
 
 # 教學作家
