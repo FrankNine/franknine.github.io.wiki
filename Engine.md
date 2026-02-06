@@ -25,6 +25,9 @@
 ## WASM
 * [Porting Terraria and Celeste to WebAssembly](https://velzie.rip/blog/celeste-wasm)
 
+# Conference
+* [Rendering Engine Architecture Conference](https://www.youtube.com/@renderingenginearchitectur3543)
+
 # Timestep
 * [Fix Your Timestep!](https://gafferongames.com/post/fix_your_timestep/)
 * [How to make your game run at 60fps](https://medium.com/@tglaiel/how-to-make-your-game-run-at-60fps-24c61210fe75)
