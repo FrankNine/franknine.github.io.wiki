@@ -406,10 +406,12 @@
 * [Shader input](https://docs.unity3d.com/Manual/writing-shader-shader-input.html)
 * [Creating Assets with Photogrammetry using a rotating surface](https://docs.unity3d.com/2019.3/Documentation/uploads/ExpertGuides/Creating_Assets_with_Photogrammetry_using_a_rotating_surface.pdf)
 
-## Render Graph
-* [Custom Renderer Features](https://www.cyanilux.com/tutorials/custom-renderer-features/?tab=Unity6)
+## SRP Render Graph
 * [Unity6からRenderGraphを使いこなそう ー 基本機能編](https://blog.sge-coretech.com/entry/2024/06/04/171757)
-* [超基本編】URPを拡張する方法（RenderGraph版）](https://shibuya24.info/entry/unity-urp-add-pass-rendergraph)
+* [サイバーエージェントSGEコア技術本部、Unity 6.3のRenderGraph新機能・変更点をブログにて紹介](https://gamemakers.jp/article/2026_01_30_129836/)
+  * [RenderGraph](https://blog.sge-coretech.com/archive/category/RenderGraph)
+* [Custom Renderer Features](https://www.cyanilux.com/tutorials/custom-renderer-features/?tab=Unity6)
+
 
 ## 效果
 * 實在太多了
