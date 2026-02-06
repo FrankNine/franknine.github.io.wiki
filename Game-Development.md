@@ -46,6 +46,10 @@
 ## 關卡設計
 * [The Hows and Whys of Level Design](http://www.hourences.com/product/the-hows-and-whys-of-level-design-2/)
 * [The Level Design Book](https://book.leveldesignbook.com/)
+## 數值設計
+* [The Math of Idle Games, Part I](https://www.sirpinski.com/the-math-of-idle-games-part-i/)
+* [The Math of Idle Games, Part II](https://www.sirpinski.com/the-math-of-idle-games-part-ii/)
+* [The Math of Idle Games, Part III](https://www.sirpinski.com/the-math-of-idle-games-part-iii/)
 
 
 # 自動化測試
