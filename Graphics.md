@@ -225,6 +225,8 @@
 
 
 # Dithering
+* [Dithering Part 1](https://visualrambling.space/dithering-part-1/)
+* [Dithering Part 2](https://visualrambling.space/dithering-part-2/)
 * [Ditherpunk — The article I wish I had about monochrome image dithering](https://surma.dev/things/ditherpunk/)
 * [Return of the Obra Dinn](https://forums.tigsource.com/index.php?topic=40832.msg1363742#msg1363742)
 
