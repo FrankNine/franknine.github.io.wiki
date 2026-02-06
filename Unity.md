@@ -208,6 +208,7 @@
 # UI
 * [Unity Won't Fix Their UI - So I Will.](https://youtu.be/cA_wyf6kjHs)
 * [Unity UGUI —— 鼠标穿透UI问题（Unity官方的解决方法）](https://www.cnblogs.com/fly-100/p/4570366.html)
+* [Unity uGUI アドバンスド・リファレンス](https://github.com/heppoko/Unity_uGUI_Advance_Reference)
 * [UnityのuGUIのレイアウト調整機能について解説してみる（RectTransform入門）](https://tsubakit1.hateblo.jp/entry/2014/12/19/033946)
 * [Unity项目中UI同学需知的程序相关要点](https://www.jianshu.com/p/5a11073e2b77)
 * [Unity UI Best Practices](https://discussions.unity.com/t/unity-ui-best-practices/573484)
@@ -696,6 +697,7 @@
 * [UnityでRenderTextureのコピーを爆速にしたい件](https://qiita.com/ogix/items/f0d799da2ca16805acf8)
 * [【Unity】モバイルアプリ上で GPU 負荷を計測する](https://qiita.com/mao_/items/3b531d17cacb86036b7f)
 ### Batching
+* [Optimize Rendering Performance with Unity’s Batching Techniques](https://learn.unity.com/tutorial/6751b319edbc2a03420a097f)
 * [Unity Draw Call Batching: The Ultimate Guide [2021]](https://thegamedev.guru/unity-performance/draw-call-optimization/)
 * [Dynamic Batching Vertex Limit](https://discussions.unity.com/t/dynamic-batching-vertex-limit/56927)
 ### Shader Variant
