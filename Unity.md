@@ -835,6 +835,7 @@
 * [RaycastCommand](https://docs.unity3d.com/ScriptReference/RaycastCommand.html)
 * [AssetModificationProcessor](https://docs.unity3d.com/ScriptReference/AssetModificationProcessor.html)
 * [ShaderVariantCollection.WarmUp](https://docs.unity3d.com/ScriptReference/ShaderVariantCollection.WarmUp.html)
+* [IAnimationClipSource](https://qiita.com/nemuke_cs/items/307b277b9202ab553bc2)
 
 
 # Script
