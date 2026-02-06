@@ -50,6 +50,8 @@
 
 
 # 個別遊戲
+* ベヨネッタのデザイン：モーション
+  * https://www.platinumgames.co.jp/dev-bayonetta/article/23
 * Balatro
   * https://twitter.com/LocalThunk/status/1811781611542687859
 * Expedition 33
