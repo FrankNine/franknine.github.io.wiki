@@ -897,6 +897,7 @@
 
 # 案例
 * [《恋与深空》首次深度技术分享](https://www.youxituoluo.com/533928)
+* [Arknights: Endfield Performance Review](https://youtu.be/OyAOvOnE8Zg)
 * [Unity Creator Spotlight](https://www.youtube.com/playlist?list=PLX2vGYjWbI0S44qONl7OmB5tpq1YaFN8F)
   * [The Art of Outer Wilds | Unity Creator Spotlight](https://youtu.be/Ww12q6HsmJA)
 * [『ドラゴンクエストモンスターズ３』で実践された、多種・大量の3Dキャラクターを制作するための工夫。鍵は「仕様の共通化」と「自動化」にあり](https://unity3d.jp/game/dragonquest-monsters-3/)
