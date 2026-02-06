@@ -397,7 +397,9 @@
 # Rendering
 ## NativeRenderingPlugin
 * Renderer C++ 介面
+* [Native plug-in API for graphics and rendering](https://docs.unity3d.com/Manual/low-level-native-plugin-rendering-extensions.html)
 * [Native code (C++) rendering plugin example for Unity](https://github.com/Unity-Technologies/NativeRenderingPlugin)
+* [Unity Ray Tracing Plugin](https://github.com/afuzzyllama/UnityRayTracingPlugin)
 
 ## Shader
 * [HLSL shader examples in the Built-in Render Pipeline](https://docs.unity3d.com/Manual/built-in-shader-examples.html)
