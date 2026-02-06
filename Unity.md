@@ -101,6 +101,10 @@
   * 條件編譯 Code 的資料，C# 原有 Conditional attribute 可使用
 * [Understanding C# Struct All Things](https://learning.unity3d.jp/3305/)
   * [【Unite Tokyo 2019】Understanding C# Struct All Things](https://www.slideshare.net/slideshow/unite-tokyo-2019understanding-c-struct-all-things/176223456)
+## Mono
+* [Unity's Mono problem: Why your C# code runs slower than it should](https://marekfiser.com/blog/mono-vs-dot-net-in-unity/)
+  * 最新的 Mono 跟 Unity Mono 效能有數倍差距
+  * [HackerNews](https://news.ycombinator.com/item?id=46418711)
 
 
 # IL2CPP
