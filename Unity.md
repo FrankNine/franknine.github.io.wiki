@@ -666,6 +666,7 @@
 ## Profiler
 * [Jobs Profiler](https://docs.unity3d.com/Packages/com.unity.jobsprofiler@0.0/manual/jobs-profiler-introduction.html)
 * [Profile Analyzer](https://docs.unity3d.com/Packages/com.unity.performance.profile-analyzer@0.4/manual/profiler-analyzer-window.html)
+* [Selective Profiling for Unity](https://github.com/needle-tools/selective-profiling)
 * [使用Simpleperf进行Unity Android性能分析](https://web.archive.org/web/20190322091114/https://www.dpull.com/blog/2018-02-22-simpleperf)
 * [Update for Frame Timing Manager](https://discussions.unity.com/t/update-for-frame-timing-manager/860718)
 ### Xcode Instruments
