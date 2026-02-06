@@ -170,6 +170,10 @@
 * [Modifying the Projection Matrix to Perform Oblique Near-Plane Clipping](https://terathon.com/blog/oblique-clipping.html)
 
 
+# Retro
+* [Retro Shaders Pro - A Technical Breakdown](https://danielilett.com/2026-01-27-article-retro-1-5-1-update/)
+
+
 # Order-Independent Transparency
 * [Implementing Order-Independent Transparency](https://osor.io/OIT)
 
