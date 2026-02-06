@@ -519,6 +519,8 @@
 ### Lightmap
 * [GPU Lightmapper: A Technical Deep Dive](https://unity.com/blog/technology/gpu-lightmapper-a-technical-deep-dive)
   * 已經被 Unity 放生，留作紀錄
+  * [RadeonRays](https://gpuopen.com/radeon-rays/)
+    * [RadeonRaysContext](https://docs.unity3d.com/6000.5/Documentation/ScriptReference/LightTransport.RadeonRaysContext.html)
 ### Isometric
 * [Isometric 2D environments with Tilemap](https://unity.com/blog/engine-platform/isometric-2d-environments-with-tilemap)
 ### Pixel Perfect
