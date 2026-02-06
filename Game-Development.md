@@ -213,6 +213,7 @@
 * [OuterWorlds 隨機同伴死亡 Bug](https://twitter.com/_taylorswope/status/1205252729917980678)
   * NPC 進入爬梯動畫後主角進入對話，造成無限爬梯行為，然後墜落死亡
 * [世紀帝國的多國語音](https://twitter.com/sandyofcthulhu/status/2017360788185391389)
+* [MicroProse IPO，現金流思路衝突](https://twitter.com/sandyofcthulhu/status/1979942914055872820)
 
 
 # Wave Function Collapse
