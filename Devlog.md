@@ -55,6 +55,7 @@
 * Ghost of Yōtei
   * [《羊蹄山戰鬼》取材之旅系列文](https://blog.zh-hant.playstation.com/2025/05/16/20250516-goy/)
   * [為《羊蹄山戰鬼》學習文化](https://blog.zh-hant.playstation.com/2025/06/19/20250619-goy/)
+  * [Ghost of Yōtei – tech deep dive](https://blog.playstation.com/2025/10/23/ghost-of-yotei-tech-deep-dive/)
 * Hi-Fi RUSH
   * [『Hi-Fi RUSH』のリズムアクションはどうやって生まれたのか！？ | UNREAL FEST 2023 TOKYO](https://youtu.be/seX058XBh-w)
   * [『Hi-Fi RUSH』開発事例 グラフィックスと最適化紹介 | UNREAL FEST 2023 TOKYO](https://youtu.be/gb7qXLnlaB4)
