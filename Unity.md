@@ -115,6 +115,8 @@
 * [Instantly Boost Unity Game Performance With IL2CPP_USE_SPARSEHASH](https://gamedev.center/instantly-boost-unity-game-performance-with-il2cpp_use_sparsehash/)
   * `IL2CPP_USE_SPARSEHASH` 改變 IL2CPP 行為
 * [MethodImplOptions（インライン展開など）によるIL2CPPのふるまい](https://qiita.com/up-hash/items/c7d776bb028eb357a318)
+* [IL2CPP, but better](https://blog.s-schoener.com/2025-04-07-cpp2better/)
+  * 改善 IL2CPP 輸出後再編譯
 
 
 # IL
