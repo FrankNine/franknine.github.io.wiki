@@ -627,6 +627,7 @@
   * [Android Native Audio Primer for Unity Developers](https://medium.com/@5argon/androids-native-audio-primer-for-unity-developers-65acf66dd124)
   * [Unity’s Android audio latency improvement in 2019.1.0](https://medium.com/@5argon/unitys-android-audio-latency-improvement-in-2019-1-0-ebcffc31a947)
 * [Android Sound Latency Fix](https://discussions.unity.com/t/android-sound-latency-fix/577153)
+* [TempoStudio](https://github.com/Starpelly/TempoStudio/tree/87a68118d9a54825e2ac136412294ab615bc0e15)
 
 # 最佳化
 * [Unity优化百科（UWA 博客目录）](https://blog.uwa4d.com/archives/Index.html)
