@@ -25,5 +25,7 @@
 * https://twitter.com/assassinscreed/status/1987580950822207701
 ## 鳴潮
 * https://twitter.com/xixiyusakana/status/1981173961645052175
+## 馬娘
+* https://x.com/cygames_en/status/1962349702034112635
 # 其他
 * [震惊！机器人的剩蛋攻势](https://www.bilibili.com/video/BV1FNBDBiEM3)
