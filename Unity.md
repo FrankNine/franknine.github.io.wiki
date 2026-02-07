@@ -470,8 +470,10 @@
 * [Unityでステンシルシャドウボリューム](https://daiki-eguchi.hatenablog.com/entry/2023/10/31/191145)
 * [Unity上でスポットライトとシャドウマップを自作してみた](https://qiita.com/bino_rdl/items/2cee6e2bbfe77618d113)
 * [_CameraDepthTexture迷思：为什么要用再渲染一边shadowcaster来实现](https://answer.uwa4d.com/question/5fa4f888dc477370c2c1f07f)
+* [Blob-based Analytical Ambient Occlusion on Primitives](https://twitter-thread.com/t/1975506073319567393)
 #### Planar Shadow
 * [[Shader sharing] the most simple shadow shader (Planar projection shadowing)](https://discussions.unity.com/t/shader-sharing-the-most-simple-shadow-shader-planar-projection-shadowing/577060)
+
 ### 深度重建
 * [Unity Shader-深度相关知识总结与效果实现（LinearDepth，Reverse Z，世界坐标重建，软粒子，高度雾，运动模糊，扫描线效果）](https://blog.csdn.net/puppet_master/article/details/77489948)
 * [Unity のシェーダ内でスクリーンの色と深度を取得するときの注意点](https://blog.oimo.io/2022/07/19/unity-ss/)
