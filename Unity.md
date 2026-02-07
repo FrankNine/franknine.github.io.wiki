@@ -855,6 +855,7 @@
 * [AssetModificationProcessor](https://docs.unity3d.com/ScriptReference/AssetModificationProcessor.html)
 * [ShaderVariantCollection.WarmUp](https://docs.unity3d.com/ScriptReference/ShaderVariantCollection.WarmUp.html)
 * [IAnimationClipSource](https://qiita.com/nemuke_cs/items/307b277b9202ab553bc2)
+* [UNITY_DISABLE_AUTOMATIC_SYSTEM_BOOTSTRAP](https://docs.unity3d.com/Packages/com.unity.entities@0.1/manual/world.html)
 
 
 # Script
