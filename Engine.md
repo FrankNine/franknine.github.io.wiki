@@ -68,3 +68,6 @@
 # Dependency System (Jobs)
 * [Dependency System 討論 1](https://discord.com/channels/512900509825368065/513705914172178432/1409950446977810673)
 * [Dependency System 討論 2](https://discord.com/channels/512900509825368065/513705914172178432/1410131275724882002)
+
+# Collision Detection
+* [Collision Detection - Jeff Thompson](https://jeffreythompson.org/collision-detection/)
