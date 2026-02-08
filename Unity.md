@@ -632,7 +632,10 @@
 # Curve
 * [【Unity2022】スプラインに沿ってオブジェクトを配置する](https://nekojara.city/unity-splines-instantiate)
 
-# Audio Latency
+# Audio
+## System
+* [【Unity】Unity6.3の目玉であるAudioPipelineでチップチューンサウンドジェネレーターを作ってみた](https://qiita.com/Cova8bitdot/items/07bf2e0f7ab6fa029e82)
+## Latency
 * 5argon
   * [Android Native Audio Primer for Unity Developers](https://medium.com/@5argon/androids-native-audio-primer-for-unity-developers-65acf66dd124)
   * [Unity’s Android audio latency improvement in 2019.1.0](https://medium.com/@5argon/unitys-android-audio-latency-improvement-in-2019-1-0-ebcffc31a947)
