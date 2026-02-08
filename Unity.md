@@ -42,6 +42,8 @@
 # 入門教學
 * [Brackeys](https://www.youtube.com/brackeys)
   * YouTube 最大教學頻道
+* [git-amend](https://www.youtube.com/@git-amend)
+  * 稍進階議題教學
 * [Learn with Pathways](https://learn.unity.com/learn/pathways)
   * 官方網路課程
 
