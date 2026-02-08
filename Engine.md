@@ -65,5 +65,6 @@
 ## Console
 * https://twitter.com/ID_AA_Carmack/status/1833942151165596122
 
-# Dependency System
-* [Dependency System](https://discord.com/channels/512900509825368065/513705914172178432/1409950446977810673)
+# Dependency System (Jobs)
+* [Dependency System 討論 1](https://discord.com/channels/512900509825368065/513705914172178432/1409950446977810673)
+* [Dependency System 討論 2](https://discord.com/channels/512900509825368065/513705914172178432/1410131275724882002)
