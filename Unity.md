@@ -689,6 +689,7 @@
 * [Unity Internals: Memory and Performance](https://www.slideshare.net/slideshow/unity-internals-memory-and-performance/35909332#6)
 * [Memory allocator customization](https://docs.unity3d.com/Manual/memory-allocator-customization.html)
 * [Memory Arenas in Unity: Heap Allocation Without the GC](https://youtu.be/qIJxPAJ3R-I)
+* [Investigating Memory issues in Unity](https://discussions.unity.com/t/investigating-memory-issues-in-unity/1680721)
 ### String
 * [Unity 游戏的String interning优化](https://blog.uwa4d.com/archives/USparkle_String-interning.html)
 * [Unity 游戏的 string interning 优化](https://zhuanlan.zhihu.com/p/23877335)
