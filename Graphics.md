@@ -260,6 +260,10 @@
 * [I'm making a game engine based on dynamic signed distance fields (SDFs)](https://youtu.be/il-TXbn5iMA)
 
 
+# Voxel
+* [Ask the Developer Vol. 19: Donkey Kong Bananza — Part 2](https://www.nintendo.com/us/whatsnew/ask-the-developer-vol-19-donkey-kong-bananza-part-2/)
+
+
 # Raymarching
 * [Raymarching The Gunk](https://jarllarsson.github.io/gen/gunkraymarcher.html)
 
