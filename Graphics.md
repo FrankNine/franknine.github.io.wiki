@@ -184,6 +184,7 @@
 
 # Order-Independent Transparency
 * [Implementing Order-Independent Transparency](https://osor.io/OIT)
+* [Order-dependent transparency issues are the bane of every rendering developer](https://twitter.com/matiasgoldberg/status/1948068889436250540)
 
 
 # Universal Scene Description
