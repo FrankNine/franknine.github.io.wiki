@@ -30,6 +30,7 @@
 
 # 架構
 * [Best Code Architectures For Indie Games - Jonas Tyroller](https://threadreaderapp.com/thread/1959724694619181139.html)
+  * [Original Twitter](https://twitter.com/JonasTyroller/status/1959724694619181139)
 
 # Timestep
 * [Fix Your Timestep!](https://gafferongames.com/post/fix_your_timestep/)
