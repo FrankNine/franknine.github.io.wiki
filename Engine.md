@@ -64,3 +64,6 @@
 * https://twitter.com/id_aa_carmack/status/1895507887658578403
 ## Console
 * https://twitter.com/ID_AA_Carmack/status/1833942151165596122
+
+# Dependency System
+* [Dependency System](https://discord.com/channels/512900509825368065/513705914172178432/1409950446977810673)
