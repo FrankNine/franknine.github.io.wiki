@@ -92,6 +92,7 @@
 * [Shaders](https://www.makingsoftware.com/chapters/shaders)
 * [Removing Banding in Linelight](https://pixelmager.github.io/linelight/banding)
   * 蓄意加入 Noise
+* [Shader Academy](https://shaderacademy.com/explore)
 
 # Vulkan
 * [Vulkan Tutorial](https://vulkan-tutorial.com/Introduction)
