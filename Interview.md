@@ -38,6 +38,9 @@
   * Excellence is mundane.
 * [Masters of Doom](https://en.wikipedia.org/wiki/Masters_of_Doom)
   * id Software 的故事
+* 梅原大吾
+  * [Daigo Umehara on Mortality, Nursing Homes, and Experiencing His Decline at 44](https://insideesports.media/p/daigo-umehara-on-mortality-nursing-homes-and-experiencing-his-decline-at-44)
+    * 2008 曾經暫時退役到養護機構工作，看到人無可避免的衰退
 * 黑神話
   * [如何看待国产游戏《原神》PC端技术性测试被众多网友的嘲讽与批评？](https://www.zhihu.com/question/421354518/answer/1489367440)
     > 请你们认清形势，放弃幻想：“国产单机环境”早就没了，现在只剩下手游厂和小作坊了。这些厂里，想抄的抄不来，能抄的不愿抄。确实有黑神话这样逆势而为的，但他家也是小作坊啊。有些人老想着等待一个英雄，驾着七彩祥云，带他一步登天。可是你们考虑过英雄他的感受么，他容易么，你们一起喝彩，黑神话就不缺钱不缺人了？就不被反向挖墙脚了？热度一过，英雄也得吃饭啊。这时候有人投几个亿，做出一款单机元素满满的游戏，大世界啊，你们到国产游戏里找找，有过吗？这难道不是进步？往死里喷，合适么？
