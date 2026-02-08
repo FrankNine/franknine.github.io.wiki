@@ -325,6 +325,8 @@
 * https://twitter.com/chriswade__/status/924061000919285761
 ## Metaphor ReFantazio
 * https://vkguide.dev/docs/extra-chapter/graphics_analysis_metafor/
+## Anno 1800: Frame Analysis
+* https://blog.thomaspoulet.fr/posts/anno-1800-frame-analysis/
 
 
 # 水
