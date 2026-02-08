@@ -427,7 +427,11 @@
 * [Shader input](https://docs.unity3d.com/Manual/writing-shader-shader-input.html)
 * [Creating Assets with Photogrammetry using a rotating surface](https://docs.unity3d.com/2019.3/Documentation/uploads/ExpertGuides/Creating_Assets_with_Photogrammetry_using_a_rotating_surface.pdf)
 
-## SRP Render Graph
+# SRP
+## Batching
+* [SRP Batcher: Speed up your rendering](https://unity.com/blog/engine-platform/srp-batcher-speed-up-your-rendering)
+* [Renderer Shader User Value](https://docs.unity3d.com/6000.5/Documentation/Manual/renderer-shader-user-value.html)
+## Render Graph
 * [Unity6からRenderGraphを使いこなそう ー 基本機能編](https://blog.sge-coretech.com/entry/2024/06/04/171757)
 * [サイバーエージェントSGEコア技術本部、Unity 6.3のRenderGraph新機能・変更点をブログにて紹介](https://gamemakers.jp/article/2026_01_30_129836/)
   * [RenderGraph](https://blog.sge-coretech.com/archive/category/RenderGraph)
@@ -443,7 +447,7 @@
 * [Outline Post Process in Unity Shader Graph (URP)](https://danielilett.com/2023-03-21-tut7-1-fullscreen-outlines/)
 * [Halftone Effect in URP Shader Graph](https://danielilett.com/2022-07-28-tut6-1-halftone/)
 * [【Unity Shader编程】浅墨 毛星云](https://blog.csdn.net/poem_qianmo/category_9264739.html)
-* [SRP](https://web.archive.org/web/20190314203335/http://geekfaner.com/unity/blog13_SRP.html)
+* [王烁](https://web.archive.org/web/20240625020649/http://geekfaner.com/unity/)
 * [知乎 Unity Graphics](https://zhuanlan.zhihu.com/UnityGraphics)
 * [UnityのShader(ShaderLab/HLSL)入門その1 : Shaderの書き方](https://qiita.com/Yumuru/items/77a642004d015b83e0ce)
 * [The Unity Shader Bible](https://jettelly.com/store/the-unity-shaders-bible)
@@ -554,8 +558,6 @@
 * [Isometric 2D environments with Tilemap](https://unity.com/blog/engine-platform/isometric-2d-environments-with-tilemap)
 ### Pixel Perfect
 * [2D Pixel Perfect: How to set up your Unity project for retro 8-bit games](https://unity.com/blog/games/2d-pixel-perfect-how-to-set-up-your-unity-project-for-retro-8-bits-games)
-### Batching
-* [SRP Batcher: Speed up your rendering](https://unity.com/blog/engine-platform/srp-batcher-speed-up-your-rendering)
 ### Mesh Generation
 * [Procedurally generated meshes in Unity without garbage](https://nothkedev.blogspot.com/2018/08/procedurally-generated-meshes-in-unity.html)
 ### 深度遮擋
