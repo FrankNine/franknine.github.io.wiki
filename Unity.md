@@ -199,6 +199,13 @@
 * [Lisp based scripting in Unity 3D](https://docs.google.com/document/d/13kocjneV_tprPBXm6q63QQnCqmofRMBCJ8qjzHmxvgk/pub)
 
 
+# Unity Hub
+## Deep Linking
+* [UnityエディタやUnity Hubに対するディープリンク(Deeplinking)【Unity】](https://kan-kikuchi.hatenablog.com/entry/Unity_Hub_Deeplinking)
+## 外部設定
+* [services-config.json で使えるカラム情報のお話](https://zenn.dev/kazu0617/articles/be682e8c1a204c)
+
+
 # Editor 工具
 * [Unity エディター拡張入門](https://web.archive.org/web/20190224083502/http://anchan828.github.io/editor-manual/web/)
   * 蠻早蠻詳盡的書，雖然因為舊了被作者下架，但是還是很有參考價值
