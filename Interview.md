@@ -18,6 +18,8 @@
       * Witness 上市銷量 PC 跟主機約 1:1，之後 Steam 維持比較好
       * Quake 1 引擎 License Fee 約 500,000
       * 之後 Jai 寫的引擎會 Open Source
+  * Programming
+      * [Jonathan Blow on Why Modern Software is Bloated](https://youtu.be/GOtWR_T2VOk)
 * Ken Levine
   * [Ken Levine and the Infinite Idaho](https://www.polygon.com/features/2013/1/10/3853198/ken-levine-bioshock-infinite-vgas/)
 * Bruce Straley
