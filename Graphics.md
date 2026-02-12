@@ -23,6 +23,7 @@
 # 教學作家
 * [Bartosz Ciechanowski](https://ciechanow.ski/)
 * [Sebastian Lague](https://www.youtube.com/@SebastianLague)
+* [Dan Hollick - Making Software](https://www.makingsoftware.com/)
 * [Alan Zucconi](https://www.alanzucconi.com/)
 
 
