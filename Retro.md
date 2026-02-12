@@ -20,6 +20,7 @@
 * [The Ultimate Game Boy Talk (33c3)](https://youtu.be/HyzD8pNlpwI)
 * [How we fit an NES game into 40 Kilobytes](https://youtu.be/ZWQ0591PAxM)
 * [How Quake's software renderer ELIMINATES overdraw](https://youtu.be/zdXsHWHxeBY)
+* [Plutie Dev](https://www.plutiedev.com/)
 
 
 # Graphics
@@ -27,6 +28,7 @@
 * [SuperRT - Realtime raytracing on the SNES](https://youtu.be/VeFF344NbZ4)
   * 超任用外掛 Ray Tracing 晶片
 * [【レトロゲーム再現】スーパーファミコンの疑似3D 【ゲーム・プログラミング】](https://youtu.be/mt4woV9fiDI)
+* [I put a real-time 3D shader on the Game Boy Color](https://blog.otterstack.com/posts/202512-gbshader/)
 
 
 # 硬體
