@@ -131,8 +131,10 @@
 * [Unity Burst - Interacting with managed code](https://blog.s-schoener.com/2024-10-28-burst-managed-code/)
 * [Burstでポータブルかつ確実にSIMD化を行うにはどうすればいいのか](https://qiita.com/Trapezoid/items/461c058a0feadb7ccefe)
   * Intrinsics
-    * [Supercharging Mobile Performance with Arm Neon and Unity Burst Compiler](https://youtu.be/8KCq9iRbwUE)
     * [Burst Intrinsics Common class](https://docs.unity3d.com/Packages/com.unity.burst@1.8/manual/csharp-burst-intrinsics-common.html)
+    * Arm Neon
+      * [Supercharging Mobile Performance with Arm Neon and Unity Burst Compiler](https://youtu.be/8KCq9iRbwUE)
+      * [Optimizing Collisions with Burst and Neon Intrinsics](https://assetstore.unity.com/packages/essentials/tutorial-projects/optimizing-collisions-with-burst-and-neon-intrinsics-196303)
 
 
 # Multi-Thread
@@ -143,26 +145,23 @@
 * 編譯期程式生成
 * [【Unity】【Rider】Unity向けのIncremental Source GeneratorをイチからつくってUnityで動かすまでの手順まとめ](https://light11.hatenadiary.com/entry/2025/06/16/195338)
 
-
-# [UniTask](https://github.com/Cysharp/UniTask)
+# CySharp
+## [UniTask](https://github.com/Cysharp/UniTask)
 * 現在 Async 操作的預設工具
 * 比起來 UniRx 跟 R3 太過複雜（Stream 是 Hot? Cold? 搞不清楚），所以就沒用也沒有蒐集資料了
 * [Unity - CancellationTokenの生成・使い方完全ガイド](https://yotiky.hatenablog.com/entry/unity_cancellationtoke-guide#-CancellationToken-%E3%81%AE%E7%94%9F%E6%88%90%E5%8F%96%E5%BE%97%E6%89%8B%E6%AE%B5%E5%AE%8C%E5%85%A8%E3%83%AA%E3%82%B9%E3%83%88)
   * Async 出去 CancellationToken 很重要的 
 * [Async FSM using UniTask](https://www.jussituomi.com/posts/async-fsm-unitask/)
 
-
-# [UniRx](https://github.com/neuecc/UniRx)
-* 雖然沒用 UniRx 但是看到文章很可愛還是書籤了
+## [UniRx](https://github.com/neuecc/UniRx) / R3
+* 雖然沒用 UniRx (Hot/Cold 太複雜) 但是看到文章很可愛還是書籤了
 * [街づくりゲームの住民管理システムを設計した話](https://qiita.com/john95206/items/968bfeefccb469a682f1)
 
-
-# [MessagePipe](https://github.com/Cysharp/MessagePipe)
+## [MessagePipe](https://github.com/Cysharp/MessagePipe)
 * CySharp 的 Message Bus
 * [【Unity】MessagePipeを触ってみる1 ~概要・導入編~](https://qiita.com/toRisouP/items/4775f15a6612ab765892)
 
-
-# [MasterMemory](https://github.com/Cysharp/MasterMemory)
+## [MasterMemory](https://github.com/Cysharp/MasterMemory)
 * [MasterMemory v3 - Source Generator化したC#用の高速な読み込み専用インメモリデータベース](https://neue.cc/2024/12/20_mastermemory_v3.html)
 
 
