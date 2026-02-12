@@ -14,3 +14,5 @@
 * [iRobot Founder: Don’t Believe The (AI & Robotics) Hype!](https://crazystupidtech.com/2025/09/29/irobot-founder-dont-believe-the-ai-robotics-hype/)
   > The Roomba was this little disc on the floor. It didn’t promise much—you saw it and thought, that’s not going to clean the windows. But you can imagine it cleaning the floor. But the human form sort of promises it can do anything a human can. And that’s why it’s so attractive to people—it’s selling a promise that is amazing.
 * [The Case Against Generative AI](https://www.wheresyoured.at/the-case-against-generative-ai/)
+* [The Waymo World Model: A New Frontier For Autonomous Driving Simulation](https://waymo.com/blog/2026/02/the-waymo-world-model-a-new-frontier-for-autonomous-driving-simulation)
+  * 以 Genie 3 生成特殊情境影像與深度去訓練 Waymo
