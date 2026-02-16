@@ -247,6 +247,10 @@
 * [Practical application of the HFSMBTH in Alan Wake 2](https://youtu.be/NEKXGMLMjQE)
 * [Flexible Behavior Trees: In search of the mythical HFSMBTH for Collaborative Autonomy in Robotics](https://arxiv.org/abs/2203.05389)
 
+## 尋路
+* [Age of Empires: 25+ years of pathfinding problems with C++ - Raymi Klingers](https://youtu.be/lEBQveBCtKY)
+  * [Floating-point 80-bit extended precision](https://en.wikipedia.org/wiki/Extended_precision) 與 SIMD 衝突
+
 # 雜項
 * [The Secret Behind Valve’s Flickering Lights](https://www.alanzucconi.com/2021/06/15/valve-flickering-lights/)
   * Source 引擎一直使用相同的燈光閃爍 Code
