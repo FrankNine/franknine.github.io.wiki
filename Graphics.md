@@ -205,6 +205,7 @@
     https://twitter.com/EricLengyel/status/963237915097628672
 * [Coding Adventure: Rendering Text](https://youtu.be/SO83KQuuZvg)
 * [Rendering Crispy Text On The GPU](https://osor.io/text)
+* [Font Rendering from First Principles](https://mccloskeybr.com/articles/font_rendering.html)
 
 
 # Image Display
