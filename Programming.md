@@ -158,6 +158,13 @@
   * [Game Entities in Thief: The Dark Project](https://youtu.be/5di7jmHKAQs)
   * [Citation](https://www.computerenhance.com/p/the-big-oops-anatomy-of-a-thirty)
 
+## Rich Hickey
+* Clojure 創造者
+# [Simple Made Easy](https://youtu.be/SxdOUGdseq4?)
+  * 簡單和容易有所不同，容易可能是熟悉複雜東西後的結果。而簡單是客觀的，通常會導致容易的
+# [Open Source is Not About You](https://gist.github.com/richhickey/1563cddea1002958f96e7ba9519972d9)
+  * 在 Open Source license 的指引下，使用者甚至也不保證有貢獻的權利
+
 ## Design Pattern：Bob Nystrom
 * [Game Programming Patterns](https://gameprogrammingpatterns.com/)
 * [Crafting Interpreters](https://craftinginterpreters.com/)
