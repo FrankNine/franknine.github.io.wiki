@@ -418,6 +418,8 @@
 # Rendering
 ## URP
 * [Universal Render Pipeline (URP) Guide](https://vehiclephysics.notion.site/universal-render-pipeline-urp-guide)
+## 自訂 RP
+* [IllusionRP：Unity URP高质量渲染开发实践](https://zhuanlan.zhihu.com/p/1978425877839761874)
 ## NativeRenderingPlugin
 * Renderer C++ 介面
 * [Native plug-in API for graphics and rendering](https://docs.unity3d.com/Manual/low-level-native-plugin-rendering-extensions.html)
