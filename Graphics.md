@@ -270,6 +270,10 @@
 * [Ask the Developer Vol. 19: Donkey Kong Bananza — Part 2](https://www.nintendo.com/us/whatsnew/ask-the-developer-vol-19-donkey-kong-bananza-part-2/)
 
 
+# Pass
+* [Optimizing Triangles for a Full-screen Pass](https://wallisc.github.io/rendering/2021/04/18/Fullscreen-Pass.html)
+
+
 # Raymarching
 * [Raymarching The Gunk](https://jarllarsson.github.io/gen/gunkraymarcher.html)
 
