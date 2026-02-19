@@ -261,6 +261,7 @@
   * [Character Controller package](https://docs.unity3d.com/Packages/com.unity.charactercontroller@1.0/manual/index.html)
     * ECS 版本
 * [【問題】3D人物控制, 各位的心得是?!](https://forum.gamer.com.tw/C.php?bsn=60602&snA=2141&tnum=6)
+* [How to make the Best Player Controller in Unity](https://youtu.be/z3dequX5g_E)
 
 
 # Animation
