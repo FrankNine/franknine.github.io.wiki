@@ -75,6 +75,9 @@
   * 早期代表性的演講
 * [Overthrowing the MonoBehaviour Tyranny in a Glorious ScriptableObject Revolution](https://youtu.be/6vmRwLYWNRo)
 * [Improve your Game Architecture with Scriptable Objects](https://youtu.be/bO8WOHCxPq8)
+### 反 ScriptableObject 組裝
+* [Could This Asset Be Code?](https://youtu.be/s1ZQnS_tOg0)
+
 
 ## ECS
 * 實在沒在用也被改版搞到昏頭沒有多少涉獵的資料
