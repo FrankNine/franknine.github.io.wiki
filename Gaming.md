@@ -115,6 +115,9 @@
   * 文化軟實力因為日本國力衰退出現的真空被占據
 * [GLaDOS Actor Reacts to Your Comments](https://youtu.be/wimXeVpT8PA)
 * [All Delisted Steam Games](https://delistedgames.com/all-delisted-steam-games/)
+* [...But When Does Inspiration Cross the Line?](https://youtu.be/2bKJJlxCml0)
+  * 致敬跟抄襲的分界在哪裡
+  * 作者有回覆
 
 
 # 音樂
