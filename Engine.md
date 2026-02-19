@@ -77,4 +77,5 @@
 * [Collision Detection - Jeff Thompson](https://jeffreythompson.org/collision-detection/)
 
 # Profiling
+# [tracy](https://github.com/wolfpld/tracy)
 * [Profiling without Source code – how I diagnosed Trackmania stuttering](https://larstofus.com/2025/07/27/profiling-without-source-code-how-i-diagnosed-trackmania-stuttering/)
