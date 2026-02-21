@@ -358,6 +358,7 @@
 * [John Carmack on Functional Programming in C++](http://www.sevangelatos.com/john-carmack-on/)
 * [Write code that is easy to delete, not easy to extend.](https://programmingisterrible.com/post/139222674273/write-code-that-is-easy-to-delete-not-easy-to)
 * [Higher Kinds in C# with language-ext](https://paullouth.com/higher-kinds-in-csharp-with-language-ext-part-8-monads-continued/)
+* [What Functional Programmers Get Wrong About Systems](https://www.iankduncan.com/engineering/2026-02-09-what-functional-programmers-get-wrong-about-systems/)
 
 # OAuth
 * [OAuth from First Principles](https://stack-auth.com/blog/oauth-from-first-principles)
