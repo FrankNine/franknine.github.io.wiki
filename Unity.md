@@ -450,7 +450,8 @@
 * [Unity 6 Render Graph入門～Render Graphの仕組みと簡単なポストプロセス実装～](https://github.com/CyberAgentGameEntertainment/RenderGraphTutorial)
 * [Custom Renderer Features](https://www.cyanilux.com/tutorials/custom-renderer-features/?tab=Unity6)
 * [Render Graph 移行への実践的ガイド](https://youtu.be/kMD4-TMn5jw?t=1140)
-
+### UnsafePass
+* [UnsafePassでうまくシャドウが扱えない問題](https://zenn.dev/minaduki/articles/202df983444eb0)
 
 ## 效果
 * 實在太多了
