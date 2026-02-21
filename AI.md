@@ -16,3 +16,4 @@
 * [The Case Against Generative AI](https://www.wheresyoured.at/the-case-against-generative-ai/)
 * [The Waymo World Model: A New Frontier For Autonomous Driving Simulation](https://waymo.com/blog/2026/02/the-waymo-world-model-a-new-frontier-for-autonomous-driving-simulation)
   * 以 Genie 3 生成特殊情境影像與深度去訓練 Waymo
+* [AI Doesn’t Reduce Work—It Intensifies It](https://hbr.org/2026/02/ai-doesnt-reduce-work-it-intensifies-it)
