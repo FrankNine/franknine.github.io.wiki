@@ -168,6 +168,9 @@
 * [Occupational Burnout in Games 2024: Causes, Impact, and Solutions](https://gdcvault.com/play/1034252/Occupational-Burnout-in-Games-2024)
 
 # 語言
+## C
+* [Why I Write Games in C (yes, C)](https://jonathanwhiting.com/writing/blog/games_in_c/)
+  * [Hacker News](https://news.ycombinator.com/item?id=10870488)
 ## Rust
 * [Leaving Rust gamedev after 3 years](https://loglog.games/blog/leaving-rust-gamedev/)
   * https://news.ycombinator.com/item?id=40172033
