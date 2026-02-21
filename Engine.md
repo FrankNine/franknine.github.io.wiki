@@ -12,6 +12,9 @@
 ## Unreal
 * [Unreal Engine powers Marvel Rivals to create a new multiverse of Marvel Heroes](https://www.unrealengine.com/en-US/developer-interviews/unreal-engine-powers-marvel-rivals-to-create-a-new-multiverse-of-marvel-heroes)
 * [On ABZÛ we ripped out multiplayer and lots of other cruft from AActor and UPrimitiveComponent](https://news.ycombinator.com/item?id=43618250)
+* [The Technical Journey of Clair Obscur: Expedition 33 | Unreal Fest Stockholm 2025](https://youtu.be/t1CrbTx6O6w)
+  * 95% Blueprint
+  * 基本 Unreal 遊戲架構
 ## Godot
 * [On Evaluating Godot](https://caseyyano.com/on-evaluating-godot-b35ea86e8cf4)
 ## 自製
