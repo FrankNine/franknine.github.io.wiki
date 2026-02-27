@@ -340,6 +340,8 @@
 * https://twitter.com/chriswade__/status/924061000919285761
 ## Metaphor ReFantazio
 * https://vkguide.dev/docs/extra-chapter/graphics_analysis_metafor/
+## Dark Souls III
+* [A frame analysis of Dark Souls III](https://blog.simonrodriguez.fr/articles/2026/02/a_frame_analysis_of_dark_souls_iii.html)
 ## Anno 1800: Frame Analysis
 * https://blog.thomaspoulet.fr/posts/anno-1800-frame-analysis/
 
