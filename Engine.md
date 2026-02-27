@@ -15,8 +15,11 @@
 * [The Technical Journey of Clair Obscur: Expedition 33 | Unreal Fest Stockholm 2025](https://youtu.be/t1CrbTx6O6w)
   * 95% Blueprint
   * 基本 Unreal 遊戲架構
+* [『鳴潮』におけるレイトレーシング――光で描くアニメ風オープンワールド | Unreal Fest Tokyo 2025](https://www.docswell.com/s/EpicGamesJapan/58W89L-UE_UFT2025_KUROGAMES)
+
 ## Godot
 * [On Evaluating Godot](https://caseyyano.com/on-evaluating-godot-b35ea86e8cf4)
+
 ## 自製
 * [Tyler Glaiel - Open Source libraries I use in my game engine and really like a lot](https://twitter.com/TylerGlaiel/status/1642625030940131328)
 * [flibit_unreal_unity](https://gist.github.com/flibitijibibo/035087d8736441786b10e8c3879d50dd)
