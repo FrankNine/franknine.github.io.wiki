@@ -49,3 +49,4 @@
   * [黑神话第一个投资人Daniel：6000万投资20%后，再重注1亿](https://mp.weixin.qq.com/s/8wtOPY9roZYOltcgvBePCw)
   * [TGA颁奖已经过去了一天，错峰出来说几句心里话](https://m.weibo.cn/detail/5111567333196223)
 * [打倒风车的人：独立游戏制作人 Artless 访谈](https://indienova.com/indie-game-development/interview-with-chinese-indie-game-developer-artless/)
+* [EA五年的戴森球，还没有建完](https://www.chuapp.com/article/291217.html)
