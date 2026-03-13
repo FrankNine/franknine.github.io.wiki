@@ -242,6 +242,7 @@
   * [《鬥陣特攻》研發更新 — 網路程式碼第一集](https://youtu.be/J662NvyA6aI)
 * [LawBreakers Dev Diary #7 | Netcode & Replication](https://youtu.be/G1-uq-gVQUs)
 * [Jon Shiring Public Tech Talk at Rackspace](https://youtu.be/ayF8e8q_aA8)
+* [The unlikely story of Teardown Multiplayer](https://blog.voxagon.se/2026/03/13/teardown-multiplayer.html)
 
 
 # AI
