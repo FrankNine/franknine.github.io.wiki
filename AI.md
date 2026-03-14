@@ -10,10 +10,10 @@
     * 所有人都會變成創作者
     * 原來的創作者會無法以創作為生
     * 但他們還是會去創作
-* [我們用AI製作了一部電影，看起來很離譜還有點驚悚](https://www.wsj.com/video/china/zh-hant/19E65E34-82EE-4EF2-AAEE-4359F5F22E56.html)
 * [iRobot Founder: Don’t Believe The (AI & Robotics) Hype!](https://crazystupidtech.com/2025/09/29/irobot-founder-dont-believe-the-ai-robotics-hype/)
   > The Roomba was this little disc on the floor. It didn’t promise much—you saw it and thought, that’s not going to clean the windows. But you can imagine it cleaning the floor. But the human form sort of promises it can do anything a human can. And that’s why it’s so attractive to people—it’s selling a promise that is amazing.
 * [The Case Against Generative AI](https://www.wheresyoured.at/the-case-against-generative-ai/)
 * [The Waymo World Model: A New Frontier For Autonomous Driving Simulation](https://waymo.com/blog/2026/02/the-waymo-world-model-a-new-frontier-for-autonomous-driving-simulation)
   * 以 Genie 3 生成特殊情境影像與深度去訓練 Waymo
 * [AI Doesn’t Reduce Work—It Intensifies It](https://hbr.org/2026/02/ai-doesnt-reduce-work-it-intensifies-it)
+* [Coding after coders: The end of computer programming as we know it?](https://www.nytimes.com/2026/03/12/magazine/ai-coding-programming-jobs-claude-chatgpt.html?unlocked_article_code=1.SlA.iAbQ.SHJOG4M1qGu0&smid=url-share)
