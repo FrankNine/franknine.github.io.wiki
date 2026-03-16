@@ -288,6 +288,10 @@
 * [Video Game Blurs (and how the best one works)](https://blog.frost.kiwi/dual-kawase/)
 
 
+# Texel Splatting
+* [Texel Splatting](https://dylanebert.com/texel-splatting/)
+
+
 # 手作
 ## Rasterizer
 * [Tiny Renderer or how OpenGL works](https://github.com/ssloy/tinyrenderer/wiki/Lesson-0:-getting-started)
