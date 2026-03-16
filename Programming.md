@@ -394,6 +394,9 @@
   * 最接近使用者的 Orchestration 介面最有價值
   * 成立 Cloud Native 基金會避免原來條款寫要給 Google Re-license 權利造成 Contributor 遲疑
 
+# 下雲
+* [AWS to Bare Metal Two Years Later: Answering Your Toughest Questions About](https://oneuptime.com/blog/post/2025-10-29-aws-to-bare-metal-two-years-later/view)
+
 # 歷史
 * [The Art of Code - Dylan Beattie](https://www.youtube.com/watch?v=6avJHaC3C2U)
   * [From ACK to ZOI](https://www.youtube.com/playlist?list=PLw0jj21rhfkMizvCNeY3YOHZwGSEPeMZy)
