@@ -308,6 +308,7 @@
 * [The Ray Tracer Challenge](http://raytracerchallenge.com/)
 * [Coding Adventure: Ray Tracing](https://youtu.be/Qz0KTGYJtUk)
 * [Coding Adventure: More Ray Tracing!](https://youtu.be/C1H4zIiCOaI)
+* [GPU Tracing Participating Media](https://alextardif.com/ParticipatingMedia.html)
 
 
 # 個別遊戲
