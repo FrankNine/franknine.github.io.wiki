@@ -23,6 +23,8 @@
 * https://twitter.com/deadspace/status/1727008979254218983
 ## Assassin's Creed Unity
 * https://twitter.com/assassinscreed/status/1987580950822207701
+## Death Stranding 2
+* https://www.instagram.com/reel/DWcAHrOj4zT/
 ## 鳴潮
 * https://twitter.com/xixiyusakana/status/1981173961645052175
 ## 馬娘
