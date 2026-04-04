@@ -242,6 +242,7 @@
 ## Kotlin
 * [Kotlin DSL: A smart way to describe](https://engineering.linecorp.com/zh-hant/blog/kotlin-dsl-at-jcconf-2022)
 * [Type-safe builders﻿](https://kotlinlang.org/docs/type-safe-builders.html)
+* [The programming language after Kotlin – with the creator of Kotlin](https://youtu.be/ZggUn2mNqMU)
 
 ## C
 * [How I program C](https://youtu.be/443UNeGrFoM)
