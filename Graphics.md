@@ -67,6 +67,8 @@
 * [Float Exposed](https://float.exposed/)
   * [Integer Exposed](https://integer.exposed/)
 * [無限走廊](https://x.com/kameinon/status/1967185431197622521)
+* [Herbie](https://herbie.uwplse.org/doc/latest/tutorial.html)
+  * 算式改善工具
 
 # Z-Buffer
 * [Depth Precision Visualized](https://developer.nvidia.com/content/depth-precision-visualized)
