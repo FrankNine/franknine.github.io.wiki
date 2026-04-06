@@ -17,3 +17,4 @@
   * 以 Genie 3 生成特殊情境影像與深度去訓練 Waymo
 * [AI Doesn’t Reduce Work—It Intensifies It](https://hbr.org/2026/02/ai-doesnt-reduce-work-it-intensifies-it)
 * [Coding after coders: The end of computer programming as we know it?](https://www.nytimes.com/2026/03/12/magazine/ai-coding-programming-jobs-claude-chatgpt.html?unlocked_article_code=1.SlA.iAbQ.SHJOG4M1qGu0&smid=url-share)
+* [Building Claude Code with Boris Cherny](https://youtu.be/julbw1JuAz0)
