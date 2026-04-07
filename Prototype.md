@@ -58,3 +58,7 @@
   * https://www.reddit.com/r/expedition33/comments/1kk6pbg/early_draft_trailer_for_the_game/
 * Stardew Valley
   * [Stardew Valley 10-year Anniversary Video (Retrospective & New Spouse Reveal)](https://youtu.be/geiTg6Z7w3A)
+* Blue Archive
+  * https://twitter.com/io_division/status/2041383947980976485
+  * https://twitter.com/IO_DIVISION/status/2041385084591481303
+  * https://twitter.com/IO_DIVISION/status/2041441097042591861
