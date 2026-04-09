@@ -21,6 +21,7 @@
 * [How we fit an NES game into 40 Kilobytes](https://youtu.be/ZWQ0591PAxM)
 * [How Quake's software renderer ELIMINATES overdraw](https://youtu.be/zdXsHWHxeBY)
 * [Plutie Dev](https://www.plutiedev.com/)
+* [Introduction to Nintendo DS Programming](https://www.patater.com/files/projects/manual/manual.html)
 
 
 # Graphics
