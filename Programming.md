@@ -186,6 +186,7 @@
 
 ## Bryan Cantrill
 * [The history of servers, the cloud, and what’s next](https://youtu.be/Kn_P9nG0zsA)
+* [The peril of laziness lost](https://bcantrill.dtrace.org/2026/04/12/the-peril-of-laziness-lost/)
 
 # 名人對談（戰）
 * [Is TDD Dead? - DHH vs Kent Beck - TDD or not](https://martinfowler.com/articles/is-tdd-dead/)
