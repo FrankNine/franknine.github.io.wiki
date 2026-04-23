@@ -130,3 +130,7 @@
     * [Blockbench](https://www.blockbench.net/)
 * [知識アンロック系パズルゲーム『Öoo』の講演](https://gamemakers.jp/article/2026_02_06_130389/)
 * [Shift At Midnight - Devlog - Post-Show | The Triple-i Initiative](https://youtu.be/dBe5XYlxaOI)
+* Cairn
+  * [Technical art deep dive: How Cairn renders gameplay-specific rock materials using 3D blendmaps](https://unity.com/blog/cairn-technical-art-rendering-gameplay-rock-materials)
+  * [Cairn: Rock Rendering](https://www.artstation.com/artwork/AZzrJm)
+  * [Cairn: Wall Clippers](https://www.artstation.com/artwork/BkE9E6)
