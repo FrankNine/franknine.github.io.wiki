@@ -119,6 +119,7 @@
   * 致敬跟抄襲的分界在哪裡
   * 作者有回覆
 * [How I Accidentally Set a World Record in Opus Magnum](https://youtu.be/W_Ekun0WDIk)
+* [Neuschwanstein Castle](https://imgur.com/gallery/zelda-to-chrono-trigger-history-of-gamings-favorite-castle-AhEcrXS)
 
 
 # 音樂
