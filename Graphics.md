@@ -225,10 +225,13 @@
 * [Tyler Glaiel 實作](https://twitter.com/TylerGlaiel/status/1580321295379546114)
 * [Ben Golus Pixel Art Filtering Comparison](https://www.shadertoy.com/view/ltBfRD)
 * [Achieving Artifact-Free Pixel Art Rendering](https://www.youtube.com/watch?v=d6tp43wZqps)
+
+# Pixel Art
 * [Pixel Perfect by Red Giraffe](https://www.youtube.com/playlist?list=PLyMQ4QpV-7TYuvsHeW6xMolQkufsV_nRD)
 * [Crafting a Better Shader for Pixel Art Upscaling by t3ssel8r](https://youtu.be/d6tp43wZqps)
 * [How I Made Real-Time Shadows in 2D](https://youtu.be/NP2rICXE_gQ)
   * 2D height map and ray tracing toward sun
+* [How I Created 2D Pixel Art Water For My Indie Game](https://youtu.be/DkfKwfjaVx0)
 
 
 # Outline
