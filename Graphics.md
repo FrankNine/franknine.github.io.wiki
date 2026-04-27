@@ -232,6 +232,7 @@
 * [How I Made Real-Time Shadows in 2D](https://youtu.be/NP2rICXE_gQ)
   * 2D height map and ray tracing toward sun
 * [How I Created 2D Pixel Art Water For My Indie Game](https://youtu.be/DkfKwfjaVx0)
+* [Pixel Art Animation. Reinvented - Astortion Devlog](https://youtu.be/HsOKwUwL1bE)
 
 
 # Outline
