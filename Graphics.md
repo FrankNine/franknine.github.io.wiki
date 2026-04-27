@@ -226,6 +226,7 @@
 * [Ben Golus Pixel Art Filtering Comparison](https://www.shadertoy.com/view/ltBfRD)
 * [Achieving Artifact-Free Pixel Art Rendering](https://www.youtube.com/watch?v=d6tp43wZqps)
 * [Pixel Perfect by Red Giraffe](https://www.youtube.com/playlist?list=PLyMQ4QpV-7TYuvsHeW6xMolQkufsV_nRD)
+* [Crafting a Better Shader for Pixel Art Upscaling by t3ssel8r](https://youtu.be/d6tp43wZqps)
 
 
 # Outline
