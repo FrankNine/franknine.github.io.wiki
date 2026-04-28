@@ -410,6 +410,7 @@
   * [Programming as Theory Building by Peter Naur](https://futureofcoding.org/episodes/061.html)
   * 程式周遭的知識為 Theory
   * Theory 難以言傳或是用文件交辦，損失當初生產的團隊就損失 Theory 使得程式難以維護、擴充
+* [The West Forgot How to Make Things. Now It’s Forgetting How to Code](https://techtrenches.dev/p/the-west-forgot-how-to-make-things)
 * [Developer Experience at Uber with Gautam Korlam](https://www.youtube.com/watch?v=BSrx9y7npyg)
   * Monorepo
     * 對 Main 頻繁 Merge 的解法：[Submit Queue](https://www.uber.com/en-TW/blog/bypassing-large-diffs-in-submitqueue/)（Gitlab [Merge trains](https://docs.gitlab.com/ci/pipelines/merge_trains/)）
