@@ -260,3 +260,7 @@
 # 雜項
 * [The Secret Behind Valve’s Flickering Lights](https://www.alanzucconi.com/2021/06/15/valve-flickering-lights/)
   * Source 引擎一直使用相同的燈光閃爍 Code
+## 路
+* [Art of Roads in Games](https://sandboxspirit.com/blog/art-of-roads-in-games)
+* [The Data Structures of Roads](https://sandboxspirit.com/blog/data-structures-of-roads)
+* [The Simple Geometry Behind Any Road](https://sandboxspirit.com/blog/simple-geometry-of-roads/)
