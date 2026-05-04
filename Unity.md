@@ -538,6 +538,8 @@
 ### 切割
 * [A Cool Method for Slicing Meshes in Unity](https://80.lv/articles/a-cool-method-for-slicing-meshes-in-unity)
 * [画面を切断するポストプロセスのシェーダコード](https://qiita.com/ScreenPocket/items/60c52ed97d659028541f)
+### 流體模擬
+* [Making fire feel alive: Real-time fluid simulation in Ignitement](https://unity.com/cn/blog/real-time-fluid-simulation-fire-vfx-ignitement-breakdown)
 ### UV
 * [Local UVs for Sprites in Sprite Sheet/Atlas](https://www.cyanilux.com/tutorials/sprite-local-uv/)
 ### SDF
