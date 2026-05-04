@@ -111,6 +111,7 @@
   * [Shader 迴避使用 atan2](https://twitter.com/iquilezles/status/1878967410272965053)
 
 ## Curve
+* [The Beauty of Bézier Curves](https://youtu.be/aVwxzDHniEw)
 * [The Continuity of Splines](https://youtu.be/jvPPXbo87ds)
   * 影片收益：https://twitter.com/FreyaHolmer/status/1625187065548750852
 * [Curves and Surfaces](https://ciechanow.ski/curves-and-surfaces/)
