@@ -264,3 +264,4 @@
 * [Art of Roads in Games](https://sandboxspirit.com/blog/art-of-roads-in-games)
 * [The Data Structures of Roads](https://sandboxspirit.com/blog/data-structures-of-roads)
 * [The Simple Geometry Behind Any Road](https://sandboxspirit.com/blog/simple-geometry-of-roads/)
+* [How Pizza Tycoon simulated traffic on a 25 MHz CPU](https://pizzalegacy.nl/blog/traffic-system.html)
