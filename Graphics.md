@@ -115,6 +115,7 @@
   * 影片收益：https://twitter.com/FreyaHolmer/status/1625187065548750852
 * [Curves and Surfaces](https://ciechanow.ski/curves-and-surfaces/)
 * [Sin approximation](https://twitter.com/sebaaltonen/status/1790822571937562744)
+* [A Primer on Bézier Curves](https://pomax.github.io/bezierinfo/)
 
 ## 線性代數
 * [Essence of linear algebra](https://www.youtube.com/watch?v=fNk_zzaMoSs&list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab)
