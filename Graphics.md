@@ -366,6 +366,7 @@
 # 水
 * [Decided to check out how water is rendered in Counter-Strike 2.](https://bsky.app/profile/hillsguy.bsky.social/post/3lrc7446dzs2j)
   * [I'll add a bit more context here for anyone interested.](https://bsky.app/profile/skilful.bsky.social/post/3lrjdpb7gas24)
+* [Deconstructing the water effect in Super Mario Sunshine](https://blog.mecheye.net/2018/03/deconstructing-the-water-effect-in-super-mario-sunshine/)
 
 
 # 舊系統
