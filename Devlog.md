@@ -134,5 +134,8 @@
   * [Technical art deep dive: How Cairn renders gameplay-specific rock materials using 3D blendmaps](https://unity.com/blog/cairn-technical-art-rendering-gameplay-rock-materials)
   * [Cairn: Rock Rendering](https://www.artstation.com/artwork/AZzrJm)
   * [Cairn: Wall Clippers](https://www.artstation.com/artwork/BkE9E6)
-* Messenger
-  * [Messenger](https://www.awwwards.com/messenger.html)
+* [Messenger](https://www.awwwards.com/messenger.html)
+* [How Fumi Games blends 2D animation and 3D worlds in Unity for MOUSE: P.I. For Hire](https://unity.com/resources/fumi-games-mouse-pi-for-hire)
+ * PowerSprite Animator
+ * Remap packed sprite
+ * [Sales](https://wcsecure.weblink.com.au/pdf/PLY/03087513.pdf)
