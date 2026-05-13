@@ -221,6 +221,10 @@
 * [Viewing images](https://wolf.nereid.pl/posts/image-viewer/)
 
 
+# Atmosphere
+* [On Rendering the Sky, Sunsets, and Planets](https://blog.maximeheckel.com/posts/on-rendering-the-sky-sunsets-and-planets/)
+
+
 # 2D Sprite Filtering
 * [Tim Soret 評八方旅人](https://twitter.com/timsoret/status/1017673147590561793)
   * [Tim Soret 實作示範](https://twitter.com/timsoret/status/1017676352726687744)
