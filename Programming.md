@@ -398,6 +398,8 @@
 
 # 下雲
 * [AWS to Bare Metal Two Years Later: Answering Your Toughest Questions About](https://oneuptime.com/blog/post/2025-10-29-aws-to-bare-metal-two-years-later/view)
+## 下美國雲
+* [How I Moved My Digital Stack to Europe](https://monokai.com/articles/how-i-moved-my-digital-stack-to-europe/)
 
 # 歷史
 * [The Art of Code - Dylan Beattie](https://www.youtube.com/watch?v=6avJHaC3C2U)
