@@ -215,6 +215,7 @@
 * [Coding Adventure: Rendering Text](https://youtu.be/SO83KQuuZvg)
 * [Rendering Crispy Text On The GPU](https://osor.io/text)
 * [Font Rendering from First Principles](https://mccloskeybr.com/articles/font_rendering.html)
+* [Why is rendering text so complicated?](https://youtu.be/4soZ33MvlW4)
 
 
 # Image Display
