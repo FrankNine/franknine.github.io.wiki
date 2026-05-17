@@ -423,6 +423,9 @@
     * 容器內有 Code index cache/warmup
   * 開 Office hour 給其他開發者，On-call 輪值
   * 當自己 Vender for Company，把內部工具當 Product 維護
+* [Scaling Uber with Thuan Pham (Uber’s first CTO)](https://youtu.be/3jjRNVfm3V4)
+  * 有時高速成長下 Run-way 長度不足以建構完美的方案，像是 Uber
+  * Junior 有動力、體力盡量學習，Serior 找能製造 Big Impact 的位置，之後是回饋周遭與社會
 * [The Ingredients of a Productive Monorepo](https://blog.swgillespie.me/posts/monorepo-ingredients/)
   * O(repo) 的 Source Control (市面上所有的 Source Control) 都不適合管理 Monorepo，要是 O(change)
   * Target Determinator
