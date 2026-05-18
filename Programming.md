@@ -446,6 +446,10 @@
 * [A Brief, Incomplete, and Mostly Wrong History of Programming Languages](https://james-iry.blogspot.com/2009/05/brief-incomplete-and-mostly-wrong.html)
 * [Programming Sucks](https://www.stilldrinking.org/programming-sucks)
   * [Programming Still Sucks.](https://www.stvn.sh/writing/programming-still-sucks-fqffhyp)
+* [The third hard problem](https://mmapped.blog/posts/48-the-third-hard-problem)
+  * Naming, Cache Invalidation 之後的 Tree mapping
+  * 知識是網狀 (Web) 的，寫下來（寫成書）或表達出來是樹狀的
+  * 序列化過程中犧牲了那些鏈結？
 ## API
 * [Jokes and Humour in the public Android API](https://voxelmanip.se/2025/06/14/jokes-and-humour-in-the-public-android-api/)
 * [CNLabelContactRelationYoungerCousinMothersSiblingsDaughterOrFathersSistersDaughter](https://developer.apple.com/documentation/contacts/cnlabelcontactrelationyoungercousinmotherssiblingsdaughterorfatherssistersdaughter)
