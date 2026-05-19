@@ -103,6 +103,9 @@
 * [What is the difference between framebuffer and image in Vulkan?](https://stackoverflow.com/questions/39557141/what-is-the-difference-between-framebuffer-and-image-in-vulkan)
 * [How I learned Vulkan and wrote a small game engine with it](https://edw.is/learning-vulkan/)
 
+# DirectX 12
+* [Compute with DirectX 12](https://stefanpijnacker.nl/article/compute-with-directx12-part-1/)
+
 
 # 數學
 * [3Blue1Brown](https://www.youtube.com/@3blue1brown)
