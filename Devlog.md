@@ -139,3 +139,4 @@
   * PowerSprite Animator
   * Remap packed sprite
   * [Sales](https://wcsecure.weblink.com.au/pdf/PLY/03087513.pdf)
+* [神は細部に宿る――「学園アイドルマスター」3Dキャラ・背景・ライブ演出はいかにこだわり抜かれ，生まれたのか？［CEDEC 2024］](https://www.4gamer.net/games/778/G077853/20240822037/)
