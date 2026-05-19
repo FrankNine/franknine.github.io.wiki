@@ -206,6 +206,11 @@
 * [Optimizing tile-based light culling](https://wickedengine.net/2018/01/optimizing-tile-based-light-culling/)
 
 
+# UI Layout
+* [How Clay's UI Layout Algorithm Works](https://youtu.be/by9lQvpvMIc)
+* [10 years of Dear ImGui 🎉](https://github.com/ocornut/imgui/issues/7892)
+
+
 # Font Rendering
 * [Slug Font Rendering Library](http://sluglibrary.com/)
   * [Optimizing Glyphs for Real-Time Vector Rendering](https://terathon.com/optimizing_glyphs_lengyel.pdf)
