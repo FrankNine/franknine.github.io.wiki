@@ -11,3 +11,5 @@
   * 你的創意技能不是你的技能，每次漲價就可能會被收回去。
 ## Blender
 * [Blender Shortcuts](https://hollisbrown.github.io/blendershortcuts/)
+## Photoshop UXP
+* [PSUXPScriptExamples](https://github.com/tokyosheep/PSUXPScriptExamples)
