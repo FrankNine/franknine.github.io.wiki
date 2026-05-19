@@ -140,3 +140,8 @@
   * Remap packed sprite
   * [Sales](https://wcsecure.weblink.com.au/pdf/PLY/03087513.pdf)
 * [神は細部に宿る――「学園アイドルマスター」3Dキャラ・背景・ライブ演出はいかにこだわり抜かれ，生まれたのか？［CEDEC 2024］](https://www.4gamer.net/games/778/G077853/20240822037/)
+* [「ギルティギア」シリーズ、輪郭線を自在に操る「背面法」実装テクニック【CEDEC2024】](https://game.watch.impress.co.jp/docs/kikaku/1617901.html)
+* [“トーレルーフ”の裏側で何があったのか。「ティアーズ オブ ザ キングダム」開発陣が語る，一貫した実装と効率化の重要性［CEDEC 2024］](https://www.4gamer.net/games/578/G057883/20240825001/)
+* [『ゼルダの伝説 ティアキン』の空島は“積極的に放置”されていた。空、地上、地底の3つの世界と制作環境のすべてをシームレスにつないだ技術【CEDEC2024】](https://www.famitsu.com/article/202408/15204)
+* [【CEDEC 24】《薩爾達傳說 王國之淚》餘料建造完成之前「為了準備而做的準備」講座](https://gnn.gamer.com.tw/detail.php?sn=273294)
+* [【CEDEC 24】原田勝弘以《鐵拳》系列引申格鬥遊戲的歷史與未來](https://gnn.gamer.com.tw/detail.php?sn=272899)
