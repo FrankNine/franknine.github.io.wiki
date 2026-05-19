@@ -78,6 +78,9 @@
   * gRPC 控制安裝在手機上的 Build
   * Unity gRPC Build Patch: https://github.com/grpc/grpc/issues/22485#issuecomment-933666885
 * [PlatinumGames Official Blog - Creating an Automated Bug Checker](https://www.platinumgames.com/official-blog/article/6968)
+* 遠端裝置控制
+  * [OpenSTF](https://github.com/DeviceFarmer/stf)
+  * [scrcpy](https://github.com/Genymobile/scrcpy)
 
 
 # 音效
