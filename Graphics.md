@@ -181,6 +181,8 @@
 * [Tom Forsyth](https://tomforsyth1000.github.io/blog.wiki.html)
 * [Premultiplied alpha](https://web.archive.org/web/20210210051822/https://microsoft.github.io/Win2D/html/PremultipliedAlpha.htm)
 
+# Framebuffer
+* [Two-channel framebuffers for next-gen color schemes](http://www.codersnotes.com/notes/two-channel/)
 
 # Oblique
 * [Oblique Near-Plane Clipping with Orthographic Camera](https://aras-p.info/texts/obliqueortho.html)
