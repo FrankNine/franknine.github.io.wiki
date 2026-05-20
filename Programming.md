@@ -396,6 +396,10 @@
   * 最接近使用者的 Orchestration 介面最有價值
   * 成立 Cloud Native 基金會避免原來條款寫要給 Google Re-license 權利造成 Contributor 遲疑
 
+# Visual Programming
+* [We need visual programming. No, not like that.](https://blog.sbensu.com/posts/demand-for-visual-programming/)
+* [Where Should Visual Programming Go?](https://tonsky.me/blog/diagrams/)
+
 # 下雲
 * [AWS to Bare Metal Two Years Later: Answering Your Toughest Questions About](https://oneuptime.com/blog/post/2025-10-29-aws-to-bare-metal-two-years-later/view)
 ## 下美國雲
