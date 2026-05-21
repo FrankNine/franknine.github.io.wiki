@@ -2,13 +2,19 @@
 * [CUSTOM GAME ENGINES: A Small Study](https://gist.github.com/raysan5/909dc6cf33ed40223eb0dfe625c0de74)
 ## Ubisoft Anvil
 * [From Assassin's Creed to Rainbow Six Siege: Anvil brings iconic games to life for 20 years](https://youtu.be/klKqvrKYKTs)
+
 ## Remedy Northlight
 * [Showcasing new Northlight technology in Alan Wake 2](https://www.remedygames.com/article/how-northlight-makes-alan-wake-2-shine)
+
+## IO Glacier
+* [Inside 007 First Light - A Deep Dive Into The Evolved Glacier Engine](https://youtu.be/m0SJ9i9RtRg)
+
 ## Stingray / Our Machinery
 * https://bitsquid.blogspot.com/
 * [Physical Design of The Machinery](https://ruby0x1.github.io/machinery_blog_archive/post/physical-design/index.html)
 * [Our Machinery](https://web.archive.org/web/20210518021244/https://ourmachinery.com/post/)
   * [The Story behind The Truth: Designing a Data Model](https://web.archive.org/web/20220727114600/https://ourmachinery.com/post/the-story-behind-the-truth-designing-a-data-model/)
+
 ## Unreal
 * [Unreal Engine powers Marvel Rivals to create a new multiverse of Marvel Heroes](https://www.unrealengine.com/en-US/developer-interviews/unreal-engine-powers-marvel-rivals-to-create-a-new-multiverse-of-marvel-heroes)
 * [On ABZÛ we ripped out multiplayer and lots of other cruft from AActor and UPrimitiveComponent](https://news.ycombinator.com/item?id=43618250)
@@ -30,6 +36,7 @@
 * Mike Acton
   * [Port a Unity Game to Your Own Engine](https://www.altdevarts.com/p/port-a-unity-game-to-your-own-engine)
 * [Making Video Games in 2025 (without an engine)](https://noelberry.ca/posts/making_games_in_2025/)
+
 ## WASM
 * [Porting Terraria and Celeste to WebAssembly](https://velzie.rip/blog/celeste-wasm)
 
@@ -52,6 +59,7 @@
   * [Myths and Misconceptions of Frame Pacing](https://www.youtube.com/watch?v=_zpS1p0_L_o)
   * [Advanced Graphics Techniques Tutorial: The Elusive Frame Timing: A Case Study for Smoothness Over Speed](https://gdcvault.com/play/1025031/Advanced-Graphics-Techniques-Tutorial-The)
 * [Smash Ultimate Input Lag Analysis (Button2Pixel)](https://www.youtube.com/watch?v=FWqSODoookc)
+
 ## Unity 50Hz Fixed Update vs 60Hz Camera Update
 * [The Unity Engine's 50Hz Physics Problem Strikes Again!](https://youtu.be/drDdNPogb9s)
 * [Timesteps and Achieving Smooth Motion in Unity](https://kinematicsoup.com/news/2016/8/9/rrypp5tkubynjwxhxjzd42s3o034o8)
@@ -60,6 +68,7 @@
 # Allocator
 * [Memory Allocation Strategies](https://www.gingerbill.org/series/memory-allocation-strategies/)
 * [glibc malloc原理简析](https://www.openeuler.org/zh/blog/wangshuo/Glibc%20Malloc%20Principle/Glibc_Malloc_Principle.html)
+
 ## Arena
 * [Untangling Lifetimes: The Arena Allocator](https://www.rfleury.com/p/untangling-lifetimes-the-arena-allocator)
 * [Enter The Arena (Talk)](https://www.rfleury.com/p/enter-the-arena-talk)
@@ -68,6 +77,7 @@
 
 # Data-Oriented
 * [Building An Object System: Features, Tradeoffs, and Pitfalls](https://gdcvault.com/play/1022628/Building-An-Object-System-Features)
+
 ## ECS
 * Sebastian Aaltonen
   * https://twitter.com/sebaaltonen/status/1917457192027918356
@@ -75,8 +85,10 @@
 * 云风
   * [浅谈《守望先锋》中的 ECS 构架](https://blog.codingnow.com/2017/06/overwatch_ecs.html)
   * [ECS 的 entity 集合维护](https://blog.codingnow.com/2017/12/ecs_entity_changeset.html)
+
 ## Source Available
 * https://twitter.com/id_aa_carmack/status/1895507887658578403
+
 ## Console
 * https://twitter.com/ID_AA_Carmack/status/1833942151165596122
 
