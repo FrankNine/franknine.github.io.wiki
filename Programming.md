@@ -444,6 +444,9 @@
 * GTA 開發沒有 Code Review https://twitter.com/bmcnett/status/1904519591633584168
 * [Nobody Gets Promoted for Simplicity](https://terriblesoftware.org/2026/03/03/nobody-gets-promoted-for-simplicity/)
 
+# IDE
+* [A History of IDEs at Google](https://laurent.le-brun.eu/blog/a-history-of-ides-at-google)
+
 # 雜項
 * [left-pad](https://azerkoculu.com/posts/left-pad)
   * left-pad 作者的回憶
