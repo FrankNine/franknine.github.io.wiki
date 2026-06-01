@@ -274,6 +274,9 @@
 ## Go
 * [Lies we tell ourselves to keep using Golang](https://fasterthanli.me/articles/lies-we-tell-ourselves-to-keep-using-golang)
 
+## Prolog
+* [Prolog Basics Explained with Pokémon](https://unplannedobsolescence.com/blog/prolog-basics-pokemon/)
+
 ## UML
 * [Evolution of software architecture with the co-creator of UML (Grady Booch)](https://www.youtube.com/watch?v=u7WaC429YcU)
 
