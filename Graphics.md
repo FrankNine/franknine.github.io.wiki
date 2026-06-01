@@ -70,6 +70,7 @@
 * [無限走廊](https://x.com/kameinon/status/1967185431197622521)
 * [Herbie](https://herbie.uwplse.org/doc/latest/tutorial.html)
   * 算式改善工具
+* [It's OK to compare floating-points for equality](https://lisyarus.github.io/blog/posts/its-ok-to-compare-floating-points-for-equality.html)
 
 # Z-Buffer
 * [Depth Precision Visualized](https://developer.nvidia.com/content/depth-precision-visualized)
