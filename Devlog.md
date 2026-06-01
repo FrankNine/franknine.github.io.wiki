@@ -155,3 +155,8 @@
   * [『ゴーストトリック』開発後記onインサイド(第4回)・・・巧節をローカライズする苦労とは](https://www.inside-games.jp/article/2010/08/20/43859.html)
   * [『ゴーストトリック』開発後記onインサイド(第5回)・・・巧ディレクターそして竹下プロデューサーに聞く](https://www.inside-games.jp/article/2010/08/30/43995.html)
 * [Constructing Phonopolis](https://youtu.be/OQlhwM2qw2g)
+* SIGONO
+  * 心相吾山
+    * [2D 畫得很爽進 3D 變災難現場：《OPUS：心相吾山》主角設計翻車實錄](https://medium.com/@sigono/2d-%E7%95%AB%E5%BE%97%E5%BE%88%E7%88%BD%E9%80%B2-3d-%E8%AE%8A%E7%81%BD%E9%9B%A3%E7%8F%BE%E5%A0%B4-opus-%E5%BF%83%E7%9B%B8%E5%90%BE%E5%B1%B1-%E4%B8%BB%E8%A7%92%E8%A8%AD%E8%A8%88%E7%BF%BB%E8%BB%8A%E5%AF%A6%E9%8C%84-0360f0f34939)
+    * [不能迷路又要有趣，關卡設計也太難了吧！《OPUS：心相吾山》關卡引導設計](https://medium.com/@sigono/%E7%8E%A9%E5%AE%B6%E8%B5%B0%E5%BE%97%E9%A0%86-%E6%98%AF%E5%9B%A0%E7%82%BA%E6%88%91%E5%80%91%E5%85%88%E7%8E%A9%E5%A3%9E%E5%B9%BE%E7%99%BE%E9%81%8D-opus-%E5%BF%83%E7%9B%B8%E5%90%BE%E5%B1%B1-%E9%97%9C%E5%8D%A1%E5%BC%95%E5%B0%8E%E8%A8%AD%E8%A8%88-95da8ff43d35)
+    * [老車站、鐵皮屋、大同電鍋、記憶裡的夢中故鄉：《OPUS：心相吾山》美術團隊的視覺創作幕後](https://medium.com/@sigono/%E8%80%81%E8%BB%8A%E7%AB%99-%E9%90%B5%E7%9A%AE%E5%B1%8B-%E5%A4%A7%E5%90%8C%E9%9B%BB%E9%8D%8B-%E8%A8%98%E6%86%B6%E8%A3%A1%E7%9A%84%E5%A4%A2%E4%B8%AD%E6%95%85%E9%84%89-opus-%E5%BF%83%E7%9B%B8%E5%90%BE%E5%B1%B1-%E7%BE%8E%E8%A1%93%E5%9C%98%E9%9A%8A%E7%9A%84%E8%A6%96%E8%A6%BA%E5%89%B5%E4%BD%9C%E5%B9%95%E5%BE%8C-28db9d3e9f58)
