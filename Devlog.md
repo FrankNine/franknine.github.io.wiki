@@ -154,3 +154,4 @@
   * [『ゴーストトリック』開発後期onインサイド(第3回)・・・プログラムと背景の苦労点は?](https://www.inside-games.jp/article/2010/08/13/43746.html)
   * [『ゴーストトリック』開発後記onインサイド(第4回)・・・巧節をローカライズする苦労とは](https://www.inside-games.jp/article/2010/08/20/43859.html)
   * [『ゴーストトリック』開発後記onインサイド(第5回)・・・巧ディレクターそして竹下プロデューサーに聞く](https://www.inside-games.jp/article/2010/08/30/43995.html)
+* [Constructing Phonopolis](https://youtu.be/OQlhwM2qw2g)
