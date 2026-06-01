@@ -32,6 +32,7 @@
   * 互動式光的數學式教學
 * [Ray Optics Simulation](https://ricktu288.github.io/ray-optics/)
 * [Half Lambert](https://developer.valvesoftware.com/wiki/Half_Lambert)
+* [Surfel-based global illumination on the web](https://juretriglav.si/surfel-based-global-illumination-on-the-web/)
 
 
 # GPU
