@@ -320,8 +320,13 @@
 * [Video Game Blurs (and how the best one works)](https://blog.frost.kiwi/dual-kawase/)
 
 
+# Spherical Harmonics
+* [Introduction to Spherical Harmonics for Graphics Programmers](https://gpfault.net/posts/sph.html)
+
+
 # Gaussian Splatting
 * [3D Gaussian Splatting in a Weekend](https://bfeldman.me/3dgs-weekend/)
+
 
 # Texel Splatting
 * [Texel Splatting](https://dylanebert.com/texel-splatting/)
