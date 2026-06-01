@@ -122,6 +122,9 @@
 * [Neuschwanstein Castle](https://imgur.com/gallery/zelda-to-chrono-trigger-history-of-gamings-favorite-castle-AhEcrXS)
 * [Game Design Essentials: 20 RPGs](https://web.archive.org/web/20260428164248/https://www.gamedeveloper.com/design/game-design-essentials-20-rpgs)
 * [The Strange Melancholy of Slaying Monsters](https://thereader.mitpress.mit.edu/the-strange-melancholy-of-slaying-monsters/)
+* [The amazing mail sent to a video game publisher](https://www.gamefile.news/p/panic-mail-arco-despelote-time-flies-thank-goodness-teeth)
+  * 實體遊戲獎勵與玩家回贈
+  * [Activision patches](https://www.ataricompendium.com/game_library/memorabilia/patches/activision_patches/activision_patches.html)
 
 
 # 音樂
