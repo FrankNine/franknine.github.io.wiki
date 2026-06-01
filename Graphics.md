@@ -33,6 +33,7 @@
 * [Ray Optics Simulation](https://ricktu288.github.io/ray-optics/)
 * [Half Lambert](https://developer.valvesoftware.com/wiki/Half_Lambert)
 * [Surfel-based global illumination on the web](https://juretriglav.si/surfel-based-global-illumination-on-the-web/)
+* [Physically based rendering from first principles](https://imadrahmoune.com/pbr/)
 
 
 # GPU
