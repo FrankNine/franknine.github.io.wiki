@@ -72,6 +72,11 @@
 * [Herbie](https://herbie.uwplse.org/doc/latest/tutorial.html)
   * 算式改善工具
 * [It's OK to compare floating-points for equality](https://lisyarus.github.io/blog/posts/its-ok-to-compare-floating-points-for-equality.html)
+* [Debugging Across Time and Platforms: The Power of Determinism | AI and Games Conference 2025](https://youtu.be/H3B_C0qV3ok)
+  * IEEE 754 Strict mode vs fastmath
+  * 但是 IEEE 754 不包含三角函數，需要自己實作
+* [Day 1 of UE/Main dev tree having disabled "fast math" for Windows editor builds.](https://mastodon.gamedev.place/@rygorous/116581307538089783)
+
 
 # Z-Buffer
 * [Depth Precision Visualized](https://developer.nvidia.com/content/depth-precision-visualized)
