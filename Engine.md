@@ -24,6 +24,7 @@
 * [『鳴潮』におけるレイトレーシング――光で描くアニメ風オープンワールド | Unreal Fest Tokyo 2025](https://www.docswell.com/s/EpicGamesJapan/58W89L-UE_UFT2025_KUROGAMES)
 * [「ライブアライブ」28年前の作品をHD-2Dで蘇らせる挑戦 | UNREAL FEST WEST ’22](https://youtu.be/LHo0PCS6X88)
 * [GPU Profiling in Unreal Engine 5.7 for "Far Far West"](https://youtu.be/3qgd4glfIR0)
+* [Complete Game Optimization for Unreal Engine 5](https://courses.tomlooman.com/p/unrealperformance)
 
 ## Godot
 * [On Evaluating Godot](https://caseyyano.com/on-evaluating-godot-b35ea86e8cf4)
