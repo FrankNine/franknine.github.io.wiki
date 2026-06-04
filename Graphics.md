@@ -77,6 +77,7 @@
   * 但是 IEEE 754 不包含三角函數，需要自己實作
 * [Day 1 of UE/Main dev tree having disabled "fast math" for Windows editor builds.](https://mastodon.gamedev.place/@rygorous/116581307538089783)
 * [Origin of Quake3's Fast InvSqrt()](https://www.beyond3d.com/content/articles/8/)
+  * [This is a copy of a drafted paper by Prof W. Kahan and K.C. Ng, written in May, 1986](https://github.com/freemint/fdlibm/blob/master/e_sqrt.c#L215)
 
 
 # Z-Buffer
