@@ -70,6 +70,9 @@
 * [Timesteps and Achieving Smooth Motion in Unity](https://kinematicsoup.com/news/2016/8/9/rrypp5tkubynjwxhxjzd42s3o034o8)
 * [Rigidbody.interpolation](https://docs.unity3d.com/ScriptReference/Rigidbody-interpolation.html)
 
+# Culling
+* [Modern rendering culling techniques](https://krupitskas.com/posts/modern_culling_techniques/)
+
 # Allocator
 * [Memory Allocation Strategies](https://www.gingerbill.org/series/memory-allocation-strategies/)
 * [glibc malloc原理简析](https://www.openeuler.org/zh/blog/wangshuo/Glibc%20Malloc%20Principle/Glibc_Malloc_Principle.html)
