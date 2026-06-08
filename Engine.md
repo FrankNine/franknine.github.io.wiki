@@ -61,6 +61,10 @@
   * [Advanced Graphics Techniques Tutorial: The Elusive Frame Timing: A Case Study for Smoothness Over Speed](https://gdcvault.com/play/1025031/Advanced-Graphics-Techniques-Tutorial-The)
 * [Smash Ultimate Input Lag Analysis (Button2Pixel)](https://www.youtube.com/watch?v=FWqSODoookc)
 
+## FPS
+* [How to Implement an FPS Counter](https://vplesko.com/posts/how_to_implement_an_fps_counter.html)
+  * [HN](https://news.ycombinator.com/item?id=47857563)
+
 ## Unity 50Hz Fixed Update vs 60Hz Camera Update
 * [The Unity Engine's 50Hz Physics Problem Strikes Again!](https://youtu.be/drDdNPogb9s)
 * [Timesteps and Achieving Smooth Motion in Unity](https://kinematicsoup.com/news/2016/8/9/rrypp5tkubynjwxhxjzd42s3o034o8)
