@@ -374,6 +374,9 @@
 # Async
 * [async/await is just the do-notation of the Promise monad](https://web.archive.org/web/20210803021408/https://gist.github.com/MaiaVictor/bc0c02b6d1fbc7e3dbae838fb1376c80)
 
+# Package Management
+* [Package Managers are Evil](https://www.gingerbill.org/article/2025/09/08/package-managers-are-evil/)
+
 # Backend API
 * [Problem Details (RFC 9457): Doing API Errors Well](https://swagger.io/blog/problem-details-rfc9457-doing-api-errors-well)
 * [Problem Details (RFC 9457): Getting Hands-On with API Error Handling](https://swagger.io/blog/problem-details-rfc9457-api-error-handling/)
