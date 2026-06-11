@@ -50,3 +50,4 @@
   * [TGA颁奖已经过去了一天，错峰出来说几句心里话](https://m.weibo.cn/detail/5111567333196223)
 * [打倒风车的人：独立游戏制作人 Artless 访谈](https://indienova.com/indie-game-development/interview-with-chinese-indie-game-developer-artless/)
 * [EA五年的戴森球，还没有建完](https://www.chuapp.com/article/291217.html)
+* [[翻譯] 東方紅魔鄉：New Classic 製作發表會](https://archive.is/mbB4q#selection-97.0-97.28)
