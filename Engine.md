@@ -28,6 +28,7 @@
 
 ## Godot
 * [On Evaluating Godot](https://caseyyano.com/on-evaluating-godot-b35ea86e8cf4)
+* [Shipping VR in Godot: Troubles, Victories and Reality](https://www.claire-blackshaw.com/blog/2026/04/shipping_vr_godot/)
 
 ## 自製
 * [Tyler Glaiel - Open Source libraries I use in my game engine and really like a lot](https://twitter.com/TylerGlaiel/status/1642625030940131328)
