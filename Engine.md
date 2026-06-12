@@ -112,3 +112,11 @@
 # Profiling
 # [tracy](https://github.com/wolfpld/tracy)
 * [Profiling without Source code – how I diagnosed Trackmania stuttering](https://larstofus.com/2025/07/27/profiling-without-source-code-how-i-diagnosed-trackmania-stuttering/)
+
+# Middleware
+## Wwise
+* [Limbo Sample](https://www.audiokinetic.com/en/learning/samples/limbo/)
+## FMOD
+* [FMOD Celeste](https://www.fmod.com/docs/2.02/studio/appendix-a-celeste.html)
+  * Celeste FMOD 專案檔可供下載
+  * [Celeste FMOD Commentary](https://www.twitch.tv/videos/248998904)
