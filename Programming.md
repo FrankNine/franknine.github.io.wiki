@@ -446,6 +446,10 @@
   *  Array of Structure vs Structure of Array
 * GTA 開發沒有 Code Review https://twitter.com/bmcnett/status/1904519591633584168
 * [Nobody Gets Promoted for Simplicity](https://terriblesoftware.org/2026/03/03/nobody-gets-promoted-for-simplicity/)
+## 做預防性措施能見度不高
+* [Nobody ever gets credit for fixing problems that never happened](https://web.mit.edu/nelsonr/www/Repenning=Sterman_CMR_su01_.pdf)
+* [Doing nothing at work](https://www.seangoedecke.com/doing-nothing-at-work/)
+
 
 # IDE
 * [A History of IDEs at Google](https://laurent.le-brun.eu/blog/a-history-of-ides-at-google)
