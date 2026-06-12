@@ -94,6 +94,7 @@
 * 云风
   * [浅谈《守望先锋》中的 ECS 构架](https://blog.codingnow.com/2017/06/overwatch_ecs.html)
   * [ECS 的 entity 集合维护](https://blog.codingnow.com/2017/12/ecs_entity_changeset.html)
+* [Archetypal ECS Considered Harmful?](https://moonside.games/posts/archetypal-ecs-considered-harmful/)
 
 ## Source Available
 * https://twitter.com/id_aa_carmack/status/1895507887658578403
