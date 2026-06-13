@@ -88,6 +88,7 @@
 * [Building An Object System: Features, Tradeoffs, and Pitfalls](https://gdcvault.com/play/1022628/Building-An-Object-System-Features)
 
 ## ECS
+* [The First Entity Component System - An Interview with Marc LeBlanc](https://youtu.be/73Do0OScoOU)
 * Sebastian Aaltonen
   * https://twitter.com/sebaaltonen/status/1917457192027918356
 * [Entity Component System FAQ](https://github.com/SanderMertens/ecs-faq)
