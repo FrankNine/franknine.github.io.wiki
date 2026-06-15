@@ -2,6 +2,7 @@
 * [Darius Kazemi, Tiny Subversions](https://youtu.be/l_F9jxsfGCw)
   * 病毒式爆紅是不能控制的
   * 完全相同的東西可以試兩次一次不會爆，第二次起飛
+* [What the Fuck Happened to Nerds](https://mrmarket.lol/what-the-fuck-happened-to-nerds/)
 
 # Case Study
 * [蝦皮衰落幕後：最像中國公司的東南亞巨頭全球化亂象](https://finance.technews.tw/2022/08/10/shopee-raod/)
