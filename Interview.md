@@ -25,6 +25,8 @@
 * Bruce Straley
   * [The Last of Us director explains why he left Naughty Dog](https://www.polygon.com/bruce-straley-naughty-dog-exit-interview/)
     * > ‘I was working really, really hard at something that wasn’t mine.’
+* Bennett Foddy
+  * [NYU Game Center Lecture Series Presents Bennett Foddy](https://youtu.be/Th6wXgKDse8)
 * Hideo Kojima
   * [The life and death of Hideo Kojima](https://www.gq-magazine.co.uk/article/hideo-kojima-interview)
     * 幾乎喪失視力
