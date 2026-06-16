@@ -110,6 +110,9 @@
 # Collision Detection
 * [Collision Detection - Jeff Thompson](https://jeffreythompson.org/collision-detection/)
 
+# Fiber
+* [Parallelizing the Naughty Dog Engine Using Fibers](https://www.gdcvault.com/play/1022186/Parallelizing-the-Naughty-Dog-Engine)
+
 # Profiling
 # [tracy](https://github.com/wolfpld/tracy)
 * [Profiling without Source code – how I diagnosed Trackmania stuttering](https://larstofus.com/2025/07/27/profiling-without-source-code-how-i-diagnosed-trackmania-stuttering/)
