@@ -43,6 +43,8 @@
   * https://twitter.com/griff_/status/1815836996616454145
 * Factorio FFF
   * [#317 - New pathfinding algorithm](https://factorio.com/blog/post/fff-317)
+* Stardew Valley
+  * [Stardew Valley 10-year Anniversary Video](https://youtu.be/geiTg6Z7w3A)
 * 國津神
   * [Making of Kunitsu-Gami: Path of the Goddess - #1 Setting](https://youtu.be/guYEYRLGtuc)
   * [Making of Kunitsu-Gami: Path of the Goddess - #2 Characters](https://youtu.be/f4o1kZoWSlM)
