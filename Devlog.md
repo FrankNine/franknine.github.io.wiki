@@ -168,3 +168,4 @@
     * [《OPUS：龍脈常歌》遊戲美術開發 — 機械設計](https://medium.com/@sigono/opus-%E9%BE%8D%E8%84%88%E5%B8%B8%E6%AD%8C-%E9%81%8A%E6%88%B2%E7%BE%8E%E8%A1%93%E9%96%8B%E7%99%BC-%E6%A9%9F%E6%A2%B0%E8%A8%AD%E8%A8%88-1c1edb3c0574)
     * [《OPUS：龍脈常歌》遊戲美術開發 — 遊戲插圖設計](https://medium.com/@sigono/opus-%E9%BE%8D%E8%84%88%E5%B8%B8%E6%AD%8C-%E9%81%8A%E6%88%B2%E7%BE%8E%E8%A1%93%E9%96%8B%E7%99%BC-%E9%81%8A%E6%88%B2%E6%8F%92%E5%9C%96%E8%A8%AD%E8%A8%88-e7e3a5aa3d7b)
 * [Making of The Room](https://www.flickr.com/photos/fireproofgames/albums/72157634088807410/with/9026327570)
+* [舔壽司的好日子](https://qwe321qwe321qwe321.github.io/posts/45789/)
