@@ -89,6 +89,9 @@
 
 ## ECS
 * [The First Entity Component System - An Interview with Marc LeBlanc](https://youtu.be/73Do0OScoOU)
+  * Column major, array of component that can be indexed by entity ID
+  * 沒有強調 DoD
+  * 1-1 Link
 * Sebastian Aaltonen
   * https://twitter.com/sebaaltonen/status/1917457192027918356
 * [Entity Component System FAQ](https://github.com/SanderMertens/ecs-faq)
