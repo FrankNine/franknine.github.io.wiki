@@ -92,6 +92,7 @@
   * Column major, array of component that can be indexed by entity ID
   * 沒有強調 DoD
   * 1-1 Link
+* [Thoughts on ECS](https://blog.voxagon.se/2025/03/28/thoughts-on-ecs.html)
 * Sebastian Aaltonen
   * https://twitter.com/sebaaltonen/status/1917457192027918356
 * [Entity Component System FAQ](https://github.com/SanderMertens/ecs-faq)
@@ -99,6 +100,8 @@
   * [浅谈《守望先锋》中的 ECS 构架](https://blog.codingnow.com/2017/06/overwatch_ecs.html)
   * [ECS 的 entity 集合维护](https://blog.codingnow.com/2017/12/ecs_entity_changeset.html)
 * [Archetypal ECS Considered Harmful?](https://moonside.games/posts/archetypal-ecs-considered-harmful/)
+  * 增減 Component 會需要在 Archetype 間搬移資料，Invalidate handle，造成複雜性
+  * 有些東西比 DoD 還快，像是 Spatial Partitioning Data Structure
 
 ## Source Available
 * https://twitter.com/id_aa_carmack/status/1895507887658578403
