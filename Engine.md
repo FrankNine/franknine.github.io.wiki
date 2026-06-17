@@ -94,7 +94,7 @@
   * 1-1 Link
 * [Thoughts on ECS](https://blog.voxagon.se/2025/03/28/thoughts-on-ecs.html)
 * Sebastian Aaltonen
-  * https://twitter.com/sebaaltonen/status/1917457192027918356
+  * https://twitter.com/sebaaltonen/status/1917457192027918356 [Xcancel](https://xcancel.com/sebaaltonen/status/1917457192027918356)
 * [Entity Component System FAQ](https://github.com/SanderMertens/ecs-faq)
 * 云风
   * [浅谈《守望先锋》中的 ECS 构架](https://blog.codingnow.com/2017/06/overwatch_ecs.html)
