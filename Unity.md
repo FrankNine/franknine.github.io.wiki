@@ -310,6 +310,9 @@
 ### FlexBuffers
 * [FlexBuffers for Unity3D](https://mzaks.medium.com/flexbuffers-for-unity3d-4d1ab5c53fbe)
 
+# UnityEngine.Object
+* [Unity Object Fundamentals | U/Day Tokyo 2025](https://youtu.be/wtp0zHe-Opc)
+
 # AssetDatabase
 * [Changes to Assetdatabase APIs](https://discussions.unity.com/t/changes-to-assetdatabase-apis-when-called-during-import/1689358)
 * [AssetDatabase.Refresh() refresher - Unite Copenhagen](https://youtu.be/S2P9n5U9xVw)
