@@ -64,6 +64,7 @@
   * 0 的概念類似於這裡的 Nothing
 * [99 Bottles of OOP](https://sandimetz.com/99bottles)
   * 以小歌唱遊戲逐步加入規則示範 TDD 跟 Refactor 應對需求改變
+* [Duplication is far cheaper than the wrong abstraction](https://sandimetz.com/blog/2016/1/20/the-wrong-abstraction)
 
 ## Test：Ian Cooper
 * [TDD, Where Did It All Go Wrong](https://youtu.be/EZ05e7EMOLM)
