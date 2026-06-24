@@ -244,6 +244,7 @@
 * [Font Rendering from First Principles](https://mccloskeybr.com/articles/font_rendering.html)
 * [Why is rendering text so complicated?](https://youtu.be/4soZ33MvlW4)
 * [Subpixel Text Encoding](https://www.msarnoff.org/millitext/)
+* [An interactive introduction to the terrific experience of rendering Arabic typography and its technical debt](https://lr0.org/blog/p/arabic/?utm_source=aweber&utm_medium=email&utm_campaign=this-week-antlers-dangerous-ties-and-a-tugboat)
 
 
 # Image Display
