@@ -30,6 +30,8 @@
   * 超任用外掛 Ray Tracing 晶片
 * [【レトロゲーム再現】スーパーファミコンの疑似3D 【ゲーム・プログラミング】](https://youtu.be/mt4woV9fiDI)
 * [I put a real-time 3D shader on the Game Boy Color](https://blog.otterstack.com/posts/202512-gbshader/)
+* [Dual NES PPU](https://youtu.be/V2kaV_m4iNU)
+  * [Advanced Nintendo Entertainment System](https://github.com/decrazyo/anes)
 
 
 # 硬體
