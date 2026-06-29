@@ -49,9 +49,6 @@
 * [Best Code Architectures For Indie Games - Jonas Tyroller](https://threadreaderapp.com/thread/1959724694619181139.html)
   * [Original Twitter](https://twitter.com/JonasTyroller/status/1959724694619181139)
 
-# Fat Struct
-* [Avoiding Modern C++ | Anton Mikhailov](https://youtu.be/ShSGHb65f3M)
-
 # Timestep
 * [Fix Your Timestep!](https://gafferongames.com/post/fix_your_timestep/)
 * [How to make your game run at 60fps](https://medium.com/@tglaiel/how-to-make-your-game-run-at-60fps-24c61210fe75)
@@ -103,11 +100,15 @@
   * 增減 Component 會需要在 Archetype 間搬移資料，Invalidate handle，造成複雜性
   * 有些東西比 DoD 還快，像是 Spatial Partitioning Data Structure
 
+## Fat Struct
+* [Avoiding Modern C++ | Anton Mikhailov](https://youtu.be/ShSGHb65f3M)
+* [Fat Structs with Anton](https://youtu.be/-m7lhJ_Mzdg)
+
 ## Source Available
-* https://twitter.com/id_aa_carmack/status/1895507887658578403
+* https://twitter.com/id_aa_carmack/status/1895507887658578403 [XCancel](https://xcancel.com/id_aa_carmack/status/1895507887658578403)
 
 ## Console
-* https://twitter.com/ID_AA_Carmack/status/1833942151165596122
+* https://twitter.com/ID_AA_Carmack/status/1833942151165596122 [XCancel](https://xcancel.com/ID_AA_Carmack/status/1833942151165596122)
 
 # Dependency System (Jobs)
 * [Dependency System 討論 1](https://discord.com/channels/512900509825368065/513705914172178432/1409950446977810673)
