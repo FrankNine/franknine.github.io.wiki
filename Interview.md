@@ -1,10 +1,4 @@
 # 訪談 Interview
-* Davey Wreden - Stanley Parable
-  * [The Game Designer Playing Through His Own Psyche](https://www.newyorker.com/culture/persons-of-interest/the-game-designer-playing-through-his-own-psyche)
-    * [Archive](https://archive.is/NuEsS)
-    * > “an art form in which by far the most ubiquitous form of expression is that of firing a gun.”
-    * > “a culture where violence is understood and implied to be the central means of problem-solving.”
-    * [Wanderstop](https://store.steampowered.com/app/1299460) 
 * Jon Blow
   * Witness
     * [The Most Dangerous Gamer](https://www.theatlantic.com/magazine/archive/2012/05/the-most-dangerous-gamer/308928/)
@@ -20,6 +14,17 @@
       * 之後 Jai 寫的引擎會 Open Source
   * Programming
       * [Jonathan Blow on Why Modern Software is Bloated](https://youtu.be/GOtWR_T2VOk)
+* John Carmack
+  * [There are a few things that I look back on as my mistakes in the early days.](https://twitter.com/ID_AA_Carmack/status/2069799283369345247) [XCancel](https://xcancel.com/ID_AA_Carmack/status/2069799283369345247)
+* Sandy Petersen
+  * [Back to the past. Part 4.1. id Software. Thorny path. Interview with Sandy Petersen. From Doom to Age of Empires.](https://medium.com/@unkndoomer/back-to-the-past-e3c421fb2e70)
+  * [Why Is Quake Like That?](https://youtu.be/MUeu96TKQwU)
+* Davey Wreden - Stanley Parable
+  * [The Game Designer Playing Through His Own Psyche](https://www.newyorker.com/culture/persons-of-interest/the-game-designer-playing-through-his-own-psyche)
+    * [Archive](https://archive.is/NuEsS)
+    * > “an art form in which by far the most ubiquitous form of expression is that of firing a gun.”
+    * > “a culture where violence is understood and implied to be the central means of problem-solving.”
+    * [Wanderstop](https://store.steampowered.com/app/1299460) 
 * Ken Levine
   * [Ken Levine and the Infinite Idaho](https://www.polygon.com/features/2013/1/10/3853198/ken-levine-bioshock-infinite-vgas/)
 * Bruce Straley
