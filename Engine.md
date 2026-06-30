@@ -30,6 +30,12 @@
 * [On Evaluating Godot](https://caseyyano.com/on-evaluating-godot-b35ea86e8cf4)
 * [Shipping VR in Godot: Troubles, Victories and Reality](https://www.claire-blackshaw.com/blog/2026/04/shipping_vr_godot/)
 
+## SimCity GlassBox
+* [SimCity Insider's Look GlassBox Game Engine Introduction](https://youtu.be/vS0qURl_JJY)
+* [SimCity GlassBox Game Engine Scenario 1: The Economic Engine](https://youtu.be/MxTcm1YFKcU)
+* [SimCity GlassBox Game Engine Scenario 2: The Water System](https://youtu.be/Hro0BEquiPE)
+* [SimCity GlassBox Game Engine - Scenario 3: Fire](https://youtu.be/_SfcDW2yJiM)
+
 ## 自製
 * [Tyler Glaiel - Open Source libraries I use in my game engine and really like a lot](https://twitter.com/TylerGlaiel/status/1642625030940131328)
 * [flibit_unreal_unity](https://gist.github.com/flibitijibibo/035087d8736441786b10e8c3879d50dd)
