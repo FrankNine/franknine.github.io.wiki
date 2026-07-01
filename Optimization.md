@@ -1,6 +1,5 @@
 # 總論
 * [Practical Optimizations](https://youtu.be/NAVbI1HIzCE)
-* [How to optimize (almost) anything](https://youtu.be/phbaxNPJxss)
 * [Most Optimization Advice Misses the REAL Problem](https://youtu.be/phbaxNPJxss)
 
 # Profiler
