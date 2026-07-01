@@ -707,6 +707,8 @@
 * [Is Vector3.one slow in Unity?](https://va.lent.in/is-vector3-one-slow/)
 
 ## 記憶體
+* [Understanding Unity memory | Unite 2025](https://youtu.be/0y3erF2tzbI)
+  * [Understanding Memory Management in Unity](https://discussions.unity.com/t/understanding-memory-management-in-unity/1700107)
 * [Memory usage on devices](https://docs.unity3d.com/Packages/com.unity.memoryprofiler@1.1/manual/memory-on-device.html)
 * [Unity Internals: Memory and Performance](https://www.slideshare.net/slideshow/unity-internals-memory-and-performance/35909332#6)
 * [Memory allocator customization](https://docs.unity3d.com/Manual/memory-allocator-customization.html)
