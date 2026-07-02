@@ -47,6 +47,10 @@
   * Excellence is mundane.
 * [Masters of Doom](https://en.wikipedia.org/wiki/Masters_of_Doom)
   * id Software 的故事
+* DOMO
+  * [DOMO铸起轩辕文化之剑：蔡明宏老师访谈 （上）](https://mp.weixin.qq.com/s/rpf-_G95JffaoVUwx1ctYQ) [archive.is](https://archive.ph/Er1uz)
+  * [DOMO：铸造轩辕文化之剑——蔡明宏老师访谈（中）](https://mp.weixin.qq.com/s/G5zQ5z9wWGUebYYsLIu84Q) [archive.is](https://archive.ph/F4naS)
+  * [DOMO：铸造轩辕文化之剑——蔡明宏老师访谈（下）](https://mp.weixin.qq.com/s/3JpvAljmSCc419FgOhGdAw) [archive.is](https://archive.ph/vrKj7)
 * 梅原大吾
   * [Daigo Umehara on Mortality, Nursing Homes, and Experiencing His Decline at 44](https://insideesports.media/p/daigo-umehara-on-mortality-nursing-homes-and-experiencing-his-decline-at-44)
     * 2008 曾經暫時退役到養護機構工作，看到人無可避免的衰退
