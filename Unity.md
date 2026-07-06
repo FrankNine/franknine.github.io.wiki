@@ -763,6 +763,8 @@
 * [Dynamic Batching Vertex Limit](https://discussions.unity.com/t/dynamic-batching-vertex-limit/56927)
 ### Shader Variant
 * [GraphicsStateCollectionについて](https://note.com/wotakuro/n/n98ff2da237f9)
+* [【Unite Seoul 講演アーカイブ】Unity 6 向け ShaderVariant ガイド (ウォームアップとストリッピング)](https://youtu.be/QcKsm2-L9Nw)
+  * [ProfilerModuleForShaderCompile](https://github.com/wotakuro/ProfilerModuleForShaderCompile)
 * [Scriptable Shader Variant Stripping：Reduce 80% Build Time – 可編程著色器變體剔除：減少 80% 建置時間](https://tedsieblog.wordpress.com/2019/09/18/scriptable_shader_variant_stripping/)
 * [一种Shader变体收集和打包编译优化的思路](https://github.com/lujian101/ShaderVariantCollector/blob/master/readme.md)
 ### LoD
