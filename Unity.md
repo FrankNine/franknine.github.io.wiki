@@ -441,6 +441,9 @@
 * [HLSL data types in Unity](https://docs.unity3d.com/Manual/SL-DataTypesAndPrecision.html)
 * [Shader input](https://docs.unity3d.com/Manual/writing-shader-shader-input.html)
 * [Creating Assets with Photogrammetry using a rotating surface](https://docs.unity3d.com/2019.3/Documentation/uploads/ExpertGuides/Creating_Assets_with_Photogrammetry_using_a_rotating_surface.pdf)
+* [Custom Shader FX Nodes - No Boilerplate](https://youtu.be/uFYLIdYXntk)
+  * Unity 6.5 Shader Reflection API
+  * `UNITY_EXPORT_REFLECTION`
 
 # SRP
 ## Batching
