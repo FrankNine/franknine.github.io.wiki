@@ -959,6 +959,9 @@
 ## Speed Tree
 * [Building the Ohi' a Lehua tree in SpeedTree Games](https://youtu.be/ejEXJnEkBsY)
 
+## Tool
+* [
+Editor tooling for A Monster's Expedition - Alan Hazelden (ThinkyCon 2024)](https://youtu.be/98tmqN0bUGc)
 
 # 案例
 * [《恋与深空》首次深度技术分享](https://www.youxituoluo.com/533928)
