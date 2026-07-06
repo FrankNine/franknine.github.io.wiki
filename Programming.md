@@ -451,6 +451,7 @@
 * [Nobody ever gets credit for fixing problems that never happened](https://web.mit.edu/nelsonr/www/Repenning=Sterman_CMR_su01_.pdf)
 * [Doing nothing at work](https://www.seangoedecke.com/doing-nothing-at-work/)
 * [The primary purpose of code review is to find code that will be _hard to maintain_](https://mathstodon.xyz/@mjd/115096720350507897)
+* [Parse, don’t validate](https://lexi-lambda.github.io/blog/2019/11/05/parse-don-t-validate/)
 
 
 # IDE
