@@ -44,6 +44,7 @@
 * Mike Acton
   * [Port a Unity Game to Your Own Engine](https://www.altdevarts.com/p/port-a-unity-game-to-your-own-engine)
 * [Making Video Games in 2025 (without an engine)](https://noelberry.ca/posts/making_games_in_2025/)
+* [INSTRUCTOBOTS reveal! // Nic Barker and Anton Mikhailov (Handmade Network Expo 2026)](https://youtu.be/ibN3t5ahAF8)
 
 ## WASM
 * [Porting Terraria and Celeste to WebAssembly](https://velzie.rip/blog/celeste-wasm)
