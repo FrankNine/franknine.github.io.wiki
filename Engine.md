@@ -90,6 +90,7 @@
 
 # Data-Oriented
 * [Building An Object System: Features, Tradeoffs, and Pitfalls](https://gdcvault.com/play/1022628/Building-An-Object-System-Features)
+* [Andrew Kelley: A Practical Guide to Applying Data Oriented Design (DoD)](https://youtu.be/IroPQ150F6c)
 
 ## ECS
 * [The First Entity Component System - An Interview with Marc LeBlanc](https://youtu.be/73Do0OScoOU)
