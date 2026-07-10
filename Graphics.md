@@ -112,6 +112,7 @@
 # Vulkan
 * [Vulkan Tutorial](https://vulkan-tutorial.com/Introduction)
 * [It's Not About The API - Fast, Flexible, and Simple Rendering in Vulkan](https://youtu.be/7bSzp-QildA) [投影片](https://docs.google.com/presentation/d/1Q094GSIotDeLtApZUXfGopGDmBlltKC6s7NlGwPg1Xc)
+  * 連續記憶體空間，Bump Allocate，傳給 Shader decode [Let's talk about the minimal draw call abstraction.](https://xcancel.com/SebAaltonen/status/1494587075240370178)
 * [API without Secrets: Introduction to Vulkan* Part 1: The Beginning](https://www.intel.com/content/www/us/en/developer/articles/training/api-without-secrets-introduction-to-vulkan-part-1.html)
 * [What is the difference between framebuffer and image in Vulkan?](https://stackoverflow.com/questions/39557141/what-is-the-difference-between-framebuffer-and-image-in-vulkan)
 * [How I learned Vulkan and wrote a small game engine with it](https://edw.is/learning-vulkan/)
