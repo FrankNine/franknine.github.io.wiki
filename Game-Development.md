@@ -51,6 +51,9 @@
 * [The Math of Idle Games, Part II](https://www.sirpinski.com/the-math-of-idle-games-part-ii/)
 * [The Math of Idle Games, Part III](https://www.sirpinski.com/the-math-of-idle-games-part-iii/)
 
+# 工作流程
+* [Gyms, Zoos, and Museums: Your documentation should be in-game](https://youtu.be/5PJRCz0t7yY)
+  * [Blog](https://rystorm.com/blog/gyms-zoos-museums-your-documentation-should-be-in-game)
 
 # 自動化測試
 * [Automated Testing Roundtables](https://autotestingroundtable.com/)
