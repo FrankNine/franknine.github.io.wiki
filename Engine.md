@@ -89,8 +89,14 @@
 * [John Lakos “Local ('Arena') Memory Allocators](https://youtu.be/nZNd5FjSquk)
 
 # Data-Oriented
-* [Building An Object System: Features, Tradeoffs, and Pitfalls](https://gdcvault.com/play/1022628/Building-An-Object-System-Features)
 * [Andrew Kelley: A Practical Guide to Applying Data Oriented Design (DoD)](https://youtu.be/IroPQ150F6c)
+  * Use indexes instead of pointers
+  * Store booleans out of band
+  * Eliminate padding with Struct-of-Arrays (Zig [MultiArrayList](https://ziglang.org/documentation/0.8.0/std/#std;MultiArrayList))
+  * Store sparse data in hash maps
+  * Use "encoding" instead of OOP/Polymorphism
+  * Padding 與 Size 算數
+* [Building An Object System: Features, Tradeoffs, and Pitfalls](https://gdcvault.com/play/1022628/Building-An-Object-System-Features)
 
 ## ECS
 * [The First Entity Component System - An Interview with Marc LeBlanc](https://youtu.be/73Do0OScoOU)
