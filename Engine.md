@@ -89,6 +89,13 @@
 * [John Lakos “Local ('Arena') Memory Allocators](https://youtu.be/nZNd5FjSquk)
 
 # Data-Oriented
+* [CppCon 2014: Mike Acton "Data-Oriented Design and C++"](https://youtu.be/rX0ItVEVjHc)
+  * 程式就只是 Transform 資料的工具，工程師得職責是確保資料正確變換
+  * 三大謊言（對 C++ 風氣的批評）
+    * 軟體是平台
+      * 硬體才是，不同硬體有不同限制需要不同解法
+    * 程式要圍繞現實世界建模
+    * 程式比資料重要
 * [Andrew Kelley: A Practical Guide to Applying Data Oriented Design (DoD)](https://youtu.be/IroPQ150F6c)
   * Use indexes instead of pointers
   * Store booleans out of band
