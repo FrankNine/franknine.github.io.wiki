@@ -95,7 +95,7 @@
   * Eliminate padding with Struct-of-Arrays (Zig [MultiArrayList](https://ziglang.org/documentation/0.8.0/std/#std;MultiArrayList))
   * Store sparse data in hash maps
   * Use "encoding" instead of OOP/Polymorphism
-  * Padding 與 Size 算數
+  * Padding 與 Size 算數，減少資料大小獲取速度提升
 * [Building An Object System: Features, Tradeoffs, and Pitfalls](https://gdcvault.com/play/1022628/Building-An-Object-System-Features)
 
 ## ECS
