@@ -285,9 +285,14 @@
 [Mythbusting Remote Procedure Calls](https://www.youtube.com/watch?v=so6fNXLFixg)
 
 ## Unicode
+* [UTF-8, Explained Simply](https://youtu.be/vpSkBV5vydg)
+  * Unicode 定義 Code point，UTF(Unicode Transformation Format) 定義 Binary format
+  * U+200D Zero Width Joiner (ZWJ) 與 Emoji
+  * 韓文字 Code point 可以用 Consonant 與 Vowel 推算
 * [The Absolute Minimum Every Software Developer Must Know About Unicode in 2023](https://tonsky.me/blog/unicode/)
 * [I Can Text You A Pile of Poo, But I Can’t Write My Name](https://modelviewculture.com/pieces/i-can-text-you-a-pile-of-poo-but-i-cant-write-my-name)
 * [How AI Stole the ✨ Sparkles ✨ Emoji](https://www.youtube.com/watch?v=g-pG79LOtMw)
+  * ✨ 是日文的 キラキラ
 * [Smuggling arbitrary data through an emoji](https://paulbutler.org/2025/smuggling-arbitrary-data-through-an-emoji/)
 * [It’s Not Wrong that "🤦🏼‍♂️".length == 7](https://hsivonen.fi/string-length/)
 
