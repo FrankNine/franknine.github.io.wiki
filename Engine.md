@@ -1,7 +1,11 @@
 # 引擎
 * [CUSTOM GAME ENGINES: A Small Study](https://gist.github.com/raysan5/909dc6cf33ed40223eb0dfe625c0de74)
-## Ubisoft Anvil
+## Ubisoft
+### Anvil
 * [From Assassin's Creed to Rainbow Six Siege: Anvil brings iconic games to life for 20 years](https://youtu.be/klKqvrKYKTs)
+### Snowdrop
+* [Snowcap: GPU Profiling Using Machine Learning | Al and Games #83](https://youtu.be/3WvHdKY1ZB0)
+  * 訓練模型估計 Editor 上的場景在機器上的效率
 
 ## Remedy Northlight
 * [Showcasing new Northlight technology in Alan Wake 2](https://www.remedygames.com/article/how-northlight-makes-alan-wake-2-shine)
