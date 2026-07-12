@@ -105,6 +105,7 @@
   * Padding 與 Size 算數，減少資料大小獲取速度提升
 * [Building An Object System: Features, Tradeoffs, and Pitfalls](https://gdcvault.com/play/1022628/Building-An-Object-System-Features)
 * [Intro to Data Oriented Design for Games](https://youtu.be/WwkuAqObplU)
+  * Swap back array
 
 ## ECS
 * [The First Entity Component System - An Interview with Marc LeBlanc](https://youtu.be/73Do0OScoOU)
