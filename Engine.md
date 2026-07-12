@@ -6,6 +6,7 @@
 ### Snowdrop
 * [Snowcap: GPU Profiling Using Machine Learning | Al and Games #83](https://youtu.be/3WvHdKY1ZB0)
   * 訓練模型估計 Editor 上的場景在機器上的效率
+  * 18K parameters, 80 KB, 3.3% ~ 4% Error rate
 
 ## Remedy Northlight
 * [Showcasing new Northlight technology in Alan Wake 2](https://www.remedygames.com/article/how-northlight-makes-alan-wake-2-shine)
