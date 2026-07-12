@@ -123,9 +123,12 @@
   * 增減 Component 會需要在 Archetype 間搬移資料，Invalidate handle，造成複雜性
   * 有些東西比 DoD 還快，像是 Spatial Partitioning Data Structure
 
-## Fat Struct
+## Fat Struct / Handle over Pointer
 * [Avoiding Modern C++ | Anton Mikhailov](https://youtu.be/ShSGHb65f3M)
 * [Fat Structs with Anton](https://youtu.be/-m7lhJ_Mzdg)
+* [Handles are the better pointers](https://floooh.github.io/2018/06/17/handles-vs-pointers.html)
+  * 外界只能傳 Handle ID，Pointer base 只有 System 知道
+  * Generation check
 
 ## Source Available
 * https://twitter.com/id_aa_carmack/status/1895507887658578403 [XCancel](https://xcancel.com/id_aa_carmack/status/1895507887658578403)
