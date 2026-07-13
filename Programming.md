@@ -417,6 +417,14 @@
 ## 下美國雲
 * [How I Moved My Digital Stack to Europe](https://monokai.com/articles/how-i-moved-my-digital-stack-to-europe/)
 
+## Database
+* [Databases Should Do More | Tyler Cloutier](https://youtu.be/NVronLNGl-U)
+  * Process ID 不一定要侷限在一台機器上，可以 Globally addressable (Plan 9)
+  * Stored procedure
+  * [Transaction Isolation](https://medium.com/@abhi18632/transaction-isolation-updated-eef62fb2c5bf)
+  * [Two-phase Commit](https://zh.wikipedia.org/zh-tw/%E4%BA%8C%E9%98%B6%E6%AE%B5%E6%8F%90%E4%BA%A4)
+  * [Little's law](https://en.wikipedia.org/wiki/Little%27s_law)
+
 # 歷史
 * [The Art of Code - Dylan Beattie](https://www.youtube.com/watch?v=6avJHaC3C2U)
   * [From ACK to ZOI](https://www.youtube.com/playlist?list=PLw0jj21rhfkMizvCNeY3YOHZwGSEPeMZy)
