@@ -22,7 +22,8 @@
 * [How Quake's software renderer ELIMINATES overdraw](https://youtu.be/zdXsHWHxeBY)
 * [Plutie Dev](https://www.plutiedev.com/)
 * [Introduction to Nintendo DS Programming](https://www.patater.com/files/projects/manual/manual.html)
-
+* [模擬針腳損毀](https://goroman.github.io/cluade-famicom-emu/)
+  * [XCancel](https://xcancel.com/GOROman/status/2079812980875903393)
 
 # Graphics
 * [電玩畫質簡史 (一)：像素先驅 - Ahoy 系列](https://youtu.be/QlOOYAMoNz8)
