@@ -1,6 +1,7 @@
 # 總論
 * [Practical Optimizations](https://youtu.be/NAVbI1HIzCE)
 * [Most Optimization Advice Misses the REAL Problem](https://youtu.be/phbaxNPJxss)
+* [How to Write the Fastest Code with BenchmarkDotNet in C# in the AI Era](https://neuecc.medium.com/how-to-write-the-fastest-code-with-benchmarkdotnet-in-c-in-the-ai-era-6a585e634488)
 
 # Profiler
 ## Radeon
