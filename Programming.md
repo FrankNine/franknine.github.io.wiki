@@ -296,6 +296,9 @@
 * [Smuggling arbitrary data through an emoji](https://paulbutler.org/2025/smuggling-arbitrary-data-through-an-emoji/)
 * [It’s Not Wrong that "🤦🏼‍♂️".length == 7](https://hsivonen.fi/string-length/)
 
+# Turing Machine
+* [CS4510 L08B Church-Turing Thesis](https://youtu.be/D552RSlaLLw)
+
 # Category Theory
 * [Category Theory by Bartosz Milewski](https://www.youtube.com/watch?v=I8LbkfSSR58&list=PLbgaMIhjbmEnaH_LTkxLI7FMa2HsnawM_)
   * [Category Theory for Programmers](https://bartoszmilewski.com/2014/10/28/category-theory-for-programmers-the-preface/)
