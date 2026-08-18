@@ -263,6 +263,7 @@
 ## 尋路
 * [Age of Empires: 25+ years of pathfinding problems with C++ - Raymi Klingers](https://youtu.be/lEBQveBCtKY)
   * [Floating-point 80-bit extended precision](https://en.wikipedia.org/wiki/Extended_precision) 與 SIMD 衝突
+* [Improving heuristics for A* search](https://www.redblobgames.com/pathfinding/heuristics/differential.html)
 
 # 雜項
 * [The Secret Behind Valve’s Flickering Lights](https://www.alanzucconi.com/2021/06/15/valve-flickering-lights/)
