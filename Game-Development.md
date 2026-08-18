@@ -54,6 +54,7 @@
 # 工作流程
 * [Gyms, Zoos, and Museums: Your documentation should be in-game](https://youtu.be/5PJRCz0t7yY)
   * [Blog](https://rystorm.com/blog/gyms-zoos-museums-your-documentation-should-be-in-game)
+* [I Have Never Seen a Game Fail Because the Artists Were Too Slow](https://www.productionalchemist.com/p/inever-seen-a-game-fail-because-artists-too-slow)
 
 # 自動化測試
 * [Automated Testing Roundtables](https://autotestingroundtable.com/)
