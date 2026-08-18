@@ -109,6 +109,9 @@
   * 蓄意加入 Noise
 * [Shader Academy](https://shaderacademy.com/explore)
 
+# API
+* [Reducing Graphics API Complexity: A Clean Slate Design for Modern GPUs](https://youtu.be/aQv9pUl9PBM)
+
 # Vulkan
 * [Vulkan Tutorial](https://vulkan-tutorial.com/Introduction)
 * [It's Not About The API - Fast, Flexible, and Simple Rendering in Vulkan](https://youtu.be/7bSzp-QildA) [投影片](https://docs.google.com/presentation/d/1Q094GSIotDeLtApZUXfGopGDmBlltKC6s7NlGwPg1Xc)
