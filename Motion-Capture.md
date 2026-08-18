@@ -25,6 +25,8 @@
 * https://twitter.com/assassinscreed/status/1987580950822207701
 ## Death Stranding 2
 * https://www.instagram.com/reel/DWcAHrOj4zT/
+* https://youtu.be/sdFwNY98_z4
+* https://youtu.be/ZtC22Oo_VtQ
 ## 鳴潮
 * https://twitter.com/xixiyusakana/status/1981173961645052175
 ## 馬娘
