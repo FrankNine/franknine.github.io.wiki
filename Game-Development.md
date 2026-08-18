@@ -55,6 +55,8 @@
 * [Gyms, Zoos, and Museums: Your documentation should be in-game](https://youtu.be/5PJRCz0t7yY)
   * [Blog](https://rystorm.com/blog/gyms-zoos-museums-your-documentation-should-be-in-game)
 * [I Have Never Seen a Game Fail Because the Artists Were Too Slow](https://www.productionalchemist.com/p/inever-seen-a-game-fail-because-artists-too-slow)
+  * Post-mortems are written by the people who survived the project and read by the people who caused it.
+  * The steering wheel is still broken. We have just fitted a bigger engine.
 
 # 自動化測試
 * [Automated Testing Roundtables](https://autotestingroundtable.com/)
