@@ -8,13 +8,13 @@
 * [Activision Releases Call of Duty®: Warzone™ Caldera Data Set for Academic Use](https://blog.activision.com/activision/2024/activision-releases-call-of-duty-warzone-caldera-data-set)
 
 # Rigging
-* https://twitter.com/Tonymation/status/1633239873992953856
-* https://twitter.com/TweetyBOI15/status/1846188059957907820
-* https://twitter.com/croa_san/status/1846175286670311858
+* https://twitter.com/Tonymation/status/1633239873992953856 [XCancel](https://xcancel.com/Tonymation/status/1633239873992953856)
+* https://twitter.com/TweetyBOI15/status/1846188059957907820 [XCancel](https://xcancel.com/GAL_lington/status/1846188059957907820)
+* https://twitter.com/croa_san/status/1846175286670311858 [XCancel](https://xcancel.com/croa_san/status/1846175286670311858)
 
 # TA
 * Toy Story 4 AI spiders
-  * https://twitter.com/RassoulEdji/status/1847276092756726109
+  * https://twitter.com/RassoulEdji/status/1847276092756726109 [XCancel](https://xcancel.com/RassoulEdji/status/1847276092756726109)
 
 # Reel
 * [Student Accomplice](https://youtu.be/Vn0QWdiWLqk)
