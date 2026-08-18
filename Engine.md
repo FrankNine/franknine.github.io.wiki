@@ -154,3 +154,6 @@
 # Profiling
 # [tracy](https://github.com/wolfpld/tracy)
 * [Profiling without Source code – how I diagnosed Trackmania stuttering](https://larstofus.com/2025/07/27/profiling-without-source-code-how-i-diagnosed-trackmania-stuttering/)
+
+# 雜項
+* [Finger/.plan](https://en.andros.dev/blog/54572bc7/finger-the-1971-social-network-that-never-died/)
