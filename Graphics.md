@@ -80,6 +80,7 @@
   * [This is a copy of a drafted paper by Prof W. Kahan and K.C. Ng, written in May, 1986](https://github.com/freemint/fdlibm/blob/master/e_sqrt.c#L215)
   * [Reciproot Algorithm Correctly Rounded?](https://mastodon.gamedev.place/@rygorous/116690387283718875)
 * [Unity vs floating point](https://aras-p.info/blog/2026/06/11/Unity-vs-floating-point/)
+* [What Every Programmer Should Know About Floating-Point Arithmetic](https://floating-point-gui.de/)
 
 
 # Z-Buffer
