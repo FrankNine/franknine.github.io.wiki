@@ -111,6 +111,8 @@
 
 # API
 * [Reducing Graphics API Complexity: A Clean Slate Design for Modern GPUs](https://youtu.be/aQv9pUl9PBM)
+* [The Shader Permutation Problem - Part 1: How Did We Get Here?](https://therealmjp.github.io/posts/shader-permutations-part1/)
+  * [The Shader Permutation Problem - Part 2: How Do We Fix It?](https://therealmjp.github.io/posts/shader-permutations-part2/)
 
 # Vulkan
 * [Vulkan Tutorial](https://vulkan-tutorial.com/Introduction)
