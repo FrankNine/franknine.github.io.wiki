@@ -244,13 +244,14 @@
   * [Optimizing Glyphs for Real-Time Vector Rendering](https://terathon.com/optimizing_glyphs_lengyel.pdf)
   * GPU Font Renderer
   * 作者表示無法只做成 Unity Plugin，需要 Unity 願意改動引擎本體：  
-    https://twitter.com/EricLengyel/status/963237915097628672
+    https://twitter.com/EricLengyel/status/963237915097628672 [XCancel](https://xcancel.com/EricLengyel/status/963237915097628672)
 * [Coding Adventure: Rendering Text](https://youtu.be/SO83KQuuZvg)
 * [Rendering Crispy Text On The GPU](https://osor.io/text)
 * [Font Rendering from First Principles](https://mccloskeybr.com/articles/font_rendering.html)
 * [Why is rendering text so complicated?](https://youtu.be/4soZ33MvlW4)
 * [Subpixel Text Encoding](https://www.msarnoff.org/millitext/)
-* [An interactive introduction to the terrific experience of rendering Arabic typography and its technical debt](https://lr0.org/blog/p/arabic/?utm_source=aweber&utm_medium=email&utm_campaign=this-week-antlers-dangerous-ties-and-a-tugboat)
+* [An interactive introduction to the terrific experience of rendering Arabic typography and its technical debt](https://lr0.org/blog/p/arabic/)
+* [Text Rendering Hates You](https://faultlore.com/blah/text-hates-you/)
 
 
 # Image Display
