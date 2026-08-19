@@ -331,6 +331,10 @@
 # Voxel
 * [Ask the Developer Vol. 19: Donkey Kong Bananza — Part 2](https://www.nintendo.com/us/whatsnew/ask-the-developer-vol-19-donkey-kong-bananza-part-2/)
 
+## Amanatides and Woo
+* [Amanatides and Woo's fast Voxel Traversal](https://m4xc.dev/articles/amanatides-and-woo/)
+
+
 
 # Pass
 * [Optimizing Triangles for a Full-screen Pass](https://wallisc.github.io/rendering/2021/04/18/Fullscreen-Pass.html)
