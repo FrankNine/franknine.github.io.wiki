@@ -194,6 +194,7 @@
 * [From Texture to Display: The Color Pipeline of a Pixel in Unreal Engine](https://youtu.be/II_rnWU7Uq8)
 * [Ubisoft’s Colorblind Simulation Tool, Chroma, Now Available For Public Use](https://news.ubisoft.com/en-gb/article/72j7U131efodyDK64WTJua/ubisofts-colorblind-simulation-tool-chroma-now-available-for-public-use)
 * [Should you normalize RGB values by 255 or 256?](https://30fps.net/pages/255-vs-256-division/)
+* [Where to Find the Colors Your Screen Can’t Show You](https://moultano.wordpress.com/2026/06/19/where-to-find-the-colors-your-screen-cant-show-you/)
 
 
 # Premultiplied Alpha
