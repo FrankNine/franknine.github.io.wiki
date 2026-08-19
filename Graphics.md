@@ -262,6 +262,10 @@
 * [Viewing images](https://wolf.nereid.pl/posts/image-viewer/)
 
 
+# Compression
+* [How JPEG works](https://cgjennings.ca/articles/jpeg-compression/)
+
+
 # Atmosphere
 * [On Rendering the Sky, Sunsets, and Planets](https://blog.maximeheckel.com/posts/on-rendering-the-sky-sunsets-and-planets/)
 
