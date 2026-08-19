@@ -378,6 +378,7 @@
 * [Coding Adventure: Software Rasterizer](https://youtu.be/yyJ-hdISgnw)
 * [Visualization showing how MSAA works, created using Unity ECS.](https://twitter.com/_kzr/status/1708501309245235534)
 * [Implementing a tiny CPU rasterizer](https://lisyarus.github.io/blog/posts/implementing-a-tiny-cpu-rasterizer.html)
+* [Building a Tiny 3D Renderer for a Tiny Handheld](https://saffroncr.itch.io/katavatis/devlog/1534514/building-a-tiny-3d-renderer-for-a-tiny-handheld)
 ## Ray Tracer
 * [Ray Tracing in One Weekend](https://raytracing.github.io/books/RayTracingInOneWeekend.html)
   * https://github.com/RayTracing/raytracing.github.io/
