@@ -45,6 +45,7 @@
 * [Optimizing Triangles for a Full-screen Pass](https://wallisc.github.io/rendering/2021/04/18/Fullscreen-Pass.html)
   * Quad vs 超過螢幕的 Triangle
   * Fragment Shader 2x2 單位啟動造成的消耗
+* [Vector graphics on GPU](https://gasiulis.name/vector-graphics-on-gpu/)
 
 
 # IEEE 754 浮點數
