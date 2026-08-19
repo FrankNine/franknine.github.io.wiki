@@ -298,6 +298,8 @@
 * [Dithering Part 2](https://visualrambling.space/dithering-part-2/)
 * [Ditherpunk — The article I wish I had about monochrome image dithering](https://surma.dev/things/ditherpunk/)
 * [Return of the Obra Dinn](https://forums.tigsource.com/index.php?topic=40832.msg1363742#msg1363742)
+* [Image Dithering: Eleven Algorithms and Source Code](https://tannerhelland.com/2012/12/28/dithering-eleven-algorithms-source-code.html)
+* [Why do we need dithering?](https://typefully.com/DanHollick/why-do-we-need-dithering-Ut7oD4k)
 
 
 # Deferred
