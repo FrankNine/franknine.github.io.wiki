@@ -2,6 +2,7 @@
 * Pixar: [Pixar in a Box](https://www.khanacademy.org/computing/pixar)
 * Disney: [What goes into making an animated film?](https://www.disneyanimation.com/process/)
 * Sony Pictures Animation: [This is Animation](https://www.yellowbrick.co/sony)
+* 【株式会社ENGI】TVアニメ『メダリスト』のキャラクターリギング解説【あにつく2025】(https://youtu.be/DdpcjbLBc-Q)
 
 # USD
 * [Moana Island Scene](https://disneyanimation.com/resources/moana-island-scene/)
