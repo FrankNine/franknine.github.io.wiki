@@ -110,6 +110,7 @@
 * [Removing Banding in Linelight](https://pixelmager.github.io/linelight/banding)
   * 蓄意加入 Noise
 * [Shader Academy](https://shaderacademy.com/explore)
+* [Shader To Human (GPC 2025) - a HLSL/GLSL library for debugging shaders](https://youtu.be/jsFRJa8gJAw)
 
 # API
 * [Reducing Graphics API Complexity: A Clean Slate Design for Modern GPUs](https://youtu.be/aQv9pUl9PBM)
