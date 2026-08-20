@@ -125,6 +125,8 @@
 * [The amazing mail sent to a video game publisher](https://www.gamefile.news/p/panic-mail-arco-despelote-time-flies-thank-goodness-teeth)
   * 實體遊戲獎勵與玩家回贈
   * [Activision patches](https://www.ataricompendium.com/game_library/memorabilia/patches/activision_patches/activision_patches.html)
+* https://noclip.website/
+  * 遊戲地圖模型
 
 
 # 音樂
