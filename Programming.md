@@ -178,7 +178,7 @@
   * TDD 對 Kent 來說比較是心理方面安定要素
   * Agile Manifesto 他參與不多，比較想命名為 Collaborative Manifesto
 * [How Kent Beck shapes the software engineering industry](https://youtu.be/ddHQQtjIOpw)
-  * [HotDraw](https://dl.acm.org/doi/abs/10.1145/157710.157803)
+  * [HotDraw](https://dl.acm.org/doi/abs/10.1145/157710.157803) -> Design Pattern -> UML
 
 ## Martin Fowler
 * [How AI will change software engineering](https://youtu.be/CQmI4XKTa0U)
