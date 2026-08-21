@@ -180,6 +180,7 @@
 * [How Kent Beck shapes the software engineering industry](https://youtu.be/ddHQQtjIOpw)
   * [HotDraw](https://dl.acm.org/doi/abs/10.1145/157710.157803) -> Design Pattern -> UML
   * Pattern 即 限制，來自 The Timeless Way of Building
+  * Design Pattern 與 音樂記號，有音樂記號後音樂複雜度上升
 
 ## Martin Fowler
 * [How AI will change software engineering](https://youtu.be/CQmI4XKTa0U)
