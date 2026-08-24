@@ -479,6 +479,7 @@
   * 用類別逼迫寫出 Total Function
   * 將責任移到最適合處理錯誤的地方
   * [Typestate pattern](https://cliffle.com/blog/rust-typestate/)
+  * Dependent type 跟 code reuse 衝突，Type 會越來越細越來越多
 
 # IDE
 * [A History of IDEs at Google](https://laurent.le-brun.eu/blog/a-history-of-ides-at-google)
