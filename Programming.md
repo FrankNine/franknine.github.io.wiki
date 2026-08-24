@@ -478,6 +478,7 @@
   * 資料解釋（介面）跟實現要脫鉤
   * 用類別逼迫寫出 Total Function
   * 將責任移到最適合處理錯誤的地方
+  * [Typestate pattern](https://cliffle.com/blog/rust-typestate/)
 
 # IDE
 * [A History of IDEs at Google](https://laurent.le-brun.eu/blog/a-history-of-ides-at-google)
