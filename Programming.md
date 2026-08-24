@@ -480,6 +480,7 @@
   * 將責任移到最適合處理錯誤的地方
   * [Typestate pattern](https://cliffle.com/blog/rust-typestate/)
   * Dependent type 跟 code reuse 衝突，Type 會越來越細越來越多
+  * [GADT](https://en.wikipedia.org/wiki/Generalized_algebraic_data_type) / [Structural type system](https://en.wikipedia.org/wiki/Structural_type_system)
 
 # IDE
 * [A History of IDEs at Google](https://laurent.le-brun.eu/blog/a-history-of-ides-at-google)
