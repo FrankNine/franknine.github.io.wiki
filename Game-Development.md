@@ -57,6 +57,10 @@
 * [I Have Never Seen a Game Fail Because the Artists Were Too Slow](https://www.productionalchemist.com/p/inever-seen-a-game-fail-because-artists-too-slow)
   * Post-mortems are written by the people who survived the project and read by the people who caused it.
   * The steering wheel is still broken. We have just fitted a bigger engine.
+* [The Invisible Layers Holding Games Back](https://youtu.be/s5qKN2Yxaok)
+  * Production 人員需要實際降低工作量，Pass through 沒有價值
+  * 人多分攤責任造成決策品質不佳又不能究責
+
 
 # 自動化測試
 * [Automated Testing Roundtables](https://autotestingroundtable.com/)
