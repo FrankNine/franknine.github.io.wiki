@@ -163,6 +163,8 @@
 * Clojure 創造者
 * [Simple Made Easy](https://youtu.be/SxdOUGdseq4?)
   * 簡單和容易有所不同，容易可能是熟悉複雜東西後的結果。而簡單是客觀的，通常會導致容易的
+  * [simple is not small](https://jyn.dev/simple-is-not-the-same-as-small/)
+    * Simple 與否跟程式大小無關
 * [Open Source is Not About You](https://gist.github.com/richhickey/1563cddea1002958f96e7ba9519972d9)
   * 在 Open Source license 的指引下，使用者甚至也不保證有貢獻的權利
 
