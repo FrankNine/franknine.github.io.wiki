@@ -483,6 +483,7 @@
   * [Typestate pattern](https://cliffle.com/blog/rust-typestate/)
   * Dependent type 跟 code reuse 衝突，Type 會越來越細越來越多
   * [GADT](https://en.wikipedia.org/wiki/Generalized_algebraic_data_type) / [Structural type system](https://en.wikipedia.org/wiki/Structural_type_system)
+* [How to write the perfect function](https://youtu.be/2OMRWPOSw9s)
 
 # IDE
 * [A History of IDEs at Google](https://laurent.le-brun.eu/blog/a-history-of-ides-at-google)
