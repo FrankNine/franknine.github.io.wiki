@@ -50,6 +50,10 @@
 * [The Math of Idle Games, Part I](https://www.sirpinski.com/the-math-of-idle-games-part-i/)
 * [The Math of Idle Games, Part II](https://www.sirpinski.com/the-math-of-idle-games-part-ii/)
 * [The Math of Idle Games, Part III](https://www.sirpinski.com/the-math-of-idle-games-part-iii/)
+### 隨機
+* [This Dice Exploit Can't be Patched](https://youtu.be/5cczMAAJ1Ok)
+  * 玩家無法接受真隨機出現的大比數逆轉，開發者只好把極端值機率往中間擠
+  * 結果遊戲變得不公平
 
 # 工作流程
 * [Gyms, Zoos, and Museums: Your documentation should be in-game](https://youtu.be/5PJRCz0t7yY)
