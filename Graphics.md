@@ -435,6 +435,8 @@
 * [A frame analysis of Dark Souls III](https://blog.simonrodriguez.fr/articles/2026/02/a_frame_analysis_of_dark_souls_iii.html)
 ## Anno 1800: Frame Analysis
 * https://blog.thomaspoulet.fr/posts/anno-1800-frame-analysis/
+## Animal Well
+* [How is this frame of Animal Well rendered?](https://youtu.be/HtaleVLNws8)
 
 
 # 水
