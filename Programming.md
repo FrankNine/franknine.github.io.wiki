@@ -474,7 +474,7 @@
 * [Parse, don’t validate](https://lexi-lambda.github.io/blog/2019/11/05/parse-don-t-validate/)
   * Parse 是將較低結構性的資料提到較高結構化的行為
   * Parse 完的結果不捨棄，放入 Type 資訊
-* [The Unreasonable Effectiveness of Constructive Data Modeling - Alexis King | SSW 2026]
+* [The Unreasonable Effectiveness of Constructive Data Modeling - Alexis King | SSW 2026](https://youtu.be/0BXuYlNrUmE)
   * 2010 年代 Java 太過保守、C++ 太過 Unsound 可能是原因人們厭惡 Static Typing
   * 不要用限制（Dependent type）去定義資料結構，嘗試用搭建的方法去表達資料結構
   * 資料解釋（介面）跟實現要脫鉤
