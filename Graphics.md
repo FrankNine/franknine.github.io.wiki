@@ -13,6 +13,7 @@
 * [Song Ho OpenGL](http://www.songho.ca/opengl/index.html)
 * [Learn OpenGL](https://learnopengl.com/)
 * [Vulkan Tutorial](https://vulkan-tutorial.com/)
+* [Vulkan Guide](https://www.vkguide.dev/)
 
 
 # Conference
@@ -316,6 +317,7 @@
 
 # Deferred
 * [The Early History of Deferred Shading and Lighting](https://sites.google.com/site/richgel99/the-early-history-of-deferred-shading-and-lighting)
+* [Why you should never use deferred shading](https://youtu.be/QVbOp1h-Jb4)
 
 
 # Optimization
