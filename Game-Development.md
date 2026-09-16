@@ -64,6 +64,10 @@
 * [The Invisible Layers Holding Games Back](https://youtu.be/s5qKN2Yxaok)
   * Production 人員需要實際降低工作量，Pass through 沒有價值
   * 人多分攤責任造成決策品質不佳又不能究責
+* [Sensible Defaults do not exist, and neither do Best Practices](https://youtu.be/deKtxzvf92g)
+  * UX 沒有最佳預設，人人皆不同
+* [One Page Design Philosophy](https://youtu.be/E9_wLks1kAg)
+  * 把設計凝聚在單頁，吸引團隊成員閱讀
 
 
 # 自動化測試
