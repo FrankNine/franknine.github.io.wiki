@@ -343,7 +343,7 @@
 
 # Voxel
 * [Ask the Developer Vol. 19: Donkey Kong Bananza — Part 2](https://www.nintendo.com/us/whatsnew/ask-the-developer-vol-19-donkey-kong-bananza-part-2/)
-
+* [Some things Veloren does differently](https://blog.jsbarretto.com/post/veloren)
 ## Amanatides and Woo
 * [Amanatides and Woo's fast Voxel Traversal](https://m4xc.dev/articles/amanatides-and-woo/)
 
