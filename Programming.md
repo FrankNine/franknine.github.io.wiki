@@ -158,6 +158,7 @@
   * 直覺的解釋有可能阻礙更好的 Insight 浮現
   * [Game Entities in Thief: The Dark Project](https://youtu.be/5di7jmHKAQs)
   * [Citation](https://www.computerenhance.com/p/the-big-oops-anatomy-of-a-thirty)
+* [Why Programmers adopt Bad Ideas](https://youtu.be/Z8B4BSi35CI)
 
 ## Rich Hickey
 * Clojure 創造者
