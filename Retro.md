@@ -75,6 +75,8 @@
 * [Bogus Software](https://minesweepergame.com/history/bogus-software.php)
   * Windows 小遊戲開發團隊
 * [The Rise of Computer Games, Part I: Adventure](https://technicshistory.com/2025/12/13/the-rise-of-computer-games-part-i-adventure/)
+* [Crushed: Inside Capcom's Marketing Feud with Acclaim and Mortal Kombat](https://www.gamedeveloper.com/game-platforms/crushed-inside-capcom-s-marketing-feud-with-acclaim-and-mortal-kombat)
+  * Megaman 名稱與美版醜封面的由來
 
 
 # Speed Run
