@@ -44,6 +44,7 @@
     * [Subpixel Snake: The Web's Smallest Game](https://youtu.be/iDwganLjpW0)
       * 控制到 LCD 的 Subpixel 做遊戲
 * [what did you do](https://youtu.be/bC-8y2R6IxI)
+* [The Effect of CRTs on Pixel Art](https://datagubbe.se/crt/)
 ## 晶片
 * https://twitter.com/russelbuck/status/1474108824961363971
   * Decap 拆除晶片封裝，用顯微鏡觀察晶片以獲得模擬用資訊的示範
