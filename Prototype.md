@@ -62,3 +62,6 @@
   * https://twitter.com/io_division/status/2041383947980976485
   * https://twitter.com/IO_DIVISION/status/2041385084591481303
   * https://twitter.com/IO_DIVISION/status/2041441097042591861
+* Nyra
+  * https://twitter.com/RestingRelic/status/2101317978293714980
+  * https://twitter.com/RestingRelic/status/2104932961220968619
