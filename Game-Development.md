@@ -242,7 +242,8 @@
 * [MicroProse IPO，現金流思路衝突](https://twitter.com/sandyofcthulhu/status/1979942914055872820)
 * [Why Not Create A New IP Today?](https://youtu.be/MvSwGYStIho)
   * [Making New IP](https://www.grumpygamer.com/making_ip/)
-
+* [沉默之丘的模糊效果](https://x.com/adsk4/status/2105238280266711240)
+  * Photoshop 3000 frame
 
 # Wave Function Collapse
 * [How Townscaper Works: A Story Four Games in the Making | AI and Games](https://youtu.be/_1fvJ5sHh6A)
