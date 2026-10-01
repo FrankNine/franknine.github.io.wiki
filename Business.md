@@ -16,3 +16,5 @@
 
 # 雜項
 * [What do Visa and Mastercard do? An intro to card networks](https://tautology.town/2026/06/01/card-networks.html)
+* [Gale–Shapley algorithm](https://www.hungyichen.com/insights/stable-matching-theory)
+  * [新加坡政府配對程式](https://twitter.com/tuakdotsol/status/2105105417760391258)
