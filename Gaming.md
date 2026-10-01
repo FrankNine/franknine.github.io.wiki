@@ -153,3 +153,7 @@
 ## Frog Fraction 2
 * [这款以青蛙为主角的教育小游戏，可能是世界上最疯狂的游戏之一](https://zhuanlan.zhihu.com/p/24191097)
 * [这场持续了两年的解谜，依然没有终点（结局已更新）](https://zhuanlan.zhihu.com/p/24015499)
+
+
+# 歷史照片
+* [沒有光碟](https://twitter.com/yosp/status/2100797688271012195)
