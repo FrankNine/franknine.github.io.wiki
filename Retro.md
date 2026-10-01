@@ -26,6 +26,7 @@
   * [XCancel](https://xcancel.com/GOROman/status/2079812980875903393)
 * [How to Make a Nintendo 64 Game in 2026](https://phoboslab.org/log/2026/08/xibalba64-making-of)
 * [Recreating Voodoo Graphics and a Late-1990s Gaming PC on an FPGA](https://nand2mario.github.io/posts/2026/zsst-voodoo/)
+* [大橋底下臨時工 - 神諭](https://twitter.com/37TDNMDbpbO8HI8/status/2098375580593066305)
 
 # Graphics
 * [電玩畫質簡史 (一)：像素先驅 - Ahoy 系列](https://youtu.be/QlOOYAMoNz8)
