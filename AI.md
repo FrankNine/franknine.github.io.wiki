@@ -19,3 +19,6 @@
 * [Coding after coders: The end of computer programming as we know it?](https://www.nytimes.com/2026/03/12/magazine/ai-coding-programming-jobs-claude-chatgpt.html?unlocked_article_code=1.SlA.iAbQ.SHJOG4M1qGu0&smid=url-share)
 * [Building Claude Code with Boris Cherny](https://youtu.be/julbw1JuAz0)
 * [Who Owns the Code Claude Wrote?](https://legallayer.substack.com/p/who-owns-the-claude-code-wrote)
+
+# Reverse Engineering
+* [What reverse engineering and modernising an old war game tells us about the economic impact of the transformer](https://this.os.isfine.org/blog/posts/what-reverse-engineering-and-modernising-an-old-war-game-tells-us-about-the-econ/)
