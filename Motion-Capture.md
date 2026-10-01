@@ -30,6 +30,8 @@
 ## 鳴潮
 * https://twitter.com/xixiyusakana/status/1981173961645052175
 ## 馬娘
-* https://x.com/cygames_en/status/1962349702034112635
+* https://twitter.com/cygames_en/status/1962349702034112635
+## Pragmata
+* https://twitter.com/GameAnim/status/2103864635837284460
 # 其他
 * [震惊！机器人的剩蛋攻势](https://www.bilibili.com/video/BV1FNBDBiEM3)
