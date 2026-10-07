@@ -127,6 +127,7 @@
 * [Archetypal ECS Considered Harmful?](https://moonside.games/posts/archetypal-ecs-considered-harmful/)
   * 增減 Component 會需要在 Archetype 間搬移資料，Invalidate handle，造成複雜性
   * 有些東西比 DoD 還快，像是 Spatial Partitioning Data Structure
+* [Your ECS Probably Still Sucks](https://gist.github.com/Dreaming381/89d65f81b9b430ffead443a2d430defc)
 
 ## Fat Struct / Handle over Pointer
 * [Avoiding Modern C++ | Anton Mikhailov](https://youtu.be/ShSGHb65f3M)
