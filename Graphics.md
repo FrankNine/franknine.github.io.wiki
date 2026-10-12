@@ -335,6 +335,7 @@
 * [Demo 2D implementation of radiance cascade global illumination in Unity](https://twitter.com/unitycoder_com/status/1812069942017028576)
 * [2d Full Global Illumination #2 (working principle and perf tests)](https://youtu.be/o2kgW2TBpUo)
 * [Radiance Cascades](https://jason.today/rc)
+* [The Evolution of Real-Time Global Illumination in 'Love and Deepspace'](https://gdcvault.com/play/1035619/The-Evolution-of-Real-Time)
 
 
 # Signed Distance Fields
