@@ -336,6 +336,8 @@
 * [2d Full Global Illumination #2 (working principle and perf tests)](https://youtu.be/o2kgW2TBpUo)
 * [Radiance Cascades](https://jason.today/rc)
 * [The Evolution of Real-Time Global Illumination in 'Love and Deepspace'](https://gdcvault.com/play/1035619/The-Evolution-of-Real-Time)
+* [Radiance Cascades Wiki](https://radiance.wiki/)
+* [Split Radiance Cascades](https://www.jacktollenaar.top/articles/split-rc.html)
 
 
 # Signed Distance Fields
