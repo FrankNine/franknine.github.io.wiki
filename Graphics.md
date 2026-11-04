@@ -12,8 +12,9 @@
 * [Red Blob Games](https://www.redblobgames.com/)
 * [Song Ho OpenGL](http://www.songho.ca/opengl/index.html)
 * [Learn OpenGL](https://learnopengl.com/)
-* [Vulkan Tutorial](https://vulkan-tutorial.com/)
+* [Khronos Vulkan® Tutorial](https://docs.vulkan.org/tutorial/latest/00_Introduction.html)
 * [Vulkan Guide](https://www.vkguide.dev/)
+* [Why I still teach OpenGL ES 3.0](https://eliasfarhan.ch/graphics/cpp/2026/01/27/why-i-teach-opengles.html)
 
 
 # Conference
