@@ -377,6 +377,7 @@
 * [Why do CPUs have multiple cache levels?](https://fgiesen.wordpress.com/2016/08/07/why-do-cpus-have-multiple-cache-levels/)
 * [Memory access is O(N^[1/3])](https://vitalik.eth.limo/general/2025/10/05/memory13.html)
 * [Why We Need SIMD (The Real Reason)](https://parallelprogrammer.substack.com/p/why-we-need-simd-the-real-reason)
+* [Memory Management, Explained Simply (Part 1)](https://youtu.be/3rez2rDYHHA)
 
 # Functional
 * [What is functional programming](https://github.com/enricopolanski/functional-programming)
