@@ -22,5 +22,8 @@
 # Cache
 * [Cold, Hard Cache Insomniacs Cache Simulator](https://youtu.be/SZOr0m-K5PQ)
 
+# SIMD
+* [Pillars of Performance Raytracing on Steroids](https://unresearch.ing/pillars_of_performance)
+
 # 削減工作
 * [going fast is about doing less](https://youtu.be/5rb0vvJ7NCY)
