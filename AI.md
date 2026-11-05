@@ -22,3 +22,4 @@
 
 # Reverse Engineering
 * [What reverse engineering and modernising an old war game tells us about the economic impact of the transformer](https://this.os.isfine.org/blog/posts/what-reverse-engineering-and-modernising-an-old-war-game-tells-us-about-the-econ/)
+* [Porting my 1993 Amiga game to Godot, with an LLM reading the 68000 assembly](https://babyloniantwins.com/blog/porting-a-1993-amiga-game-to-godot/)
