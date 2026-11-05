@@ -23,3 +23,16 @@
 # Reverse Engineering
 * [What reverse engineering and modernising an old war game tells us about the economic impact of the transformer](https://this.os.isfine.org/blog/posts/what-reverse-engineering-and-modernising-an-old-war-game-tells-us-about-the-econ/)
 * [Porting my 1993 Amiga game to Godot, with an LLM reading the 68000 assembly](https://babyloniantwins.com/blog/porting-a-1993-amiga-game-to-godot/)
+
+# Rewrite
+* [Microsoft Distinguished Eng: Why And How To Port Your Entire Codebase to Rust | Stephen Toub](https://youtu.be/PLMOVlZC4eU)
+  * 花了 136B token 以市價來說約 USD 12 萬，加上他自己 14.5 週花 1/5 的工作時間 on 在 Rewrite
+  * 很多經濟上不可行的 Rewrite 現在都有可能
+  * 因為不能像 Bun 一樣停止 Release，所以要分段 Port 成 Rust，過程中 Ship TS 跟 Rust 混合的版本
+  * 還有寫成 TS 的新功能加入，最後 Port 的行數比預期的高很多
+  * 最後看效能兩個選擇是 Rust 跟 C# AOT，決選 Rust 是 GitHub 人比較熟 Rust（還蠻意外跟沒跟 MS 走，是組織拆很開嗎？）
+  * End to end test 抓到最多東西，然後還有漸進 Release 跟 Telemetry
+  * 他認為 Line by line review 已經是 Agent 優於人了，人只看大方向
+
+# Code Review
+* [How software engineering is changing: a tale of two eras](https://newsletter.pragmaticengineer.com/p/how-software-engineering-is-changing)
