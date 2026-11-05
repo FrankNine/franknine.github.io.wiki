@@ -237,6 +237,10 @@
   * [Monads for Free](https://skillsmatter.com/skillscasts/4430-monads-for-free#video)
 * Effect System
   * [Polysemy is fun!](https://haskell-explained.gitlab.io/blog/posts/2019/07/28/polysemy-is-cool-part-1/)
+* [Co-Creator of Haskell: Useless vs Useful Languages, Rust vs C, Functional Programming | Simon Jones](https://youtu.be/xcB_LF3cdqw)
+  * Type System cut down 可接受的程式，弱的 cut down 太多，強化像是 Parametric Polymorphism 減少 Cut down
+  * Type System 為了可維護性
+  * Core Program / System F -> C--
 
 ## Objective-C
 * [KKBOX iOS/Mac OS X 基礎開發教材](https://zonble.gitbooks.io/kkbox-ios-dev/content/)
