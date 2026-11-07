@@ -138,6 +138,9 @@
 * [Supergiant Games 樂譜](https://twitter.com/supergiantgames/status/1839708849005379944)
 
 
+# Localization
+* [The bizarre, true story of Metal Gear Solid’s English translation](https://www.polygon.com/2019/7/18/20696081/metal-gear-solid-translation-japanese-english-jeremy-blaustein/)
+
 # 遊戲剪輯
 * [Go Right](https://www.youtube.com/watch?v=3qaVhzJLfag)
   * Archive.org：https://archive.org/details/GoRight
