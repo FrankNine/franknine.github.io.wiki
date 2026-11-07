@@ -1,3 +1,4 @@
+* [Deep Dive into LLMs like ChatGPT](https://youtu.be/7xTGNNLPyMI)
 * [DeepSeek FAQ](https://stratechery.com/2025/deepseek-faq/)
 * [brain floating point](https://en.wikipedia.org/wiki/Bfloat16_floating-point_format)
 * [AI tools for software engineers, but without the hype – with Simon Willison](https://www.youtube.com/watch?v=uRuLgar5XZw)
