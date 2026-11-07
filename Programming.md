@@ -158,6 +158,8 @@
   * 直覺的解釋有可能阻礙更好的 Insight 浮現
   * [Game Entities in Thief: The Dark Project](https://youtu.be/5di7jmHKAQs)
   * [Citation](https://www.computerenhance.com/p/the-big-oops-anatomy-of-a-thirty)
+* [Casey Muratori – The Root of The Root of All Evil – BSC 2026](https://youtu.be/hpj6r6CjJf8)
+  * Root of all evil 帶的數字並不準確
 * [Why Programmers adopt Bad Ideas](https://youtu.be/Z8B4BSi35CI)
 
 ## Rich Hickey
