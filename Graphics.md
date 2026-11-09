@@ -146,6 +146,9 @@
 * [Sin approximation](https://twitter.com/sebaaltonen/status/1790822571937562744)
 * [A Primer on Bézier Curves](https://pomax.github.io/bezierinfo/)
 
+## Half-edge
+* [Half-Edge Data Structure. Part 1](https://alexsyniakov.com/2024/04/09/half-edge-data-structure-part-1/)
+
 ## 線性代數
 * [Essence of linear algebra](https://www.youtube.com/watch?v=fNk_zzaMoSs&list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab)
 * [Immersive linear algebra](http://immersivemath.com/ila/index.html)
