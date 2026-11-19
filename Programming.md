@@ -116,6 +116,7 @@
     * Haskell IO type 明確標示 Side-effect 就不像 F# 能在 Pure 裡面混雜 Impure（IO Type mismatch），用 Haskell 寫會自然產生 Impure - Pure - Impure
     * [From dependency injection to dependency rejection](https://blog.ploeh.dk/2017/01/27/from-dependency-injection-to-dependency-rejection/)
 * [Favor real dependencies for unit testing](https://stackoverflow.blog/2022/01/03/favor-real-dependencies-for-unit-testing/)
+* [Worse is better](https://blog.ploeh.dk/2026/06/29/worse-is-better/)
 
 ## Functional (學界)：James Koppel
 * [Abstraction: Not What You Think It Is](https://www.pathsensitive.com/2022/03/abstraction-not-what-you-think-it-is.html)
