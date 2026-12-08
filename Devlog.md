@@ -170,3 +170,4 @@
 * [Making of The Room](https://www.flickr.com/photos/fireproofgames/albums/72157634088807410/with/9026327570)
 * [舔壽司的好日子](https://qwe321qwe321qwe321.github.io/posts/45789/)
 * [Against the Storm' Postmortem](https://gdcvault.com/play/1034422/-Against-the-Storm)
+* [The Balatro Timeline](https://localthunk.com/blog/balatro-timeline-3aarh)
