@@ -485,6 +485,8 @@
 ## Dragon Ball Z-Fighting
 * https://twitter.com/Snapman_I_Am/status/800567120765616128
 * https://twitter.com/aras_p/status/1524017264529399810
+## LoD Pop
+* https://twitter.com/Giro_Express/status/2123946269127376980
 ## 黑洞成像（1978）
 * https://twitter.com/br00t4lism/status/1481667163031277571
 ## 創意軟體定價
