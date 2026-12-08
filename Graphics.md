@@ -243,6 +243,7 @@
 
 # Shadow
 * [Virtual Shadow](https://twitter.com/pushmatrix/status/2128134429767794828)
+* [Vertex Shadow](https://twitter.com/Sorcerobe/status/2126463384212365433)
 
 
 # Tile
