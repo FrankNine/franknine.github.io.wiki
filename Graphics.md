@@ -246,6 +246,11 @@
 * [Vertex Shadow](https://twitter.com/Sorcerobe/status/2126463384212365433)
 
 
+# Impostors
+* [Octahedral Impostors Tutorial in three.js TSL](https://kvyverse.com/octahedral-tree-impostors)
+* [Octahedral Impostors](https://twitter.com/TruestoryStd/status/2126707814534176974)
+
+
 # Tile
 * [Optimizing tile-based light culling](https://wickedengine.net/2018/01/optimizing-tile-based-light-culling/)
 
@@ -457,6 +462,8 @@
 * https://blog.thomaspoulet.fr/posts/anno-1800-frame-analysis/
 ## Animal Well
 * [How is this frame of Animal Well rendered?](https://youtu.be/HtaleVLNws8)
+## GTA6
+* [GTA 6 Graphics Rendering: What We Know So Far](https://ben3d.ca/blog/gta-6-graphics-rendering-what-we-know-so-far)
 
 
 # 水
