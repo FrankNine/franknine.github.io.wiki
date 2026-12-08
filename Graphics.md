@@ -249,6 +249,7 @@
 # Impostors
 * [Octahedral Impostors Tutorial in three.js TSL](https://kvyverse.com/octahedral-tree-impostors)
 * [Octahedral Impostors](https://twitter.com/TruestoryStd/status/2126707814534176974)
+* https://twitter.com/bgolus/status/2126180748701098484
 
 
 # Tile
