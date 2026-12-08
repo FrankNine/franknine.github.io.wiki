@@ -241,6 +241,10 @@
 * [AAA - Analytical Anti-Aliasing](https://blog.frost.kiwi/analytical-anti-aliasing/)
 
 
+# Shadow
+* [Virtual Shadow](https://twitter.com/pushmatrix/status/2128134429767794828)
+
+
 # Tile
 * [Optimizing tile-based light culling](https://wickedengine.net/2018/01/optimizing-tile-based-light-culling/)
 
