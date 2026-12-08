@@ -36,6 +36,7 @@
 * [I put a real-time 3D shader on the Game Boy Color](https://blog.otterstack.com/posts/202512-gbshader/)
 * [Dual NES PPU](https://youtu.be/V2kaV_m4iNU)
   * [Advanced Nintendo Entertainment System](https://github.com/decrazyo/anes)
+* [Both NeXT and 3DFX tried to “do the right thing” with color spaces](https://twitter.com/ID_AA_Carmack/status/2122478083319992513)
 
 
 # 硬體
