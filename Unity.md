@@ -503,6 +503,7 @@
 * [Unity上でスポットライトとシャドウマップを自作してみた](https://qiita.com/bino_rdl/items/2cee6e2bbfe77618d113)
 * [_CameraDepthTexture迷思：为什么要用再渲染一边shadowcaster来实现](https://answer.uwa4d.com/question/5fa4f888dc477370c2c1f07f)
 * [Blob-based Analytical Ambient Occlusion on Primitives](https://twitter-thread.com/t/1975506073319567393)
+* [Distant Shadows URP](https://twitter.com/EtherionDesigns/status/2128941911524151366)
 #### Planar Shadow
 * [[Shader sharing] the most simple shadow shader (Planar projection shadowing)](https://discussions.unity.com/t/shader-sharing-the-most-simple-shadow-shader-planar-projection-shadowing/577060)
 
