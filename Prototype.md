@@ -52,6 +52,9 @@
 # 個別遊戲
 * ベヨネッタのデザイン：モーション
   * https://www.platinumgames.co.jp/dev-bayonetta/article/23
+* Resident Evil 7
+  * [Resident Evil 7 - Behind The Scenes [Making of]](https://youtu.be/zAynp4MSIfw)
+    * Preproduction in Unity
 * Balatro
   * https://twitter.com/LocalThunk/status/1811781611542687859
 * Death Stranding
