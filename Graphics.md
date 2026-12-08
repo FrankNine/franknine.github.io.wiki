@@ -385,6 +385,10 @@
 * [Texel Splatting](https://dylanebert.com/texel-splatting/)
 
 
+# Vertex Color Skybox
+* [Homeworld 2: Backgrounds](https://simonschreibt.de/gat/homeworld-2-backgrounds/)
+
+
 # 手作
 ## Rasterizer
 * [Tiny Renderer or how OpenGL works](https://github.com/ssloy/tinyrenderer/wiki/Lesson-0:-getting-started)
