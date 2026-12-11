@@ -250,6 +250,7 @@
 * [Octahedral Impostors Tutorial in three.js TSL](https://kvyverse.com/octahedral-tree-impostors)
 * [Octahedral Impostors](https://twitter.com/TruestoryStd/status/2126707814534176974)
 * https://twitter.com/bgolus/status/2126180748701098484
+* [Imposter Syndrome — BCON26](https://youtu.be/qBPuZ-1StZc)
 
 
 # Tile
