@@ -171,3 +171,4 @@
 * [舔壽司的好日子](https://qwe321qwe321qwe321.github.io/posts/45789/)
 * [Against the Storm' Postmortem](https://gdcvault.com/play/1034422/-Against-the-Storm)
 * [The Balatro Timeline](https://localthunk.com/blog/balatro-timeline-3aarh)
+* [HD-2Dを進化させるアクションゲームならではの画づくり『冒険家エリオットの千年物語』](https://cgworld.jp/article/202612-cgw337-el1000.html)
