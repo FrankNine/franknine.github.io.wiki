@@ -7,6 +7,8 @@
   * [Mars After Midnight](https://dukope.itch.io/mars-after-midnight/devlog/506740/sound-design)
 * [Topic: Leilani's Island](https://forums.tigsource.com/index.php?topic=46289.0)
   * 神級 2D Platformer Devlog
+  * 電梯斜坡
+    * [Silksong](https://twitter.com/barofsoap418/status/2133456377951740348)
 * Sebastian Lague's Tiny Geography Game
   * [I Tried Creating a Game Using Real-World Geographic Data](https://youtu.be/sLqXFF8mlEU)
   * [Trying to Improve My Geography Game with More Real-World Data](https://youtu.be/UXD97l7ZT0w)
