@@ -230,6 +230,9 @@
   * 騰訊也怕在手機上被傳統廠降維打擊
   * [手打·米哈游员工手册](https://www.bilibili.com/read/readlist/rl572345)
   * [特写 | 米哈游十二年：少年创造奇迹](https://mp.weixin.qq.com/s/pVbDYotB3hijKMQV3NIrDg)
+  * [《原神》让世界认识中国游戏](https://www.bilibili.com/zh-Hans/video/BV17sxY6xEWK/)
+    * 42 天就必須推出一個新版本
+    * 假設一個版本需要 17 個月開發，原神開發團隊就必須同時進行 12 或 13 個版本的開發
 
 
 # War story
