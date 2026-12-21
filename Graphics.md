@@ -116,6 +116,7 @@
 * [Shader To Human (GPC 2025) - a HLSL/GLSL library for debugging shaders](https://youtu.be/jsFRJa8gJAw)
 * [The 10 Levels of Shader Math](https://fragcoord.xyz/t/tf1bv2g5)
   * [Mini: Derivatives](https://fragcoord.xyz/t/gm-shaders-mini-derivatives)
+    * [Difference between dFdxFine and dFdxCoarse](https://stackoverflow.com/a/39581818)
 
 # API
 * [Reducing Graphics API Complexity: A Clean Slate Design for Modern GPUs](https://youtu.be/aQv9pUl9PBM)
