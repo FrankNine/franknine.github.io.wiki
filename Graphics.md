@@ -478,6 +478,10 @@
 * [Deconstructing the water effect in Super Mario Sunshine](https://blog.mecheye.net/2018/03/deconstructing-the-water-effect-in-super-mario-sunshine/)
 
 
+# 茶壺
+* [The Utah Teapot](https://graphics.cs.utah.edu/teapot/)
+
+
 # 舊系統
 * [Sony Playsation と SEGA Saturn のポリゴン描画の違い](https://www.youtube.com/watch?v=qnGgmlUpwgs)
 
