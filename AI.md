@@ -22,6 +22,7 @@
 * [Who Owns the Code Claude Wrote?](https://legallayer.substack.com/p/who-owns-the-claude-code-wrote)
 * [I Don't Care If AI Clones My Game](https://youtu.be/TDjW515EfbA)
 * [I am also genuinely curious about the anti-AI motivations.](https://twitter.com/ID_AA_Carmack/status/2130364067005251907)
+* [i give up on games](https://ivysly.com/blog/i-give-up-on-games)
 
 # Reverse Engineering
 * [What reverse engineering and modernising an old war game tells us about the economic impact of the transformer](https://this.os.isfine.org/blog/posts/what-reverse-engineering-and-modernising-an-old-war-game-tells-us-about-the-econ/)
