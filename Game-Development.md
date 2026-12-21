@@ -193,6 +193,8 @@
 ## C
 * [Why I Write Games in C (yes, C)](https://jonathanwhiting.com/writing/blog/games_in_c/)
   * [Hacker News](https://news.ycombinator.com/item?id=10870488)
+## C++
+* [C++ for Smooth Brains: The Right Way to Use C++](https://selfishgames.com/blog/cpp-for-smooth-brains/)
 ## Rust
 * [Leaving Rust gamedev after 3 years](https://loglog.games/blog/leaving-rust-gamedev/)
   * https://news.ycombinator.com/item?id=40172033
