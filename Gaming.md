@@ -127,6 +127,7 @@
   * [Activision patches](https://www.ataricompendium.com/game_library/memorabilia/patches/activision_patches/activision_patches.html)
 * https://noclip.website/
   * 遊戲地圖模型
+* [How GTA Gets Away With Copying Cars](https://youtu.be/iEt819Xu0-4)
 
 
 # 音樂
