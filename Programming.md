@@ -514,6 +514,7 @@
   * 知識是網狀 (Web) 的，寫下來（寫成書）或表達出來是樹狀的
   * 序列化過程中犧牲了那些鏈結？
 * [Crafting QR Codes](https://kylezhe.ng/writes/crafting-qr-codes)
+* [UNIX 痛恨者手册](https://book.bsdcn.org/hater)
 ## API
 * [Jokes and Humour in the public Android API](https://voxelmanip.se/2025/06/14/jokes-and-humour-in-the-public-android-api/)
 * [CNLabelContactRelationYoungerCousinMothersSiblingsDaughterOrFathersSistersDaughter](https://developer.apple.com/documentation/contacts/cnlabelcontactrelationyoungercousinmotherssiblingsdaughterorfatherssistersdaughter)
