@@ -141,6 +141,7 @@
 # Localization
 * [The bizarre, true story of Metal Gear Solid’s English translation](https://www.polygon.com/2019/7/18/20696081/metal-gear-solid-translation-japanese-english-jeremy-blaustein/)
 * [Metal Gear Solid - Why Does Snake Ask So Many Questions? | Localization Lens](https://youtu.be/7y07xovSDQo)
+* [老頭滾動條](https://twitter.com/marvin1764/status/2134714216171110638)
 
 # 遊戲剪輯
 * [Go Right](https://www.youtube.com/watch?v=3qaVhzJLfag)
